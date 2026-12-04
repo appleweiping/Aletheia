@@ -1,5 +1,5 @@
 ---
-title: In workspace D -\Research\vipin's knowledgebase, do read-only exploration for...
+title: In workspace D -\Research\VeriWiki, do read-only exploration for...
 type: source
 status: active
 created: 2026-05-16
@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In workspace D:\Research\vipin's knowledgebase, do read-only exploration for...
+# In workspace local-workspace's knowledgebase, do read-only exploration for...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In workspace D:\Research\vipin's knowledgebase, do read-only exploration for this implementation. Focus on existing scripts and lint/status wrappers. Identify exactly which files/functions need to change to refactor catalog/search/context onto a shared Python core with full-text search and path-safe IDs. Also identify commands to validate. Do not edit files. Return concise recommendations with paths.
+In workspace local-workspace's knowledgebase, do read-only exploration for this implementation. Focus on existing scripts and lint/status wrappers. Identify exactly which files/functions need to change to refactor catalog/search/context onto a shared Python core with full-text search and path-safe IDs. Also identify commands to validate. Do not edit files. Return concise recommendations with paths.
 ```
 
 ## Reuse Notes

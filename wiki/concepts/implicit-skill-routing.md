@@ -25,8 +25,8 @@ For non-trivial tasks, the agent should inspect available skill metadata, read t
 
 | Source | Use |
 | --- | --- |
-| `D:\agent-resources\SKILL-INDEX.md` | Broad shared skill catalog and routing map. |
-| `D:\agent-resources\skills\` | Canonical shared skill library. |
+| `local-workspace` | Broad shared skill catalog and routing map. |
+| `local-workspace` | Canonical shared skill library. |
 | `.codex/skills/` | Codex project-local skills, including ARIS audit skills. |
 | `.claude/skills/` | Claude Code / OpenCode-visible project skills. |
 
@@ -44,7 +44,7 @@ For non-trivial tasks, the agent should inspect available skill metadata, read t
 - Use the skill's scripts or references when they exist and are relevant.
 - Do not bulk-load whole skill repositories when a specific file is enough.
 - If no skill fits a complex task, search curated resources or public GitHub sources before inventing a new workflow.
-- Record useful new skill-routing knowledge in `D:\agent-resources\SKILL-INDEX.md` and the wiki.
+- Record useful new skill-routing knowledge in `local-workspace` and the wiki.
 
 ## Counterpoints And Gaps
 
@@ -54,6 +54,4 @@ For non-trivial tasks, the agent should inspect available skill metadata, read t
 
 ## Related
 
-- [[agent-skill-installation-workflow]]
-- [[agent-skill-repositories]]
 - [[agentmemory-first-agent-collaboration]]

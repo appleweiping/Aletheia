@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\Uncertainty 仓库中检查 LLM2Rec 和 LLM-ESR 相关脚本。请回答：现有哪些 export/prepar...
+# 在 local-workspace 仓库中检查 LLM2Rec 和 LLM-ESR 相关脚本。请回答：现有哪些 export/prepar...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\Uncertainty 仓库中检查 LLM2Rec 和 LLM-ESR 相关脚本。请回答：现有哪些 export/prepare/generate/score 脚本、它们的 CLI 参数、能否被官方 runner 包装、缺什么 provenance 字段。不要改文件，给出具体文件路径和实现建议。
+在 local-workspace 仓库中检查 LLM2Rec 和 LLM-ESR 相关脚本。请回答：现有哪些 export/prepare/generate/score 脚本、它们的 CLI 参数、能否被官方 runner 包装、缺什么 provenance 字段。不要改文件，给出具体文件路径和实现建议。
 ```
 
 ## Reuse Notes

@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only exploration task for vipin reference project. Do not modify files. In D:\Research\vipin's knowledgebase, inspect AGENTS.md, README.md, site/package.json, site/quartz.config.ts, site/quartz.layout.ts, site/custom.scss, site/sync-content.mjs, wiki/index.md, wiki/home*.md, wiki/knowledge-graph.* and scripts/build-site.*. Summarize the frontend/static site framework, navigation/content model, visual patterns, build pipeline, and which ideas can be copied conceptually without editing that project. Return concise findings with file references.
+Read-only exploration task for vipin reference project. Do not modify files. In local-workspace's knowledgebase, inspect AGENTS.md, README.md, site/package.json, site/quartz.config.ts, site/quartz.layout.ts, site/custom.scss, site/sync-content.mjs, wiki/index.md, wiki/home*.md, wiki/knowledge-graph.* and scripts/build-site.*. Summarize the frontend/static site framework, navigation/content model, visual patterns, build pipeline, and which ideas can be copied conceptually without editing that project. Return concise findings with file references.
 ```
 
 ## Reuse Notes

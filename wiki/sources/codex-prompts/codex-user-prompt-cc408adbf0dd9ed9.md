@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\Uncertainty 仓库中做 reviewer/auditor 只读检查：针对用户当前服务器上 book 域第七个 off...
+# 在 local-workspace 仓库中做 reviewer/auditor 只读检查：针对用户当前服务器上 book 域第七个 off...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\Uncertainty 仓库中做 reviewer/auditor 只读检查：针对用户当前服务器上 book 域第七个 official baseline（可能是 ProEx 或 ProMax）跑完后如何判断能不能进主/补充/诊断表。请读 AGENTS.md、docs/paper_claims_and_status.md、docs/top_conference_review_gate.md、configs/official_external_baselines.yaml 中相关片段，报告：claim status、table eligibility、必须检查的 provenance/audit 字段、不能做的事、最小下一步。只读，不改文件。
+在 local-workspace 仓库中做 reviewer/auditor 只读检查：针对用户当前服务器上 book 域第七个 official baseline（可能是 ProEx 或 ProMax）跑完后如何判断能不能进主/补充/诊断表。请读 AGENTS.md、docs/paper_claims_and_status.md、docs/top_conference_review_gate.md、configs/official_external_baselines.yaml 中相关片段，报告：claim status、table eligibility、必须检查的 provenance/audit 字段、不能做的事、最小下一步。只读，不改文件。
 ```
 
 ## Reuse Notes

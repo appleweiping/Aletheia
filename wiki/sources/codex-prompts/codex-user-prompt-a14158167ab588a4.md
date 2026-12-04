@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\DoneBench 做只读代码/报告侦察。目标：找出已有的 oracle-spec、token-matched、cross-f...
+# 在 local-workspace 做只读代码/报告侦察。目标：找出已有的 oracle-spec、token-matched、cross-f...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\DoneBench 做只读代码/报告侦察。目标：找出已有的 oracle-spec、token-matched、cross-family model slice、pass@k/reliability、near-miss breakdown、paper table refresh 相关代码和配置。请读 configs、donebench/scripts、donebench/agents、paper/tables、reports/full_runs/runs/topconf_deepseek_toolplan_full/paper_tables。不要修改文件。输出：哪些已有可复用，缺什么，建议最小实现路径。
+在 local-workspace 做只读代码/报告侦察。目标：找出已有的 oracle-spec、token-matched、cross-family model slice、pass@k/reliability、near-miss breakdown、paper table refresh 相关代码和配置。请读 configs、donebench/scripts、donebench/agents、paper/tables、reports/full_runs/runs/topconf_deepseek_toolplan_full/paper_tables。不要修改文件。输出：哪些已有可复用，缺什么，建议最小实现路径。
 ```
 
 ## Reuse Notes

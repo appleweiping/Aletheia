@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 请充当顶会审稿人（RecSys/SIGIR/WWW/NeurIPS 风格）只读评审 D:\Research\TRUCE-Rec 当前研究工程路线。输出：可...
+# 请充当顶会审稿人（RecSys/SIGIR/WWW/NeurIPS 风格）只读评审 local-workspace 当前研究工程路线。输出：可...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-请充当顶会审稿人（RecSys/SIGIR/WWW/NeurIPS 风格）只读评审 D:\Research\TRUCE-Rec 当前研究工程路线。输出：可能被拒的理由、baseline 公平性/原创性/数据规模/消融/统计显著性/efficiency/long-tail/validity 的审稿问题，以及 repo 应该补哪些文档/实验清单来防御。不要改文件。
+请充当顶会审稿人（RecSys/SIGIR/WWW/NeurIPS 风格）只读评审 local-workspace 当前研究工程路线。输出：可能被拒的理由、baseline 公平性/原创性/数据规模/消融/统计显著性/efficiency/long-tail/validity 的审稿问题，以及 repo 应该补哪些文档/实验清单来防御。不要改文件。
 ```
 
 ## Reuse Notes

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Repository: D:\Research\TGL-Rec. Audit what must change so server-side runs f...
+# Repository: local-workspace Audit what must change so server-side runs f...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Repository: D:\Research\TGL-Rec. Audit what must change so server-side runs follow the new baseline fairness policy and the user can git pull and execute commands. Focus on baseline contract configs, runbook, implementation cards, comparison scripts, and guardrails. Return P0/P1 gaps. Do not edit.
+Repository: local-workspace Audit what must change so server-side runs follow the new baseline fairness policy and the user can git pull and execute commands. Focus on baseline contract configs, runbook, implementation cards, comparison scripts, and guardrails. Return P0/P1 gaps. Do not edit.
 ```
 
 ## Reuse Notes

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 只读规划任务。仓库路径 D:\Research\Research Recon Prototype。作为“故障修复 agent”，预判实现 LLM4Rec...
+# 只读规划任务。仓库路径 local-workspace Recon Prototype。作为“故障修复 agent”，预判实现 LLM4Rec...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-只读规划任务。仓库路径 D:\Research\Research Recon Prototype。作为“故障修复 agent”，预判实现 LLM4Rec 路线时最可能出错的环节：provider JSON 不稳定、LLM 选出候选外 id、超时、成本、eval 波动、storage 迁移、frontend fallback。规划容错和回退策略。不要编辑文件。中文回答。
+只读规划任务。仓库路径 local-workspace Recon Prototype。作为“故障修复 agent”，预判实现 LLM4Rec 路线时最可能出错的环节：provider JSON 不稳定、LLM 选出候选外 id、超时、成本、eval 波动、storage 迁移、frontend fallback。规划容错和回退策略。不要编辑文件。中文回答。
 ```
 
 ## Reuse Notes

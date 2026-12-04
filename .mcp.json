@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "veriwiki": {
+      "command": "python3",
+      "args": ["-m", "veriwiki", "--root", ".", "mcp"],
+      "env": {
+        "PYTHONPATH": "src"
+      }
+    }
+  }
+}

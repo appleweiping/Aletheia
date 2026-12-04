@@ -158,7 +158,5 @@ py -3.12 scripts\run_benchmark.py
 
 ## Related
 
-- [[research-project-workbench]]
-- [[2026-05-17-research-project-roots-deep-review]]
-- [[2026-05-17-research-project-workbench-audit]]
-- [[vipin-research-project-map]]
+- [[research-projects]]
+- [[research-projects]]

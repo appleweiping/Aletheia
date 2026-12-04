@@ -78,7 +78,7 @@ source_pages:
 
 项目目录：
 
-`D:\Research\TRUCE-Rec`
+`local-workspace`
 
 GitHub 仓库：
 
@@ -90,7 +90,7 @@ GitHub 仓库：
 
 禁止：
 
-- 不要使用旧目录 `D:\Research\Uncertainty-LLM4Rec`
+- 不要使用旧目录 `local-workspace`
 - 不要切换旧分支
 - 不要读取 archive branches
 - 不要根据旧分支旧思路评价新项目

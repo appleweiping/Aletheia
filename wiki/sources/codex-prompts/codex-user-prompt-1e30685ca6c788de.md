@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# You are auditing DoneBench task quality for one domain. Workspace: D:\Researc...
+# You are auditing DoneBench task quality for one domain. Workspace: local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-You are auditing DoneBench task quality for one domain. Workspace: D:\Research\DoneBench. You are not alone in the codebase: other workers are auditing other domains and writing disjoint files, so do not revert or modify their work.
+You are auditing DoneBench task quality for one domain. Workspace: local-workspace You are not alone in the codebase: other workers are auditing other domains and writing disjoint files, so do not revert or modify their work.
 
 Context: A GPT-5.2 full-domain audit was attempted but the model route returned 503; this run uses the current available strong model path and must NOT be described as GPT-5.2. This is model-assisted audit, not human annotation.
 

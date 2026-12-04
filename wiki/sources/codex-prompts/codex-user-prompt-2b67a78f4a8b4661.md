@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Read-only exploration task for Prompt Wiki. Do not modify files. In D:\Resear...
+# Read-only exploration task for Prompt Wiki. Do not modify files. In local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only exploration task for Prompt Wiki. Do not modify files. In D:\Research\Prompt wiki, inspect apps/local-api/server.mjs, apps/local-api/public/app.js, apps/local-api/public/app.css, docs/WEB.md, and local-api tests. Summarize current web/API behavior, UI routes, data contracts, and what would need to change to replace the current frontend with a vipin-wiki-inspired wiki/dashboard shell. Return concise findings with file references.
+Read-only exploration task for Prompt Wiki. Do not modify files. In local-workspace wiki, inspect apps/local-api/server.mjs, apps/local-api/public/app.js, apps/local-api/public/app.css, docs/WEB.md, and local-api tests. Summarize current web/API behavior, UI routes, data contracts, and what would need to change to replace the current frontend with a vipin-wiki-inspired wiki/dashboard shell. Return concise findings with file references.
 ```
 
 ## Reuse Notes

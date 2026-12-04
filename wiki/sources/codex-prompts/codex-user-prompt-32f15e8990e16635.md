@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Plan-mode read-only audit only. Repo: D:\Research\UncertaintyProtein-AI4S. Us...
+# Plan-mode read-only audit only. Repo: local-workspace Us...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Plan-mode read-only audit only. Repo: D:\Research\UncertaintyProtein-AI4S. User wants a major harness-engineering-driven rebuild before server runs: aggressive deletion of redundant files, lower coupling, observation->LoRA/SFT->modern baselines->own method, server-command readiness. Please inspect current repo and produce a concrete delete/keep/restructure recommendation: which tracked docs/configs/experiments are redundant or should be archived/renamed, which current scaffolds are insufficient, and what plan would make this server-ready without mutating files.
+Plan-mode read-only audit only. Repo: local-workspace User wants a major harness-engineering-driven rebuild before server runs: aggressive deletion of redundant files, lower coupling, observation->LoRA/SFT->modern baselines->own method, server-command readiness. Please inspect current repo and produce a concrete delete/keep/restructure recommendation: which tracked docs/configs/experiments are redundant or should be archived/renamed, which current scaffolds are insufficient, and what plan would make this server-ready without mutating files.
 ```
 
 ## Reuse Notes

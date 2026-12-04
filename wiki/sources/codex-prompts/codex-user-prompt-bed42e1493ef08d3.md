@@ -37,7 +37,7 @@ PLEASE IMPLEMENT THIS PLAN:
 
 ## Key Changes
 - Add `scripts/ingest-codex-prompts-public.ps1` with `-Root`, `-DryRun`, `-SkipValidation`, and `-SinceDays`:
- - Read `C:\Users\admin\.codex\sessions\**\*.jsonl`, `archived_sessions\*.jsonl`, `session_index.jsonl`, and `automations\*\automation.toml`.
+ - Read `local-workspace`, `archived_sessions\*.jsonl`, `session_index.jsonl`, and `automations\*\automation.toml`.
  - Extract only user prompts and automation prompts; ignore assistant/tool/system/developer payloads.
  - Filter out prompts that are too short, mostly code/logs, high-gibberish, high-symbol, duplicated, secret-like, or pasted stack traces/config dumps.
  - Store manifest/inbox under `raw/codex-prompts-public/` with stable IDs like `codex-user-prompt:<hash>` and `codex-automation-prompt:<automation_id>`, plus `dedupe_key`, `semantic_hash`, source path, timestamp, category, and rejection reason when excluded.

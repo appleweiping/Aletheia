@@ -33,7 +33,7 @@ source_pages:
 ## a1cb3434f7f52909a9f63192826e77c9.mp4: D:/电脑管家迁移文件/xwechat_files/wxid_5zbn4x1r24r822_a946/msg/video/2026-04/a1cb3434f7f52909a9f63192826e77c9.mp4
 
 ## My request for Codex:
-[$video-creation-suite](D:\\video creation\\video-creation-suite\\SKILL.md) 
+[$video-creation-suite](local-workspace creation\\video-creation-suite\\SKILL.md) 
 
 当前钢琴项目是失败的，现在予以你所有权限去下载任何东西，之前的这个项目创作该删的删，该改的改。
 参考：请帮我创建一个高质量 AI 视频生成项目，主题是：一位钢琴家在音乐厅里演奏《卡农 Canon in D》。

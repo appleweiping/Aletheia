@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 只读规划任务。仓库路径 D:\Research\Research Recon Prototype。作为“实现/编码 agent”，检查现有推荐/LLM/A...
+# 只读规划任务。仓库路径 local-workspace Recon Prototype。作为“实现/编码 agent”，检查现有推荐/LLM/A...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-只读规划任务。仓库路径 D:\Research\Research Recon Prototype。作为“实现/编码 agent”，检查现有推荐/LLM/API/storage 结构，提出在不破坏现有 deterministic recommendation 的前提下，加入 LLM4Rec 路线（candidate recall + LLM rerank + user interest memory + reflection hints）的最小实现切入点。不要编辑文件。请给出关键模块、接口建议、主要风险，中文回答。
+只读规划任务。仓库路径 local-workspace Recon Prototype。作为“实现/编码 agent”，检查现有推荐/LLM/API/storage 结构，提出在不破坏现有 deterministic recommendation 的前提下，加入 LLM4Rec 路线（candidate recall + LLM rerank + user interest memory + reflection hints）的最小实现切入点。不要编辑文件。请给出关键模块、接口建议、主要风险，中文回答。
 ```
 
 ## Reuse Notes

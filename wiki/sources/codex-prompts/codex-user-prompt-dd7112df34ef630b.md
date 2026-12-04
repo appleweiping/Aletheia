@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Plan-mode read-only research reviewer. Repo: D:\Research\UncertaintyProtein-A...
+# Plan-mode read-only research reviewer. Repo: local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Plan-mode read-only research reviewer. Repo: D:\Research\UncertaintyProtein-AI4S. Evaluate the scientific idea and baseline plan against 2025/2026 LLM4Protein/AI4Science expectations. User wants an explicit innovative idea, not A+B stitching; DeepSeek API observation, local Qwen3 8B observation, LoRA/SFT adaptation, then modern baselines under fair academic policy. Produce a reviewer-style critique and a decision-complete recommended experimental design, including baseline families, observation counts, stopping criteria, and what would make the project no longer toy.
+Plan-mode read-only research reviewer. Repo: local-workspace Evaluate the scientific idea and baseline plan against 2025/2026 LLM4Protein/AI4Science expectations. User wants an explicit innovative idea, not A+B stitching; DeepSeek API observation, local Qwen3 8B observation, LoRA/SFT adaptation, then modern baselines under fair academic policy. Produce a reviewer-style critique and a decision-complete recommended experimental design, including baseline families, observation counts, stopping criteria, and what would make the project no longer toy.
 ```
 
 ## Reuse Notes

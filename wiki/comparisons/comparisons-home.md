@@ -1,24 +1,23 @@
 ---
-title: Comparisons Home
+title: "Comparisons Home"
 type: comparison
 status: active
 created: 2026-04-21
-updated: 2026-04-21
+updated: 2026-12-03
 tags:
   - comparisons
+  - veriwiki
 ---
 
 # Comparisons
 
-This section stores structured side-by-side evaluations.
+Structured side-by-side architectural evaluations and tradeoff matrices.
 
-## Intended Use
+## Active Comparisons
 
-- compare papers, tools, methods, and research directions
-- preserve tradeoffs that would otherwise stay trapped in chat
-- support future decision-making without repeating the same analysis
+- [[agentic-knowledge-systems-2026]] — VeriWiki vs. Chunk RAG, Prompt-Only LLM Wikis, GraphRAG/LightRAG, Graphiti, and WeKnora.
+- [[llm-wiki-vs-rag]] — Foundational tradeoff analysis between query-time chunk retrieval and persistent compiled Markdown wikis.
 
-## Current State
+## Counterpoints and Gaps
 
-- One durable comparison page now exists: [[llm-wiki-vs-rag]].
-- The operating system upgrade makes this a first-class durable output type.
+- INFERRED: Architectural comparisons require periodic re-benchmarking as embedding models, context windows, and graph databases evolve.

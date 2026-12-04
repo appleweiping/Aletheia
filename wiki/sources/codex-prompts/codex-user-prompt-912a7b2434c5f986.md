@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 请只读检查 D:\Research\Uncertainty 中所有 LLM2Rec 相关脚本和测试，重点回答：现有 export/prepare/gene...
+# 请只读检查 local-workspace 中所有 LLM2Rec 相关脚本和测试，重点回答：现有 export/prepare/gene...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-请只读检查 D:\Research\Uncertainty 中所有 LLM2Rec 相关脚本和测试，重点回答：现有 export/prepare/generate/reuse/score 脚本的输入输出、metadata、可复用函数、缺少的 official train/checkpoint 阶段。给出具体文件和建议，不要改文件。
+请只读检查 local-workspace 中所有 LLM2Rec 相关脚本和测试，重点回答：现有 export/prepare/generate/reuse/score 脚本的输入输出、metadata、可复用函数、缺少的 official train/checkpoint 阶段。给出具体文件和建议，不要改文件。
 ```
 
 ## Reuse Notes

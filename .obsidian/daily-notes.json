@@ -1,5 +1,5 @@
 {
-  "folder": "wiki/daily",
+  "folder": "wiki/synthesis/sessions",
   "format": "YYYY-MM-DD",
-  "template": "wiki/_templates/daily.md"
+  "template": "wiki/_templates/daily"
 }

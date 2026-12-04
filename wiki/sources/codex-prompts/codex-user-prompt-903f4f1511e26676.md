@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Please audit D:\Research\DoneBench for benchmark-module completeness. Do not...
+# Please audit local-workspace for benchmark-module completeness. Do not...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Please audit D:\Research\DoneBench for benchmark-module completeness. Do not edit files. Report actual missing/weak modules relative to: human audit/baseline, non-oracle executor, stats, task diversity/audit, failure mining, reproducibility, novelty framing. Include concrete file paths and priorities.
+Please audit local-workspace for benchmark-module completeness. Do not edit files. Report actual missing/weak modules relative to: human audit/baseline, non-oracle executor, stats, task diversity/audit, failure mining, reproducibility, novelty framing. Include concrete file paths and priorities.
 ```
 
 ## Reuse Notes

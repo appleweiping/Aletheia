@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\Uncertainty 仓库中快速检查 ProEx/ProMax/ELMRec official runner 的命令面、输出...
+# 在 local-workspace 仓库中快速检查 ProEx/ProMax/ELMRec official runner 的命令面、输出...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\Uncertainty 仓库中快速检查 ProEx/ProMax/ELMRec official runner 的命令面、输出文件名、导入 baseline_name/exp_name 约定和轻量证据打包所需文件。只读，不改文件。请报告：涉及 milestone、检查的文件、当前哪个 2026 baseline 可 run、哪个 blocked、每个域完成后的 import/build/package 命令骨架、table eligibility blockers。
+在 local-workspace 仓库中快速检查 ProEx/ProMax/ELMRec official runner 的命令面、输出文件名、导入 baseline_name/exp_name 约定和轻量证据打包所需文件。只读，不改文件。请报告：涉及 milestone、检查的文件、当前哪个 2026 baseline 可 run、哪个 blocked、每个域完成后的 import/build/package 命令骨架、table eligibility blockers。
 ```
 
 ## Reuse Notes

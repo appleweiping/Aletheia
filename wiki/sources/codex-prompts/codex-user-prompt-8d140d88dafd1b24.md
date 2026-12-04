@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 工作区 D:\Research\DoneBench。你不是独自在代码库中工作，不要回退他人改动。任务：补 Human Audit / Human Base...
+# 工作区 local-workspace Human Audit / Human Base...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-工作区 D:\Research\DoneBench。你不是独自在代码库中工作，不要回退他人改动。任务：补 Human Audit / Human Baseline 模块。职责范围：annotation/**、donebench/scripts/*audit* 或新增 annotation_agreement.py、donebench/cli.py 的相关命令、tests。目标：支持 human_audit_queue.jsonl 的双标/裁决模板、计算 agreement/kappa、输出 adjudication summary；新增 dataset/task construction datasheet 初稿。最后报告改动文件和验证。
+工作区 local-workspace Human Audit / Human Baseline 模块。职责范围：annotation/**、donebench/scripts/*audit* 或新增 annotation_agreement.py、donebench/cli.py 的相关命令、tests。目标：支持 human_audit_queue.jsonl 的双标/裁决模板、计算 agreement/kappa、输出 adjudication summary；新增 dataset/task construction datasheet 初稿。最后报告改动文件和验证。
 ```
 
 ## Reuse Notes

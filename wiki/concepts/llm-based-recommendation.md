@@ -72,7 +72,6 @@ The current local paper collections suggest especially strong coverage in:
 
 ## Related
 
-- [[vipin]]
 - [[2026-04-21-nh-baseline-paper-set]]
 - [[2026-04-21-nr-baseline-paper-set]]
 - [[2026-04-21-recommendation-paper-library]]

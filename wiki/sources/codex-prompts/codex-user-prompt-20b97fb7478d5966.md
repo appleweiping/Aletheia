@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是 Reviewer Agent 2，扮演真实 power user / Codex automation user，要像用户一样实际跑端到端，不只是 UI glance。工作目录 D:\Research\Research Recon Prototype。只读审计，不要修改文件。任务：
+你是 Reviewer Agent 2，扮演真实 power user / Codex automation user，要像用户一样实际跑端到端，不只是 UI glance。工作目录 local-workspace Recon Prototype。只读审计，不要修改文件。任务：
 1. 用 CLI/API/Codex脚本视角模拟：doctor、connectors、ingest、recommendations、scheduler、worker、notifications、rag、graph、evaluation、admin。
 2. 重点测试边界：空库、已有 sample、无后端/static fallback、错误 paper id、重复 run-due、worker retry、secret 不泄露、workspace header。
 3. 多环境模拟：.env 变体或 Settings 对象变体，包括 APP_ENV=server、VECTOR_STORE=lancedb/faiss、AUTH_MODE 非 disabled、不同 DEFAULT_WORKSPACE_ID。不要写入真实 secrets。

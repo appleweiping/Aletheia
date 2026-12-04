@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 只读探索任务，不要修改任何文件。工作目录是 D:\Research\Agent-AI4EDA，真正仓库很可能在 D:\Research\Agent-AI4...
+# 只读探索任务，不要修改任何文件。工作目录是 local-workspace local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-只读探索任务，不要修改任何文件。工作目录是 D:\Research\Agent-AI4EDA，真正仓库很可能在 D:\Research\Agent-AI4EDA\analog-agent。请梳理 analog-agent 当前项目结构、核心模块、README/配置/测试情况、明显的 toy/脆弱点、应清理或归档的旧内容类别。输出要短但具体，包含关键路径和建议默认工作文档（agent 每次开始应阅读的 3-6 个重要文档）。不要运行会修改 repo-tracked 文件的命令。
+只读探索任务，不要修改任何文件。工作目录是 local-workspace local-workspace analog-agent 当前项目结构、核心模块、README/配置/测试情况、明显的 toy/脆弱点、应清理或归档的旧内容类别。输出要短但具体，包含关键路径和建议默认工作文档（agent 每次开始应阅读的 3-6 个重要文档）。不要运行会修改 repo-tracked 文件的命令。
 ```
 
 ## Reuse Notes

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你在 D:\Research\DoneBench 做只读资源/相关工作侦察，不修改文件。请阅读 reports/agent_handoff.md 和 pa...
+# 你在 local-workspace 做只读资源/相关工作侦察，不修改文件。请阅读 reports/agent_handoff.md 和 pa...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你在 D:\Research\DoneBench 做只读资源/相关工作侦察，不修改文件。请阅读 reports/agent_handoff.md 和 paper/ 目录，然后整理与 DoneBench 最相关的顶会/高影响 benchmark/evaluation 论文线索：WebArena, OSWorld, WorkArena/WorkArena++, tau-bench, AgentBench/AgentEval, SWE-bench 或类似工作。重点回答：这些论文是否要求人工双标作为必备 gate？它们如何做 dataset/task validation、human/expert validation、LLM-as-judge 或 automatic grading？哪些做法可借鉴到 DoneBench。请列出可核查的论文/项目名称和建议引用位置，不要修改文件。
+你在 local-workspace 做只读资源/相关工作侦察，不修改文件。请阅读 reports/agent_handoff.md 和 paper/ 目录，然后整理与 DoneBench 最相关的顶会/高影响 benchmark/evaluation 论文线索：WebArena, OSWorld, WorkArena/WorkArena++, tau-bench, AgentBench/AgentEval, SWE-bench 或类似工作。重点回答：这些论文是否要求人工双标作为必备 gate？它们如何做 dataset/task validation、human/expert validation、LLM-as-judge 或 automatic grading？哪些做法可借鉴到 DoneBench。请列出可核查的论文/项目名称和建议引用位置，不要修改文件。
 ```
 
 ## Reuse Notes

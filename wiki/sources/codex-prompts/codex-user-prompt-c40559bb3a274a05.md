@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是并行审计子 agent。请在仓库 D:\Research\UncertaintyProtein-AI4S 中做只读代码/文档审计，不要修改文件。目标：...
+# 你是并行审计子 agent。请在仓库 local-workspace 中做只读代码/文档审计，不要修改文件。目标：...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是并行审计子 agent。请在仓库 D:\Research\UncertaintyProtein-AI4S 中做只读代码/文档审计，不要修改文件。目标：识别当前项目的核心科研主张、模块耦合问题、toy/不现实/命名混乱/重复堆叠的实验或文档，并建议一个更低耦合、更顶会级的项目重构方向。请重点阅读 README.md、protein_bo_conformal/docs 下的路线/架构/claim 文档、config/experiment、experiments、tests。输出要具体到目录/文件类别，不要泛泛而谈。
+你是并行审计子 agent。请在仓库 local-workspace 中做只读代码/文档审计，不要修改文件。目标：识别当前项目的核心科研主张、模块耦合问题、toy/不现实/命名混乱/重复堆叠的实验或文档，并建议一个更低耦合、更顶会级的项目重构方向。请重点阅读 README.md、protein_bo_conformal/docs 下的路线/架构/claim 文档、config/experiment、experiments、tests。输出要具体到目录/文件类别，不要泛泛而谈。
 ```
 
 ## Reuse Notes

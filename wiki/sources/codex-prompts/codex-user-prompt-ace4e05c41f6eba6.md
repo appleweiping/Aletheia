@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Read-only audit task in D:\Research\UncertaintyProtein-AI4S. Please inspect s...
+# Read-only audit task in local-workspace Please inspect s...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only audit task in D:\Research\UncertaintyProtein-AI4S. Please inspect server scripts and tests related to modern baselines/observation/low-N. Focus on: server/run_modern_baselines.ps1 placeholder behavior, server/run_lora_observer.ps1 adjudication requirement, server/run_low_n_audit.ps1 low-N matrix generation, and protein_bo_conformal/tests/test_observation_and_modern_baselines.py expected baseline counts/IDs. Do not edit files. Return the specific changes/tests you think are needed and any compatibility hazards.
+Read-only audit task in local-workspace Please inspect server scripts and tests related to modern baselines/observation/low-N. Focus on: server/run_modern_baselines.ps1 placeholder behavior, server/run_lora_observer.ps1 adjudication requirement, server/run_low_n_audit.ps1 low-N matrix generation, and protein_bo_conformal/tests/test_observation_and_modern_baselines.py expected baseline counts/IDs. Do not edit files. Return the specific changes/tests you think are needed and any compatibility hazards.
 ```
 
 ## Reuse Notes

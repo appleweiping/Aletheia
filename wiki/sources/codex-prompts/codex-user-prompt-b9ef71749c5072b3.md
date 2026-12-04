@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Repository: D:\Research\TGL-Rec. Review docs/configs for baseline fairness po...
+# Repository: local-workspace Review docs/configs for baseline fairness po...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Repository: D:\Research\TGL-Rec. Review docs/configs for baseline fairness policy. User wants to adopt senior's practical academic setting: get official source code; adapt to our dataset/protocol; unify LLM backbone to Qwen3-8B; use LoRA regime; use official/default hyperparameters for baselines; tune our method transparently; do not overclaim results. Return concrete files/phrases that need updates. Do not edit.
+Repository: local-workspace Review docs/configs for baseline fairness policy. User wants to adopt senior's practical academic setting: get official source code; adapt to our dataset/protocol; unify LLM backbone to Qwen3-8B; use LoRA regime; use official/default hyperparameters for baselines; tune our method transparently; do not overclaim results. Return concrete files/phrases that need updates. Do not edit.
 ```
 
 ## Reuse Notes

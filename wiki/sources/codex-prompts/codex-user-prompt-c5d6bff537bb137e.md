@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是 Research Recon Prototype 的“实现/编码 agent”。仓库在 D:\Research\Research Recon Pro...
+# 你是 Research Recon Prototype 的“实现/编码 agent”。仓库在 local-workspace Recon Pro...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是 Research Recon Prototype 的“实现/编码 agent”。仓库在 D:\Research\Research Recon Prototype。请审计当前代码，重点找出影响用户正常使用的前端/后端功能缺口。不要修改文件。输出：1) 已实现功能清单；2) 未实现或半实现功能清单；3) 建议优先修复的 5 个代码问题，注明文件路径。你不是唯一 agent，不要改动别人文件。
+你是 Research Recon Prototype 的“实现/编码 agent”。仓库在 local-workspace Recon Prototype。请审计当前代码，重点找出影响用户正常使用的前端/后端功能缺口。不要修改文件。输出：1) 已实现功能清单；2) 未实现或半实现功能清单；3) 建议优先修复的 5 个代码问题，注明文件路径。你不是唯一 agent，不要改动别人文件。
 ```
 
 ## Reuse Notes

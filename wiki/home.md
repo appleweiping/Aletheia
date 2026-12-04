@@ -1,83 +1,57 @@
 ---
-title: Vipin Wiki
+title: "VeriWiki"
 type: overview
 status: active
 created: 2026-04-21
-updated: 2026-05-10
+updated: 2026-12-03
 tags:
-  - wiki
+  - veriwiki
   - overview
+  - knowledge-compiler
 cssclasses:
   - dashboard
 ---
 
-# Vipin Wiki
+# VeriWiki
 
-This is a working knowledge dashboard for fast answers, slow ingest, research ideation, and project memory.
+**Provenance-Bound Incremental Epistemic Knowledge Compiler & Submodular Context Engine for AI Agents.**
 
 **Language:** English · [中文](./zh/) · [日本語](./ja/)
 
 > [!tip] Start here
-> Press `Ctrl+K` or `/` to search the whole public wiki. Use the graph and backlinks to move through related pages instead of reading the catalog from top to bottom.
+> Press `Ctrl+K` or `/` to search the compiled public knowledge graph. Use backlinks and typed semantic edges (`extends`, `supports`, `contradicts`, `compares`, `supersedes`) to traverse related concepts, sources, and benchmarks.
 
 ## Command Center
 
-| Lane | Use it for | Entry points |
+| Stage / Lane | Role in VeriWiki | Entry Points |
 | --- | --- | --- |
-| Fast answer | Answer from maintained pages before broad ingest. | [[index|Catalog]], [[queries-home]], [[local-project-roots]] |
-| Research | Reframe projects, inspect evidence boundaries, and search for stronger mechanisms. | [[research-projects]], [[research-ideation-policy]], [[2026-05-10-vipin-research-project-map]] |
-| Project routing | Locate local project roots by content nature without copying folders into the wiki. | [[local-project-roots]], [[weipingyan-portfolio]], [[undergraduate-projects-netherlands]] |
-| Durable ingest | Preserve reusable knowledge after the quick answer. | [[overview]], [[log]], [[synthesis-home]] |
+| **Epistemic Architecture** | Four-stage compiler design, Merkle DAG, contradiction auditing, and submodular context packaging. | [[veriwiki]], [[veriwiki-architecture]], [[incremental-merkle-compilation]], [[epistemic-contradiction-and-drift]], [[submodular-context-packaging]] |
+| **System Comparisons & Benchmarks** | Side-by-side evaluation against Chunk RAG, Prompt-Only LLM Wikis, GraphRAG, and Temporal Memory Graphs. | [[agentic-knowledge-systems-2026]], [[llm-wiki-vs-rag]], [[veriwiki-corpus-benchmark]] |
+| **Fast Grounded Queries** | Reusable technical Q&A compiled from maintained pages with live SHA-256 provenance. | [[queries-home]], [[how-veriwiki-prevents-silent-cascade-drift]], [[when-to-use-submodular-context-packaging-over-top-k-rag]], [[how-to-connect-veriwiki-mcp-server-to-coding-agents]] |
+| **AI & Systems Knowledge Corpus** | Curated public corpora across LLMs, Agentic Reasoning, Uncertainty-Aware Recommendation, OpenAI Cookbook, and Modern Web Frameworks. | [[index|Catalog]], [[topics-home]], [[overview]], [[log]] |
 
-## Active Research Map
+## Active Technical Domains
 
-- [[uncertainty]] - Task-grounded calibrated uncertainty for LLM-based recommendation.
-- [[truce-rec]] - Uncertainty-aware generative recommendation with strict evidence gates.
-- [[tgl-rec]] - Temporal graph-to-language recommendation focused on next-need transitions.
-- [[analog-agent]] - Layered AI4EDA analog circuit design agent.
-- [[donebench]] - Specification-grounding benchmark for tool-using agents.
-- [[uncertaintyprotein-ai4s]] - AI4S protein optimization under feedback shift.
-- [[protein-optimization-feedback-shift]] - Conceptual page for uncertainty-aware closed-loop protein sequence optimization.
+- **Epistemic Knowledge Compilation** — [[veriwiki-architecture]], [[llm-wiki]], [[personal-knowledge-systems]], [[obsidian-feature-parity]]
+- **LLM-Based Recommendation & Calibrated Uncertainty** — [[llm-based-recommendation]], [[2026-04-21-llm-rec-research-map]], [[uncertainty]], [[truce-rec]], [[tgl-rec]]
+- **Agentic Reasoning & Benchmarks** — [[shunyu-yao-public-corpora]], [[shunyu-yao-paper-map]], [[donebench]], [[analog-agent]], [[paper-orchestra]]
+- **Foundational AI & Prompt Engineering** — [[karpathy-public-work]], [[karpathy-idea-map]], [[openai-cookbook]], [[codex-prompt-corpus]]
+- **Modern Documentation & Web Shells** — [[frontend-frameworks-public]], [[frontend-framework-reuse-map]], [[quartz]], [[astro]], [[nextjs]]
 
-## Knowledge Shortcuts
-
-- [[frontend-frameworks-public]] - Curated public corpus for reusable frontend project shells, docs/wiki frameworks, app frameworks, build tooling, and release ideas.
-
+## Quick Navigation
 
 | I want to... | Open |
 | --- | --- |
-| see every public page | [[index|Catalog]] |
-| resume saved Q&A | [[queries-home]] |
-| browse topic clusters | [[topics-home]] |
-| compare tradeoffs | [[comparisons-home]] |
-| read long-running synthesis | [[synthesis-home]] |
-| inspect recent maintenance | [[log]] |
-| understand repo structure | [[overview]] |
+| browse every compiled public page | [[index|Master Catalog]] |
+| inspect VeriWiki's compiler stages | [[veriwiki-architecture]] |
+| compare RAG vs. GraphRAG vs. VeriWiki | [[agentic-knowledge-systems-2026]] |
+| read compiled technical Q&A | [[queries-home]] |
+| explore domain clusters | [[topics-home]] |
+| inspect recent compilation logs | [[log]] |
 
-## Recent Durable Answers
+## Operating Principles
 
-- [[2026-05-08-which-umn-meal-plan-to-choose]]
-- [[2026-05-08-how-to-choose-umn-apartment-vs-residence-hall-for-private-bedroom]]
-- [[2026-05-08-how-to-integrate-venus-basestation-with-team-gitlab]]
-- [[2026-05-05-how-to-solve-oauth-rt-rbac-security-quiz]]
-- [[2026-05-05-how-to-understand-quantization-and-bit-rate]]
-
-## Active Questions
-
-- How should uncertainty be represented when it must improve decisions rather than only calibration metrics?
-- Which current research project should be radically reframed instead of incrementally polished?
-- Which top-conference projects or strong open-source systems should inform the next research move?
-- Which repeated course/project questions should become durable topic pages?
-- Which public pages are useful but stale, and which low-value pages should be proposed for deletion?
-
-## Operating Rules
-
-- Fast answer first, durable ingest second.
-- Public `wiki/` is the website source; private/raw layers stay out of the public build.
-- Use live rescans before current-state claims about external local roots.
-- For abstract or general research/project prompts, look outward to strong GitHub projects and top-conference paper projects for inspiration, then synthesize without copying.
-- Do not delete information without explicit user approval; preserve useful old information through annotation, archiving, or merging.
-
-## How This Site Works
-
-The public site is built with Quartz from the maintained Markdown wiki. It preserves wikilinks, search, backlinks, tags, and graph navigation while keeping raw and private materials out of the published artifact.
+- **Compile once, verify continuously**: Raw sources compile into provenance-bound Markdown pages tracked by a Tarjan-SCC Merkle DAG.
+- **Explicit epistemic status**: Non-trivial claims declare `EXTRACTED`, `INFERRED`, `AMBIGUOUS`, or `UNVERIFIED`, and debated pages preserve `## Counterpoints and Gaps`.
+- **Budgeted submodular grounding**: Agent context packs (`[W1..Wk]`) maximize IDF query coverage while penalizing pairwise redundancy and rebinding live SHA-256 digests.
+- **Strict public/private isolation**: Physical confinement, symlink rejection, and pre-ingest secret scrubbing keep private data out of public builds.

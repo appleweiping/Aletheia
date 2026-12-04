@@ -1,59 +1,16 @@
-# Contributions
+# Contributions & Prior Art
 
-This file records external ideas that materially influenced the design of `WEIPING_WIKI` / `Weiping Wiki`.
+External paradigms and algorithmic foundations that informed **VeriWiki** (`veriwiki`). No upstream source code is copied; all compiler, verification, ranking, and MCP modules in `src/veriwiki/` are clean-room standard-library implementations.
 
-Historical aliases preserved for attribution and compatibility: `vipin wiki`, `vipinknowledge`, and `vipin-wiki`.
+## Foundational Paradigms & Inspirations
 
-## Karpathy LLM Wiki
-
-- Source: [karpathy / llm-wiki.md](https://gist.github.com/karpathy)
-- Adopted ideas:
-  - raw / wiki / schema three-layer model
-  - ingest / query / lint as core operations
-  - persistent markdown as a compounding knowledge artifact instead of query-time-only RAG
-
-## Community Extensions Adopted Here
-
-- Personalization as a first-class layer
-  - inspired by the "source + reader profile + template" idea in the user-provided commentary
-  - implemented here as [reader-context.md](/D:/Research/vipin's knowledgebase/reader-context.md)
-- Layered context budgets
-  - inspired by the L0/L1/L2/L3 progressive disclosure idea in the user-provided commentary
-  - implemented here via `scripts/wiki-context.py`
-- Dual-output workflow
-  - inspired by the "user output plus wiki update" rule in the user-provided commentary
-  - documented in `WORKFLOWS.md` and `.wiki-schema.md`
-- Divergence check / counterarguments
-  - inspired by the "counterarguments and data gaps" suggestion in the user-provided commentary
-  - enforced by templates and lint rules
-- Source-type-aware ingest
-  - strengthened by community commentary about classifying sources before extraction
-  - implemented via `scripts/source-registry.tsv`
-- Structured search and machine-readable catalog
-  - inspired by comments about scale limits of plain index-only navigation
-  - implemented via `scripts/wiki-catalog.py` and `scripts/wiki-search.py`
-- Quartz publishing layer
-  - informed by Quartz support for Obsidian-style Markdown, backlinks, graph navigation, and full-text search
-  - implemented through `site/` as a publishing adapter for the public `wiki/` layer
-- Harness-style operating discipline
-  - adapted as staged delivery, explicit validation gates, scoped commits, and clear component boundaries
-  - implemented in `WORKFLOWS.md`, `AGENTS.md`, and the shared script core
-- Agent/context routing
-  - informed by agentic context management and prompt-caching principles
-  - implemented as a fast-answer-first route that loads only index, catalog, search hits, and selected pages before optional durable ingest
-
-## Related Repositories Reviewed
-
-- [sdyckjq-lab/llm-wiki-skill](https://github.com/sdyckjq-lab/llm-wiki-skill)
-- [Astro-Han/karpathy-llm-wiki](https://github.com/Astro-Han/karpathy-llm-wiki)
-
-## Design Principle
-
-This repository is not trying to mirror any one public repo exactly.
-
-Instead, it selectively absorbs ideas that improve:
-
-- knowledge quality
-- maintenance discipline
-- public/private safety
-- long-term usability in a real personal knowledge base
+- **Karpathy LLM Wiki Pattern** ([karpathy/llm-wiki.md](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f))
+  - Three-layer separation (`raw/`, `wiki/`, schema) and persistent Markdown compilation instead of stateless query-time chunk RAG.
+- **Incremental Build Systems (Salsa / Bazel) & Tarjan SCC Condensation**
+  - Inspired VeriWiki's cycle-safe `merkle_sha256` dependency DAG and topological dirty-propagation rebuild planner (`src/veriwiki/compiler.py`).
+- **Signed Social / Epistemic Balance Theory & Belief Revision**
+  - Informed VeriWiki's signed `supports`/`contradicts` triangle tension detector, claim polarity divergence audit, supersession chain checker, and corroboration-weighted retention curve (`src/veriwiki/verifier.py`).
+- **Monotone Submodular Facility Location & Maximal Marginal Relevance (Lin & Bilmes, Carbonell & Goldstein)**
+  - Grounded VeriWiki's cost-normalized lazy-greedy section selector (`submodular_select_excerpts` in `src/veriwiki/packager.py`), combining 5-field BM25F and Hub-Penalized Typed Personalized PageRank under strict character budgets.
+- **Model Context Protocol (MCP) & Dual-Stack Markdown Publishing**
+  - Informed the zero-dependency JSON-RPC 2.0 Stdio MCP server (`src/veriwiki/mcp_server.py`), Obsidian vault parity (`src/veriwiki/obsidian.py`), and [Quartz v4](https://quartz.jzhao.xyz/) static site adapter (`site/`).

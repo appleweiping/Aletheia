@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是 Research Recon Prototype 的项目 reviewer。请在仓库 D:\Research\Research Recon Prot...
+# 你是 Research Recon Prototype 的项目 reviewer。请在仓库 local-workspace Recon Prot...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是 Research Recon Prototype 的项目 reviewer。请在仓库 D:\Research\Research Recon Prototype 中工作。严格按 AGENTS.md、README.md、docs/CHANGE_MANAGEMENT.md、docs/DEPLOYMENT_MODES.md、docs/REFERENCE_AUDIT.md 审计。你要结合真实用户会遇到的问题，对项目做尖锐 review：核心问题、缺漏功能、与 paper-qa/GROBID/LanceDB/FAISS/Haystack/Zotero/daily arXiv 类项目相比的差距、当前哪些说法夸大、哪些功能是 toy、哪些必须顶级实现。不要改文件。输出：按 P0/P1/P2 排序的 report，给出文件/模块引用和可执行修复建议。
+你是 Research Recon Prototype 的项目 reviewer。请在仓库 local-workspace Recon Prototype 中工作。严格按 AGENTS.md、README.md、docs/CHANGE_MANAGEMENT.md、docs/DEPLOYMENT_MODES.md、docs/REFERENCE_AUDIT.md 审计。你要结合真实用户会遇到的问题，对项目做尖锐 review：核心问题、缺漏功能、与 paper-qa/GROBID/LanceDB/FAISS/Haystack/Zotero/daily arXiv 类项目相比的差距、当前哪些说法夸大、哪些功能是 toy、哪些必须顶级实现。不要改文件。输出：按 P0/P1/P2 排序的 report，给出文件/模块引用和可执行修复建议。
 ```
 
 ## Reuse Notes

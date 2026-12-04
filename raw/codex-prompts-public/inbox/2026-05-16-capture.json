@@ -389,7 +389,7 @@
       "title": "Files mentioned by the user:",
       "length": 210,
       "public_handling": "public-fulltext-selected-redact-secrets",
-      "text": "# Files mentioned by the user:\n\n## donebench_codex_execution_pack.md: C:/Users/admin/Downloads/donebench_codex_execution_pack.md\n\n## My request for Codex:\ngithub 仓库 https://github.com/appleweiping/donebench.git",
+      "text": "# Files mentioned by the user:\n\n## donebench_codex_execution_pack.md: C:local-workspace My request for Codex:\ngithub 仓库 https://github.com/appleweiping/donebench.git",
       "truncated": false
     },
     {
@@ -559,7 +559,7 @@
       "title": "Files mentioned by the user:",
       "length": 234,
       "public_handling": "public-fulltext-selected-redact-secrets",
-      "text": "# Files mentioned by the user:\n\n## design_report.zip: C:/Users/admin/Downloads/design_report.zip\n\n## brainstorming.zip: C:/Users/admin/Downloads/brainstorming.zip\n\n## My request for Codex:\n你用的如果是payload没改过的话应该就是对的，或者你对一下看看，还有什么我要改的，改好",
+      "text": "# Files mentioned by the user:\n\n## design_report.zip: C:local-workspace brainstorming.zip: C:local-workspace My request for Codex:\n你用的如果是payload没改过的话应该就是对的，或者你对一下看看，还有什么我要改的，改好",
       "truncated": false
     },
     {
@@ -5455,7 +5455,7 @@
       "title": "Files mentioned by the user:",
       "length": 200,
       "public_handling": "public-fulltext-selected-redact-secrets",
-      "text": "# Files mentioned by the user:\n\n## UMN_CS_BSCompSc_APAS_summary_2026-05-11.md: C:/Users/admin/Downloads/UMN_CS_BSCompSc_APAS_summary_2026-05-11.md\n\n## My request for Codex:\n把这个放到wiki里，完整的放到该放的地方，这次别动他",
+      "text": "# Files mentioned by the user:\n\n## UMN_CS_BSCompSc_APAS_summary_2026-05-11.md: C:local-workspace My request for Codex:\n把这个放到wiki里，完整的放到该放的地方，这次别动他",
       "truncated": false
     },
     {
@@ -5472,7 +5472,7 @@
       "title": "Files mentioned by the user:",
       "length": 392,
       "public_handling": "public-fulltext-selected-redact-secrets",
-      "text": "# Files mentioned by the user:\n\n## prompt-wiki-codex-build-spec.md: C:/Users/admin/Downloads/prompt-wiki-codex-build-spec.md\n\n## My request for Codex:\n这个是我刚才和gpt讨论出来的一版项目的计划，另外有没有什么办法就是每次我在codex上的prompt他都能自动追踪到，即便不在promptwiki项目的codex聊天框里面，甚至使用别的ai软件的prompt他也能追踪到。比方说我现在这个prompt就是在promptwiki的聊天框内的，但我有时候基本是在别的聊天框工作，甚至我是在比如gpt gemini的聊天框里工作的，那这个时候我总不能每次都把我的prompt在复制一遍给你这边吧，太麻烦了。这就是一个我刚想补充的一个痛点",
+      "text": "# Files mentioned by the user:\n\n## prompt-wiki-codex-build-spec.md: C:local-workspace My request for Codex:\n这个是我刚才和gpt讨论出来的一版项目的计划，另外有没有什么办法就是每次我在codex上的prompt他都能自动追踪到，即便不在promptwiki项目的codex聊天框里面，甚至使用别的ai软件的prompt他也能追踪到。比方说我现在这个prompt就是在promptwiki的聊天框内的，但我有时候基本是在别的聊天框工作，甚至我是在比如gpt gemini的聊天框里工作的，那这个时候我总不能每次都把我的prompt在复制一遍给你这边吧，太麻烦了。这就是一个我刚想补充的一个痛点",
       "truncated": false
     },
     {

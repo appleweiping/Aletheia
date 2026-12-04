@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 只读规划任务。仓库路径 D:\Research\Research Recon Prototype。作为“评审 agent”，审查给 Research Re...
+# 只读规划任务。仓库路径 local-workspace Recon Prototype。作为“评审 agent”，审查给 Research Re...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-只读规划任务。仓库路径 D:\Research\Research Recon Prototype。作为“评审 agent”，审查给 Research Recon 加入 2025/2026 LLM4Rec 思想可能造成的架构、隐私、成本、可解释性、静态模式和多环境风险。不要编辑文件。输出必须按严重程度列风险和缓解建议，中文回答。
+只读规划任务。仓库路径 local-workspace Recon Prototype。作为“评审 agent”，审查给 Research Recon 加入 2025/2026 LLM4Rec 思想可能造成的架构、隐私、成本、可解释性、静态模式和多环境风险。不要编辑文件。输出必须按严重程度列风险和缓解建议，中文回答。
 ```
 
 ## Reuse Notes

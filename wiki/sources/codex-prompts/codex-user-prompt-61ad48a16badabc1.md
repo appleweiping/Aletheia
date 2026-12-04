@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\Agent-AI4EDA\analog-agent 中快速检查 world model 相关代码结构，回答：1) 适合新增 d...
+# 在 local-workspace 中快速检查 world model 相关代码结构，回答：1) 适合新增 d...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\Agent-AI4EDA\analog-agent 中快速检查 world model 相关代码结构，回答：1) 适合新增 deterministic latent-state projection/diagnostics 模块的位置和应复用的数据类型；2) 最小单元测试应放哪里、如何构造现有 WorldState/候选对象；3) 有没有现有类似功能避免重复。只读，不修改文件。
+在 local-workspace 中快速检查 world model 相关代码结构，回答：1) 适合新增 deterministic latent-state projection/diagnostics 模块的位置和应复用的数据类型；2) 最小单元测试应放哪里、如何构造现有 WorldState/候选对象；3) 有没有现有类似功能避免重复。只读，不修改文件。
 ```
 
 ## Reuse Notes

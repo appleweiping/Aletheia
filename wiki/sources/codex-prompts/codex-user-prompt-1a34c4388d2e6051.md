@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\Uncertainty, do a quick reviewer/auditor pass for the SETRec o...
+# In local-workspace do a quick reviewer/auditor pass for the SETRec o...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\Uncertainty, do a quick reviewer/auditor pass for the SETRec official adapter issue. Read docs/paper_claims_and_status.md, docs/baseline_protocol.md if needed, and inspect the SETRec runner/provenance path. Report any claim/table eligibility concerns and what evidence must be required after the code fix. Do not edit files.
+In local-workspace do a quick reviewer/auditor pass for the SETRec official adapter issue. Read docs/paper_claims_and_status.md, docs/baseline_protocol.md if needed, and inspect the SETRec runner/provenance path. Report any claim/table eligibility concerns and what evidence must be required after the code fix. Do not edit files.
 ```
 
 ## Reuse Notes

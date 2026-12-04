@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Repository: D:\Research\TGL-Rec. Audit handoff/server docs for what a future...
+# Repository: local-workspace Audit handoff/server docs for what a future...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Repository: D:\Research\TGL-Rec. Audit handoff/server docs for what a future Codex agent needs to know: cannot see server, must give commands to user, user pastes logs/errors, auto push to GitHub, update docs after completed work, use multi-agent for nontrivial tasks, avoid toy experiments. Do not edit. Return P0 doc gaps.
+Repository: local-workspace Audit handoff/server docs for what a future Codex agent needs to know: cannot see server, must give commands to user, user pastes logs/errors, auto push to GitHub, update docs after completed work, use multi-agent for nontrivial tasks, avoid toy experiments. Do not edit. Return P0 doc gaps.
 ```
 
 ## Reuse Notes

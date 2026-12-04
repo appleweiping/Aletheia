@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 只做只读诊断，不要编辑文件。你是 UX / Game Feel Agent。仓库路径：D:\Game_develop\Chronicles of Many...
+# 只做只读诊断，不要编辑文件。你是 UX / Game Feel Agent。仓库路径：local-workspace of Many...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-只做只读诊断，不要编辑文件。你是 UX / Game Feel Agent。仓库路径：D:\Game_develop\Chronicles of Many Ages。请阅读 src/coma_engine/gui，尤其 render/main_window.py、panels、widgets、map_scene/map_view、interaction、presentation、sync。判断当前 UI 是不是游戏界面、玩家如何操作、信息层级是否可理解。提出可在当前仓库落地的 Reforged Core 游戏式 shell、地图、事件卡、干预面板、时间线、后果追踪方案。
+只做只读诊断，不要编辑文件。你是 UX / Game Feel Agent。仓库路径：local-workspace of Many Ages。请阅读 src/coma_engine/gui，尤其 render/main_window.py、panels、widgets、map_scene/map_view、interaction、presentation、sync。判断当前 UI 是不是游戏界面、玩家如何操作、信息层级是否可理解。提出可在当前仓库落地的 Reforged Core 游戏式 shell、地图、事件卡、干预面板、时间线、后果追踪方案。
 ```
 
 ## Reuse Notes

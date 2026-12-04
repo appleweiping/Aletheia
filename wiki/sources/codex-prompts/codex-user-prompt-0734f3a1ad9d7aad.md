@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Audit D:\Research\TGL-Rec for baseline provenance schema/config locations. Fo...
+# Audit local-workspace for baseline provenance schema/config locations. Fo...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Audit D:\Research\TGL-Rec for baseline provenance schema/config locations. Focus on src/llm4rec/baselines/reference_methods.py, configs/experiments/paper_lora_8b_reference*.yaml, docs/reference*.md, and any prediction/run metadata schema that should include official_code_url/status, base_model_policy, adapter_training_policy, scoring_policy, protocol controls. Return recommended minimal changes. Do not edit files.
+Audit local-workspace for baseline provenance schema/config locations. Focus on src/llm4rec/baselines/reference_methods.py, configs/experiments/paper_lora_8b_reference*.yaml, docs/reference*.md, and any prediction/run metadata schema that should include official_code_url/status, base_model_policy, adapter_training_policy, scoring_policy, protocol controls. Return recommended minimal changes. Do not edit files.
 ```
 
 ## Reuse Notes

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是顶会 reviewer 子 agent，只读仓库 D:\Research\UncertaintyProtein-AI4S，不要修改。基于用户最新要求进...
+# 你是顶会 reviewer 子 agent，只读仓库 local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是顶会 reviewer 子 agent，只读仓库 D:\Research\UncertaintyProtein-AI4S，不要修改。基于用户最新要求进行严苛审稿：当前项目缺少 observation stage、LLM4Protein 思维、小模型训练、现代2025/2026强baseline、自己的method。请审计现有代码/文档，提出必须新增的最小但高质量框架：1) observation阶段应怎样设计，2) baseline至少8个应如何分类，3) method应怎样从观察痛点自然导出，4) 当前哪些内容应降级/删除。请输出可执行验收标准和reviewer会拒稿的点。
+你是顶会 reviewer 子 agent，只读仓库 local-workspace observation stage、LLM4Protein 思维、小模型训练、现代2025/2026强baseline、自己的method。请审计现有代码/文档，提出必须新增的最小但高质量框架：1) observation阶段应怎样设计，2) baseline至少8个应如何分类，3) method应怎样从观察痛点自然导出，4) 当前哪些内容应降级/删除。请输出可执行验收标准和reviewer会拒稿的点。
 ```
 
 ## Reuse Notes

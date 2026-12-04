@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Read-only exploration task for cleanup planning. Do not modify files. In D:\R...
+# Read-only exploration task for cleanup planning. Do not modify files. In local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only exploration task for cleanup planning. Do not modify files. In D:\Research\Prompt wiki, inspect tree, package manifests, docs, tests, wiki generated outputs, browser extension, local API, scripts. Identify candidate files/directories that may be redundant if the product becomes a prompt-kernel plus vipin-style frontend/wiki shell. Distinguish safe-to-delete generated artifacts from risky/core files and list prerequisites before deletion. Return concise findings with file references.
+Read-only exploration task for cleanup planning. Do not modify files. In local-workspace wiki, inspect tree, package manifests, docs, tests, wiki generated outputs, browser extension, local API, scripts. Identify candidate files/directories that may be redundant if the product becomes a prompt-kernel plus vipin-style frontend/wiki shell. Distinguish safe-to-delete generated artifacts from risky/core files and list prerequisites before deletion. Return concise findings with file references.
 ```
 
 ## Reuse Notes

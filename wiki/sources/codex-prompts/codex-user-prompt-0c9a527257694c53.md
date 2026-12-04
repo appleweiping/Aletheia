@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 只读规划任务。仓库路径 D:\Research\Research Recon Prototype。作为“doc-gardening / 清理 agent”...
+# 只读规划任务。仓库路径 local-workspace Recon Prototype。作为“doc-gardening / 清理 agent”...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-只读规划任务。仓库路径 D:\Research\Research Recon Prototype。作为“doc-gardening / 清理 agent”，检查是否有命名、能力声明、静态 fallback、capabilities、API 文案容易造成“已实现顶会 LLM4Rec”的误导。规划清理和一致性更新。不要编辑文件。中文回答。
+只读规划任务。仓库路径 local-workspace Recon Prototype。作为“doc-gardening / 清理 agent”，检查是否有命名、能力声明、静态 fallback、capabilities、API 文案容易造成“已实现顶会 LLM4Rec”的误导。规划清理和一致性更新。不要编辑文件。中文回答。
 ```
 
 ## Reuse Notes

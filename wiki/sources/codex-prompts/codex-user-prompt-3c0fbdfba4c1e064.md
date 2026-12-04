@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\TRUCE-Rec 中整理当前 README、docs/PHASE_HANDOFF.md、docs/qwen3_lora_co...
+# 在 local-workspace 中整理当前 README、docs/PHASE_HANDOFF.md、docs/qwen3_lora_co...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\TRUCE-Rec 中整理当前 README、docs/PHASE_HANDOFF.md、docs/qwen3_lora_controlled_baselines.md、docs/server_next_commands.md、docs/external_project_baseline_packets.md 的现状。输出：1) README 需要更新的要点；2) 当前 baseline 清单和状态；3) 后续 official-native controlled 工作清单。只读，不改文件。
+在 local-workspace 中整理当前 README、docs/PHASE_HANDOFF.md、docs/qwen3_lora_controlled_baselines.md、docs/server_next_commands.md、docs/external_project_baseline_packets.md 的现状。输出：1) README 需要更新的要点；2) 当前 baseline 清单和状态；3) 后续 official-native controlled 工作清单。只读，不改文件。
 ```
 
 ## Reuse Notes

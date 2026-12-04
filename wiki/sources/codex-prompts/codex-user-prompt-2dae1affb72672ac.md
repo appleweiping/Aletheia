@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\Uncertainty, inspect the existing official runner patterns and...
+# In local-workspace inspect the existing official runner patterns and...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\Uncertainty, inspect the existing official runner patterns and SETRec-related code. Do not edit files. Report the minimal files and integration points needed to add a SETRec official runner, including argparse flags, adapter dispatch, tests, and any pitfalls around official-vs-style labeling. Focus on local repository patterns, not external literature.
+In local-workspace inspect the existing official runner patterns and SETRec-related code. Do not edit files. Report the minimal files and integration points needed to add a SETRec official runner, including argparse flags, adapter dispatch, tests, and any pitfalls around official-vs-style labeling. Focus on local repository patterns, not external literature.
 ```
 
 ## Reuse Notes

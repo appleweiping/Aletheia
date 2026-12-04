@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\TRUCE-Rec 只读审计四域/Week8 same-candidate 数据接入路径。重点看 docs/week8_lar...
+# 在 local-workspace 只读审计四域/Week8 same-candidate 数据接入路径。重点看 docs/week8_lar...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\TRUCE-Rec 只读审计四域/Week8 same-candidate 数据接入路径。重点看 docs/week8_large_same_candidate_protocol.md、scripts/convert_week8_same_candidate_to_truce.py、相关 tests/configs。输出：服务器上 beauty/electronics/books/movies 10000user 100negative 的接入计划、风险、需要补的命令和验收标准。不要改文件。
+在 local-workspace 只读审计四域/Week8 same-candidate 数据接入路径。重点看 docs/week8_large_same_candidate_protocol.md、scripts/convert_week8_same_candidate_to_truce.py、相关 tests/configs。输出：服务器上 beauty/electronics/books/movies 10000user 100negative 的接入计划、风险、需要补的命令和验收标准。不要改文件。
 ```
 
 ## Reuse Notes

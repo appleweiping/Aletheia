@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\TRUCE-Rec, inspect AGENTS.md, README.md, docs/PHASE_HANDOFF.md...
+# In local-workspace inspect AGENTS.md, README.md, docs/PHASE_HANDOFF.md...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\TRUCE-Rec, inspect AGENTS.md, README.md, docs/PHASE_HANDOFF.md, docs/submission_roadmap.md, docs/qwen3_lora_controlled_baselines.md, docs/server_next_commands.md, and docs/RESEARCH_IDEA.md. Identify exactly where to add durable project memory so future agents remember: big direction, senior advice on fair baselines, no toy work, multi-agent collaboration for nontrivial tasks, server workflow limits, official baselines, Ours framework, large-scale four-domain plan, and update discipline. Do not edit. Return concise file/section recommendations and any stale/conflicting text to fix.
+In local-workspace inspect AGENTS.md, README.md, docs/PHASE_HANDOFF.md, docs/submission_roadmap.md, docs/qwen3_lora_controlled_baselines.md, docs/server_next_commands.md, and docs/RESEARCH_IDEA.md. Identify exactly where to add durable project memory so future agents remember: big direction, senior advice on fair baselines, no toy work, multi-agent collaboration for nontrivial tasks, server workflow limits, official baselines, Ours framework, large-scale four-domain plan, and update discipline. Do not edit. Return concise file/section recommendations and any stale/conflicting text to fix.
 ```
 
 ## Reuse Notes

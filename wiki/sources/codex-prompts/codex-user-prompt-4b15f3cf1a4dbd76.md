@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\TRUCE-Rec, audit documentation entrypoints: docs/PROJECT_MEMOR...
+# In local-workspace audit documentation entrypoints: docs/PROJECT_MEMOR...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\TRUCE-Rec, audit documentation entrypoints: docs/PROJECT_MEMORY.md, docs/submission_roadmap.md, docs/top_conference_review_plan.md, docs/server_execution_matrix.md, README.md, AGENTS.md. Recommend exact places to add the user's new rule: agents may carefully study senior-recommended/other top-conference projects, but only as inspiration; Ours must not be a stitched/copy/paste method. Also add two most important milestones: observation validation across base Qwen3 and four baselines; formal Ours method/baseline fair training/eval. Do not edit files.
+In local-workspace audit documentation entrypoints: docs/PROJECT_MEMORY.md, docs/submission_roadmap.md, docs/top_conference_review_plan.md, docs/server_execution_matrix.md, README.md, AGENTS.md. Recommend exact places to add the user's new rule: agents may carefully study senior-recommended/other top-conference projects, but only as inspiration; Ours must not be a stitched/copy/paste method. Also add two most important milestones: observation validation across base Qwen3 and four baselines; formal Ours method/baseline fair training/eval. Do not edit files.
 ```
 
 ## Reuse Notes

@@ -1,35 +1,15 @@
-#!/usr/bin/env python
+#!/usr/bin/env python3
+"""Compatibility wrapper for `veriwiki compile`."""
 from __future__ import annotations
 
-import argparse
-import json
 import sys
+from pathlib import Path
 
-from wiki_core import build_catalog, resolve_root
+_SRC = Path(__file__).resolve().parent.parent / "src"
+if str(_SRC) not in sys.path:
+    sys.path.insert(0, str(_SRC))
 
-
-def main() -> None:
-    if hasattr(sys.stdout, "reconfigure"):
-        sys.stdout.reconfigure(encoding="utf-8")
-
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--root", default=".")
-    parser.add_argument("--output", default="wiki/catalog.json")
-    parser.add_argument("--stdout", action="store_true")
-    args = parser.parse_args()
-
-    root = resolve_root(args.root)
-    catalog = build_catalog(root)
-
-    if args.stdout:
-        print(json.dumps(catalog, ensure_ascii=False, indent=2))
-        return
-
-    output = (root / args.output).resolve()
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(json.dumps(catalog, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(output)
-
+from veriwiki.cli import main  # noqa: E402
 
 if __name__ == "__main__":
-    main()
+    main(["compile", *sys.argv[1:]])

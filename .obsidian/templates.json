@@ -1,3 +1,5 @@
 {
-  "folder": "wiki/_templates"
+  "folder": "wiki/_templates",
+  "dateFormat": "YYYY-MM-DD",
+  "timeFormat": "HH:mm"
 }

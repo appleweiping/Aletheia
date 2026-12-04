@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是 Experiment/Artifact agent。请在 D:\Research\DoneBench 中只读分析 configs、CLI、repor...
+# 你是 Experiment/Artifact agent。请在 local-workspace 中只读分析 configs、CLI、repor...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是 Experiment/Artifact agent。请在 D:\Research\DoneBench 中只读分析 configs、CLI、reports、paper tables、annotation。重点提出如何让用户后续一键跑：pilot -> full -> postprocess -> paper tables，且可 resume、多并发、不返工。请输出具体 CLI/suite/report gaps 和建议的工程改动。不要改文件。
+你是 Experiment/Artifact agent。请在 local-workspace 中只读分析 configs、CLI、reports、paper tables、annotation。重点提出如何让用户后续一键跑：pilot -> full -> postprocess -> paper tables，且可 resume、多并发、不返工。请输出具体 CLI/suite/report gaps 和建议的工程改动。不要改文件。
 ```
 
 ## Reuse Notes

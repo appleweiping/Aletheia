@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Please act as Reviewer 2 for D:\Research\DoneBench. Do not edit files. Compar...
+# Please act as Reviewer 2 for local-workspace Do not edit files. Compar...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Please act as Reviewer 2 for D:\Research\DoneBench. Do not edit files. Compare the project framing to top-conference agent benchmark standards and identify risks of being toy/thin/stitched together. Focus on concrete repo evidence and what must be added before submission.
+Please act as Reviewer 2 for local-workspace Do not edit files. Compare the project framing to top-conference agent benchmark standards and identify risks of being toy/thin/stitched together. Focus on concrete repo evidence and what must be added before submission.
 ```
 
 ## Reuse Notes

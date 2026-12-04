@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\Uncertainty, inspect main_train_score_setrec_upstream_adapter....
+# In local-workspace inspect main_train_score_setrec_upstream_adapter....
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\Uncertainty, inspect main_train_score_setrec_upstream_adapter.py and tests/test_setrec_official_runner.py. Focus only on the SETRec Qwen/Transformers compatibility wrapper around Qwen2DecoderLayer/Qwen2Attention. Explain why the current server error `ValueError: too many values to unpack (expected 4)` in transformers/integrations/sdpa_attention.py likely happens, and recommend the smallest robust patch plus test cases. Do not edit files.
+In local-workspace inspect main_train_score_setrec_upstream_adapter.py and tests/test_setrec_official_runner.py. Focus only on the SETRec Qwen/Transformers compatibility wrapper around Qwen2DecoderLayer/Qwen2Attention. Explain why the current server error `ValueError: too many values to unpack (expected 4)` in transformers/integrations/sdpa_attention.py likely happens, and recommend the smallest robust patch plus test cases. Do not edit files.
 ```
 
 ## Reuse Notes

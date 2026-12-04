@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你在 D:\Research\DoneBench 做只读审查，不修改文件。请以顶会 ML/NLP/AI benchmark 论文审稿人视角审这个项目：先读...
+# 你在 local-workspace 做只读审查，不修改文件。请以顶会 ML/NLP/AI benchmark 论文审稿人视角审这个项目：先读...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你在 D:\Research\DoneBench 做只读审查，不修改文件。请以顶会 ML/NLP/AI benchmark 论文审稿人视角审这个项目：先读 reports/agent_handoff.md、reports/task_repair_summary.md、reports/full_run_readiness.json、paper/ 目录的主要 tex/md（如果存在），再给出：1) 当前最强贡献点；2) 最可能被拒的薄弱点；3) 实验是否太少，具体缺哪些实验/消融；4) 是否必须 human annotation，若不是必须，怎样透明地改成 AI/model-assisted quality audit 才不显得偷懒；5) 接下来最值得做的 5 个 milestone。不要修改文件。
+你在 local-workspace 做只读审查，不修改文件。请以顶会 ML/NLP/AI benchmark 论文审稿人视角审这个项目：先读 reports/agent_handoff.md、reports/task_repair_summary.md、reports/full_run_readiness.json、paper/ 目录的主要 tex/md（如果存在），再给出：1) 当前最强贡献点；2) 最可能被拒的薄弱点；3) 实验是否太少，具体缺哪些实验/消融；4) 是否必须 human annotation，若不是必须，怎样透明地改成 AI/model-assisted quality audit 才不显得偷懒；5) 接下来最值得做的 5 个 milestone。不要修改文件。
 ```
 
 ## Reuse Notes

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 工作区 D:\Research\DoneBench。你不是独自在代码库中工作，不要回退他人改动。任务：专注于去模板化任务生成质量。阅读 donebench...
+# 工作区 local-workspace donebench...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-工作区 D:\Research\DoneBench。你不是独自在代码库中工作，不要回退他人改动。任务：专注于去模板化任务生成质量。阅读 donebench/scripts/generate_seed_tasks.py 和 reports/quality/task_near_duplicates.csv，提出并尽量实现不与其他任务冲突的改进。职责范围：donebench/scripts/generate_seed_tasks.py、reports/decisions.md、reports/topconf_experiment_plan.md 中数据多样性相关内容。目标：显著降低 user_goal 高相似重复，保持 300 tasks、validate/audit/tests 通过。最后报告改动文件、剩余风险、验证命令。
+工作区 local-workspace donebench/scripts/generate_seed_tasks.py 和 reports/quality/task_near_duplicates.csv，提出并尽量实现不与其他任务冲突的改进。职责范围：donebench/scripts/generate_seed_tasks.py、reports/decisions.md、reports/topconf_experiment_plan.md 中数据多样性相关内容。目标：显著降低 user_goal 高相似重复，保持 300 tasks、validate/audit/tests 通过。最后报告改动文件、剩余风险、验证命令。
 ```
 
 ## Reuse Notes

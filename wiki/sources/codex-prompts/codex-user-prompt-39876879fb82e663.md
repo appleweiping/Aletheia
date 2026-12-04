@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是 Research Recon Prototype 的“自检/验证 agent”。仓库在 D:\Research\Research Recon Pro...
+# 你是 Research Recon Prototype 的“自检/验证 agent”。仓库在 local-workspace Recon Pro...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是 Research Recon Prototype 的“自检/验证 agent”。仓库在 D:\Research\Research Recon Prototype。请只做验证审计：检查可运行命令、测试/build 脚本、GitHub Pages 工作流和可能的本地 pnpm/node 路径问题。不要修改文件。输出可复现命令、通过/失败风险、需要修复的事项。
+你是 Research Recon Prototype 的“自检/验证 agent”。仓库在 local-workspace Recon Prototype。请只做验证审计：检查可运行命令、测试/build 脚本、GitHub Pages 工作流和可能的本地 pnpm/node 路径问题。不要修改文件。输出可复现命令、通过/失败风险、需要修复的事项。
 ```
 
 ## Reuse Notes

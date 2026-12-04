@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In repo D:\Research\TRUCE-Rec, inspect server run scripts/docs and four-domai...
+# In repo local-workspace inspect server run scripts/docs and four-domai...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In repo D:\Research\TRUCE-Rec, inspect server run scripts/docs and four-domain pipeline. Recommend the exact server-ready commands and any missing orchestration/dry-run scripts needed so the user can pull and run on server with minimal manual work. Do not edit files. Include risks around tmux/nohup and partially completed controlled baselines.
+In repo local-workspace inspect server run scripts/docs and four-domain pipeline. Recommend the exact server-ready commands and any missing orchestration/dry-run scripts needed so the user can pull and run on server with minimal manual work. Do not edit files. Include risks around tmux/nohup and partially completed controlled baselines.
 ```
 
 ## Reuse Notes

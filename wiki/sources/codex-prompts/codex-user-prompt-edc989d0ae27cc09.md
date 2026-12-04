@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是并行科研定位审计子 agent。请只读仓库 D:\Research\UncertaintyProtein-AI4S，不要修改文件。目标：从科研叙事角度...
+# 你是并行科研定位审计子 agent。请只读仓库 local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是并行科研定位审计子 agent。请只读仓库 D:\Research\UncertaintyProtein-AI4S，不要修改文件。目标：从科研叙事角度判断当前项目是否像 toy、是否只是 conformal + BO + protein 的拼接，哪些主张最有潜力保留，哪些应删除/降级；并给出顶会 reviewer 可能攻击点与完成标准。请重点阅读根 README、paper 草稿/outline、protein_bo_conformal/docs/claim_evidence_matrix.md、core_claims_framework.md、final_results_summary.md、benchmark_manifest_v2.md。输出请给出“保留/重构/删除/新增”的建议。
+你是并行科研定位审计子 agent。请只读仓库 local-workspace toy、是否只是 conformal + BO + protein 的拼接，哪些主张最有潜力保留，哪些应删除/降级；并给出顶会 reviewer 可能攻击点与完成标准。请重点阅读根 README、paper 草稿/outline、protein_bo_conformal/docs/claim_evidence_matrix.md、core_claims_framework.md、final_results_summary.md、benchmark_manifest_v2.md。输出请给出“保留/重构/删除/新增”的建议。
 ```
 
 ## Reuse Notes

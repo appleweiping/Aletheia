@@ -10,9 +10,9 @@ tags:
   - paper-writing
   - research-workflow
 source_files:
-  - "D:/Research/vipin's knowledgebase/skill/paper-orchestra/README.md"
-  - "D:/Research/vipin's knowledgebase/skill/paper-orchestra/docs/architecture.md"
-  - "D:/Research/vipin's knowledgebase/skill/paper-orchestra/docs/paper-fidelity.md"
+  - "D:/Research/VeriWiki/skill/paper-orchestra/README.md"
+  - "D:/Research/VeriWiki/skill/paper-orchestra/docs/architecture.md"
+  - "D:/Research/VeriWiki/skill/paper-orchestra/docs/paper-fidelity.md"
 source_pages:
   - https://github.com/Ar9av/PaperOrchestra
   - https://arxiv.org/pdf/2604.05018
@@ -97,5 +97,4 @@ The following folders were copied from `skill/paper-orchestra/skills/` into `.co
 ## Related
 
 - [[paper-orchestra]]
-- [[agent-skill-repositories]]
 - [[research-projects]]

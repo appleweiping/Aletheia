@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是 Research Recon Prototype 的“文档/知识库维护 agent”。仓库在 D:\Research\Research Recon...
+# 你是 Research Recon Prototype 的“文档/知识库维护 agent”。仓库在 local-workspace Recon...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是 Research Recon Prototype 的“文档/知识库维护 agent”。仓库在 D:\Research\Research Recon Prototype。请审计 AGENTS.md、README.md、CONTRIBUTING.md、docs/，确认是否已经写入六 agent 强制规则、系统性变更规则、如何打开/使用、项目状态。不要修改文件。输出缺失文档项和建议修改位置。
+你是 Research Recon Prototype 的“文档/知识库维护 agent”。仓库在 local-workspace Recon Prototype。请审计 AGENTS.md、README.md、CONTRIBUTING.md、docs/，确认是否已经写入六 agent 强制规则、系统性变更规则、如何打开/使用、项目状态。不要修改文件。输出缺失文档项和建议修改位置。
 ```
 
 ## Reuse Notes

@@ -35,7 +35,7 @@ PLEASE IMPLEMENT THIS PLAN:
 - v1 点击体验采用“wiki 分类摘要 + GitHub/官网/demo/docs/release 外链导航”，不做 iframe 或全文镜像，保证稳定、可定时更新、agent 也能快速复用。
 
 ## Key Changes
-- 更新 [`D:\Research\vipin's knowledgebase\raw\frontend-frameworks-public\registry.json`](D:\Research\vipin's%20knowledgebase\raw\frontend-frameworks-public\registry.json) 的分类模型：
+- 更新 [`local-workspace's knowledgebase\raw\frontend-frameworks-public\registry.json`](local-workspace's%20knowledgebase\raw\frontend-frameworks-public\registry.json) 的分类模型：
  - 新增主类：`site-framework`、`docs-framework`、`knowledge-site-framework`、`app-framework`、`static-site-generator`、`build-tooling`、`ui-runtime`、`component-system`、`starter-template`。
  - 新增字段：`reuse_profile`、`project_shell_score`、`recommended_use_cases`、`official_demo_url`、`docs_url`、`starter_or_template_paths`、`agent_reuse_notes`。
  - 稳定 ID 保持兼容：`framework:<slug>`、`github:<owner>/<repo>`、`github-release:<owner>/<repo>:<tag>`。
@@ -44,12 +44,12 @@ PLEASE IMPLEMENT THIS PLAN:
  - 内容/站点框架：Astro `withastro/astro`、Next.js `vercel/next.js`、Nuxt `nuxt/nuxt`、SvelteKit `sveltejs/kit`、Remix/React Router `remix-run/react-router`。
  - 工程外壳/构建层：Vite `vitejs/vite`、Nitro canonical `nitrojs/nitro`。
  - 底层 UI/runtime：React、Vue、Angular、Svelte、Solid、Qwik 保留，但页面明确标注“通常不是完整项目外壳”。
-- 更新 [`D:\Research\vipin's knowledgebase\scripts\ingest-frontend-frameworks-public.ps1`](D:\Research\vipin's%20knowledgebase\scripts\ingest-frontend-frameworks-public.ps1)：
+- 更新 [`local-workspace's knowledgebase\scripts\ingest-frontend-frameworks-public.ps1`](local-workspace's%20knowledgebase\scripts\ingest-frontend-frameworks-public.ps1)：
  - README/release 摘要优先抽取“怎么建项目、目录结构、插件、主题、路由、内容系统、部署、迁移、模板”。
  - repo 页面增加“可复用入口”：官网、GitHub、docs、examples、starter/templates、latest release。
  - 候选发现从“框架关键词”改为“可迁移项目外壳关键词”：`docs`、`site generator`、`starter`、`template`、`theme`、`content`、`markdown`、`ssg`、`app framework`。
 - 重写 wiki 导航：
- - [`D:\Research\vipin's knowledgebase\wiki\topics\frontend-frameworks-public.md`](D:\Research\vipin's%20knowledgebase\wiki\topics\frontend-frameworks-public.md) 改成“选型入口”：知识站/文档站/应用外壳/构建工具/底层 runtime 分区。
+ - [`local-workspace's knowledgebase\wiki\topics\frontend-frameworks-public.md`](local-workspace's%20knowledgebase\wiki\topics\frontend-frameworks-public.md) 改成“选型入口”：知识站/文档站/应用外壳/构建工具/底层 runtime 分区。
  - 新增或更新分析页：`frontend-project-shell-taxonomy` 和 `frontend-framework-reuse-map`，重点回答“什么时候把它迁移到我的项目里”。
  - 自动化 prompt 改口径，并继续固定 `model = "gpt-5.5"`、`reasoning_effort = "medium"`。
 

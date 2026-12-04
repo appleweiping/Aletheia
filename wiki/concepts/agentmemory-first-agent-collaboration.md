@@ -43,7 +43,7 @@ Agents use agentmemory for active recall, memory saves, cross-agent signals, act
 
 ## Devtools Implementation Boundary
 
-As of 2026-06-01, `D:\devtools` keeps `agentmemory` as the active local runtime and treats `mem0ai/mem0` as an architecture reference rather than a bundled fork.
+As of 2026-06-01, `local-workspace` keeps `agentmemory` as the active local runtime and treats `mem0ai/mem0` as an architecture reference rather than a bundled fork.
 
 - Local runtime target: `@agentmemory/agentmemory` `0.9.24`, `iii.exe` `0.11.2`, service on `http://localhost:3111`, viewer on `http://localhost:3113`.
 - Required service flags: `AGENTMEMORY_TOOLS=all` and `AGENTMEMORY_SLOTS=true`.
@@ -66,7 +66,5 @@ As of 2026-06-01, `D:\devtools` keeps `agentmemory` as the active local runtime 
 
 ## Related
 
-- [[agent-hub-mcp-server]]
 - [[implicit-skill-routing]]
-- [[agent-collaboration-tone-and-model-roles]]
 - [[durable-agent-rule-memory]]

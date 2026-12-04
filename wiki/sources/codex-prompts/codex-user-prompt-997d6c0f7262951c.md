@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\TGL-Rec, audit source/config/tests for baseline provenance and...
+# In local-workspace audit source/config/tests for baseline provenance and...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\TGL-Rec, audit source/config/tests for baseline provenance and official-code contract. Search for Qwen3-8B LoRA backbone wording, ReferenceMethodSpec fields, baseline YAML metadata, and output/provenance schema locations. Return exact files and recommended code/YAML changes. Do not edit files.
+In local-workspace audit source/config/tests for baseline provenance and official-code contract. Search for Qwen3-8B LoRA backbone wording, ReferenceMethodSpec fields, baseline YAML metadata, and output/provenance schema locations. Return exact files and recommended code/YAML changes. Do not edit files.
 ```
 
 ## Reuse Notes

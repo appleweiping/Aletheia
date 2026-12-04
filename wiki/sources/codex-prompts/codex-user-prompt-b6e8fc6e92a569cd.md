@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\DoneBench 中只读审查 LaTeX/表格投递风险。重点：paper/main.tex 或 paper/*.tex 结构...
+# 在 local-workspace 中只读审查 LaTeX/表格投递风险。重点：paper/main.tex 或 paper/*.tex 结构...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\DoneBench 中只读审查 LaTeX/表格投递风险。重点：paper/main.tex 或 paper/*.tex 结构、paper/sections/results.tex/experiments.tex/metrics.tex、paper/tables/*.csv/json。请找：1) 是否能编译所需文件/依赖；2) 表格可能爆页/列过宽/float 过多；3) caption 是否准确；4) 是否有旧 parsed/core run 残留。输出具体文件和行号。不要改文件。
+在 local-workspace 中只读审查 LaTeX/表格投递风险。重点：paper/main.tex 或 paper/*.tex 结构、paper/sections/results.tex/experiments.tex/metrics.tex、paper/tables/*.csv/json。请找：1) 是否能编译所需文件/依赖；2) 表格可能爆页/列过宽/float 过多；3) caption 是否准确；4) 是否有旧 parsed/core run 残留。输出具体文件和行号。不要改文件。
 ```
 
 ## Reuse Notes

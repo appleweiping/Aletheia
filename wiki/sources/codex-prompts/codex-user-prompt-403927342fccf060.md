@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是 Research Recon Prototype 的实现 worker，但先不要动手改文件。请在仓库 D:\Research\Research Re...
+# 你是 Research Recon Prototype 的实现 worker，但先不要动手改文件。请在仓库 local-workspace Re...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是 Research Recon Prototype 的实现 worker，但先不要动手改文件。请在仓库 D:\Research\Research Recon Prototype 中工作，读取 AGENTS.md、README.md、docs/CHANGE_MANAGEMENT.md、docs/DEPLOYMENT_MODES.md、docs/REFERENCE_AUDIT.md 后做实现前审计。目标是等主线程汇总真实用户和 reviewer 反馈后，负责实现最能提升“舒服便捷使用、多环境部署、DeepSeek/API 接入、README 全面重写”的变更。现在请输出：1) 你建议优先实现的最高影响变更；2) 需要改哪些文件；3) 测试计划；4) 哪些工作本轮能顶级完成、哪些不应该假装完成。暂时不要编辑文件。
+你是 Research Recon Prototype 的实现 worker，但先不要动手改文件。请在仓库 local-workspace Recon Prototype 中工作，读取 AGENTS.md、README.md、docs/CHANGE_MANAGEMENT.md、docs/DEPLOYMENT_MODES.md、docs/REFERENCE_AUDIT.md 后做实现前审计。目标是等主线程汇总真实用户和 reviewer 反馈后，负责实现最能提升“舒服便捷使用、多环境部署、DeepSeek/API 接入、README 全面重写”的变更。现在请输出：1) 你建议优先实现的最高影响变更；2) 需要改哪些文件；3) 测试计划；4) 哪些工作本轮能顶级完成、哪些不应该假装完成。暂时不要编辑文件。
 ```
 
 ## Reuse Notes

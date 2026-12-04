@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你作为仓库清理审计 agent，只读检查 D:\Research\Uncertainty。请给出：1) 根目录哪些 Markdown/报告属于 legac...
+# 你作为仓库清理审计 agent，只读检查 local-workspace) 根目录哪些 Markdown/报告属于 legac...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你作为仓库清理审计 agent，只读检查 D:\Research\Uncertainty。请给出：1) 根目录哪些 Markdown/报告属于 legacy，可移动到 docs/archive 而不影响 canonical first-read；2) 哪些本地临时/缓存/输出 artifact 可删除或移到 ignored outputs；3) 哪些不能动。不要改文件，给出简明建议。
+你作为仓库清理审计 agent，只读检查 local-workspace) 根目录哪些 Markdown/报告属于 legacy，可移动到 docs/archive 而不影响 canonical first-read；2) 哪些本地临时/缓存/输出 artifact 可删除或移到 ignored outputs；3) 哪些不能动。不要改文件，给出简明建议。
 ```
 
 ## Reuse Notes

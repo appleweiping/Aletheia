@@ -36,7 +36,7 @@ source_files:
 ## Relationships
 
 - Same project as [[protein-optimization-feedback-shift]].
-- Part of [[research-projects]] and [[vipin-research-project-map]].
+- Part of [[research-projects]] and [[research-projects]].
 
 ## Open Questions
 
@@ -46,5 +46,4 @@ source_files:
 ## Related
 
 - [[protein-optimization-feedback-shift]]
-- [[vipin-research-project-map]]
-- [[2026-05-10-research-project-roots]]
+- [[research-projects]]

@@ -139,9 +139,7 @@ For server work, start from `docs/server_runbook.md`; preserve old outputs befor
 
 ## Related
 
-- [[research-project-workbench]]
-- [[2026-05-17-research-project-roots-deep-review]]
-- [[2026-05-17-research-project-workbench-audit]]
+- [[research-projects]]
 - [[uncertainty]]
 - [[truce-rec]]
 - [[llm-based-recommendation]]

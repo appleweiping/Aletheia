@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Repo: D:\Research\Uncertainty. 作为 Literature/Protocol Scout，对照多个 RecSys/SIGIR...
+# Repo: local-workspace 作为 Literature/Protocol Scout，对照多个 RecSys/SIGIR...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Repo: D:\Research\Uncertainty. 作为 Literature/Protocol Scout，对照多个 RecSys/SIGIR/WSDM/KDD/NeurIPS 风格推荐/LLM推荐/不确定性评估论文项目的常见标准，但不要联网也不要抄方法。基于本地 docs 和代码判断 C-CRP/SRPD 相比顶会论文在创新性、严谨度、技术深度、消融、baseline 和结束条件上还缺什么。输出最小必要 gates，不要开放式 wishlist。不要改文件。
+Repo: local-workspace 作为 Literature/Protocol Scout，对照多个 RecSys/SIGIR/WSDM/KDD/NeurIPS 风格推荐/LLM推荐/不确定性评估论文项目的常见标准，但不要联网也不要抄方法。基于本地 docs 和代码判断 C-CRP/SRPD 相比顶会论文在创新性、严谨度、技术深度、消融、baseline 和结束条件上还缺什么。输出最小必要 gates，不要开放式 wishlist。不要改文件。
 ```
 
 ## Reuse Notes

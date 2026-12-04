@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-https://github.com/appleweiping/skill.git这个是我fork了别人的skill收录项目，里面有一个video-creation-suite ⭐⭐⭐⭐⭐ - 完整视频创作套件，这个skill我感觉非常不错，但不知道是否适配codex，如果适配的话你就创建一个文件夹，在d盘下面，叫video creation，然后把就放在里面，别放在c盘了，东西多 [$skill-installer](C:\\Users\\admin\\.codex\\skills\\.system\\skill-installer\\SKILL.md)
+https://github.com/appleweiping/skill.git这个是我fork了别人的skill收录项目，里面有一个video-creation-suite ⭐⭐⭐⭐⭐ - 完整视频创作套件，这个skill我感觉非常不错，但不知道是否适配codex，如果适配的话你就创建一个文件夹，在d盘下面，叫video creation，然后把就放在里面，别放在c盘了，东西多 [$skill-installer](local-workspace)
 ```
 
 ## Reuse Notes

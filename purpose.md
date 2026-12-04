@@ -1,39 +1,19 @@
-# purpose.md
+# Purpose
 
-`WEIPING_WIKI` / `Weiping Wiki` exists to become a serious long-term knowledge system rather than a dumping ground for files.
+**VeriWiki** (`veriwiki`) is an open-source epistemic knowledge compiler and submodular context engine paired with a live, verified technical Markdown corpus.
 
-Historical aliases: `vipin wiki`, `vipinknowledge`, and `vipin-wiki`. Keep them readable in old links and automation notes, but use `WEIPING_WIKI` for the current project identity.
+## Primary Engineering & Research Domains
 
-Language: English
+- epistemic compilation, incremental Merkle dependency graphs, and contradiction auditing
+- submodular context optimization and provenance-verified RAG / LLM-Wiki hybrids
+- large language models, language agents, and MCP tool protocols
+- uncertainty quantification and calibration in LLM-based recommendation
+- static documentation & knowledge-graph publishing architectures
 
-## Primary Research Directions
+## Design Priorities
 
-- large language models
-- recommender systems
-- uncertainty in LLM-based recommendation
-- paper digestion and literature mapping
-- project-specific baseline comparison
-
-## Secondary Personal Directions
-
-- personal reflection
-- project memory
-- idea incubation
-- long-term synthesis from conversations
-
-## What Good Looks Like
-
-- core research topics have durable concept pages
-- important papers and paper sets are linked into synthesis pages
-- useful answers do not remain trapped in chat history
-- uncertainty is surfaced rather than hidden
-- public and private materials remain safely separated
-
-## Priorities For The Agent
-
-1. Preserve knowledge quality over speed.
-2. Keep the repository navigable as it grows.
-3. Prefer synthesis over duplication.
-4. Protect private materials by default.
-5. Turn repeated questions into durable pages and tools.
-6. For abstract project or research questions, search broadly across strong external examples before giving confident recommendations, while using them for inspiration rather than copying.
+1. **Verifiable provenance over fluent guesswork**: Every retrieved span binds to a live SHA-256 digest and safe repository path.
+2. **Incremental efficiency**: Recompile only drifted dependencies while tracking transitive downstream impact.
+3. **Epistemic honesty**: Surface `EXTRACTED`, `INFERRED`, `AMBIGUOUS`, and `UNVERIFIED` tiers alongside explicit counterpoints.
+4. **Zero-dependency portability**: Run out of the box on Python 3.10+ across Linux, macOS, and Windows.
+5. **Strict public/private isolation**: Enforce non-symlink confinement and pre-ingest secret scrubbing.

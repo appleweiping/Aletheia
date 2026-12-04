@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\Uncertainty, act as server-diagnostic planner for SETRec. Base...
+# In local-workspace act as server-diagnostic planner for SETRec. Base...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\Uncertainty, act as server-diagnostic planner for SETRec. Based on the pasted server log showing OOM in Qwen2 MLP after attention compatibility succeeded, design a minimal paste-back diagnostic command sequence that confirms git commit, CLI args actually used, package versions, GPU memory before run, and whether micro_batch_size/gradient checkpointing are active. Do not edit files.
+In local-workspace act as server-diagnostic planner for SETRec. Based on the pasted server log showing OOM in Qwen2 MLP after attention compatibility succeeded, design a minimal paste-back diagnostic command sequence that confirms git commit, CLI args actually used, package versions, GPU memory before run, and whether micro_batch_size/gradient checkpointing are active. Do not edit files.
 ```
 
 ## Reuse Notes

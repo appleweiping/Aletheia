@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 工作区 D:\Research\DoneBench。你不是独自在代码库中工作，不要回退他人改动。任务：补 Reproducibility package。...
+# 工作区 local-workspace Reproducibility package。...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-工作区 D:\Research\DoneBench。你不是独自在代码库中工作，不要回退他人改动。任务：补 Reproducibility package。职责范围：Dockerfile、.devcontainer/**、scripts/docs/reports/README/Makefile 相关复现内容、donebench/scripts/export_openreview_package.py、tests 如必要。目标：一键环境说明、Docker/devcontainer、artifact manifest、model access/cost/latency/retry log说明、OpenReview package checklist。最后报告改动文件和验证。
+工作区 local-workspace Reproducibility package。职责范围：Dockerfile、.devcontainer/**、scripts/docs/reports/README/Makefile 相关复现内容、donebench/scripts/export_openreview_package.py、tests 如必要。目标：一键环境说明、Docker/devcontainer、artifact manifest、model access/cost/latency/retry log说明、OpenReview package checklist。最后报告改动文件和验证。
 ```
 
 ## Reuse Notes

@@ -113,7 +113,7 @@ Recommended local commands from current docs:
 
 ```powershell
 py -3 scripts\import_pony_official_baselines.py `
-  --pony-root D:\Research\Uncertainty `
+  --pony-root local-workspace `
   --output-root outputs\pony_official_baselines `
   --manifest configs\baselines\pony_official_external_baselines.yaml
 
@@ -139,9 +139,7 @@ Server-facing commands should come from `docs/server_execution_matrix.md` and `d
 
 ## Related
 
-- [[research-project-workbench]]
-- [[2026-05-17-research-project-roots-deep-review]]
-- [[2026-05-17-research-project-workbench-audit]]
+- [[research-projects]]
 - [[uncertainty]]
 - [[tgl-rec]]
 - [[llm-based-recommendation]]

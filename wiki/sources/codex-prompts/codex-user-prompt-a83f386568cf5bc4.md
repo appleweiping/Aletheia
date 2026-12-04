@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\DoneBench 中只读做顶会 reviewer 视角审查：用户想加一条规则，复杂任务必须多agent协作、开工默认读关键文...
+# 在 local-workspace 中只读做顶会 reviewer 视角审查：用户想加一条规则，复杂任务必须多agent协作、开工默认读关键文...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\DoneBench 中只读做顶会 reviewer 视角审查：用户想加一条规则，复杂任务必须多agent协作、开工默认读关键文档、结束必须给下一步方案、对标顶会论文严谨度/创新度/技术深度/完整性，并明确项目/实验结束边界。请检查现有文档是否支持这个流程，并提出一个严苛但可执行的 checklist。输出需要落到具体文件/章节。不要改文件。
+在 local-workspace 中只读做顶会 reviewer 视角审查：用户想加一条规则，复杂任务必须多agent协作、开工默认读关键文档、结束必须给下一步方案、对标顶会论文严谨度/创新度/技术深度/完整性，并明确项目/实验结束边界。请检查现有文档是否支持这个流程，并提出一个严苛但可执行的 checklist。输出需要落到具体文件/章节。不要改文件。
 ```
 
 ## Reuse Notes

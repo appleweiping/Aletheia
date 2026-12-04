@@ -1,5 +1,5 @@
 ---
-title: In D -\Research\vipin's knowledgebase, inspect the local vipin wiki site publi...
+title: In D -\Research\VeriWiki, inspect the local vipin wiki site publi...
 type: source
 status: active
 created: 2026-05-16
@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\vipin's knowledgebase, inspect the local vipin wiki site publi...
+# In local-workspace's knowledgebase, inspect the local vipin wiki site publi...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\vipin's knowledgebase, inspect the local vipin wiki site publishing setup. Focus on why the public website might show README/index-like content instead of the intended dashboard, and identify the minimal files/components we should change to make Quartz render a richer homepage from wiki/home.md or generated site content. Do not edit files. Return concrete file paths and recommendations.
+In local-workspace's knowledgebase, inspect the local vipin wiki site publishing setup. Focus on why the public website might show README/index-like content instead of the intended dashboard, and identify the minimal files/components we should change to make Quartz render a richer homepage from wiki/home.md or generated site content. Do not edit files. Return concrete file paths and recommendations.
 ```
 
 ## Reuse Notes

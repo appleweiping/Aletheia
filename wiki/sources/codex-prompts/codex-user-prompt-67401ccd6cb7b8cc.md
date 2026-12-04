@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\TGL-Rec, audit README.md and docs/*.md for outdated wording ar...
+# In local-workspace audit README.md and docs/*.md for outdated wording ar...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\TGL-Rec, audit README.md and docs/*.md for outdated wording around reference baselines, especially phrases like 'Qwen3-8B LoRA backbone', 'LoRA/QLoRA backbone', 'reference-style baseline', and TODOs. Return a concise list of files/sections that need updates and suggested wording. Do not edit files.
+In local-workspace audit README.md and docs/*.md for outdated wording around reference baselines, especially phrases like 'Qwen3-8B LoRA backbone', 'LoRA/QLoRA backbone', 'reference-style baseline', and TODOs. Return a concise list of files/sections that need updates and suggested wording. Do not edit files.
 ```
 
 ## Reuse Notes

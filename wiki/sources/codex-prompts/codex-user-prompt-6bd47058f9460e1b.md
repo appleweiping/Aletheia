@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Use $truce-rec at D:\Research\TRUCE-Rec\.codex\skills\truce-rec to prepare fo...
+# Use $truce-rec at local-workspace to prepare fo...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Use $truce-rec at D:\Research\TRUCE-Rec\.codex\skills\truce-rec to prepare for this task: update TRUCE-Rec Ours adapter training so it remains comparable with official Qwen3-8B-LoRA baselines. Do not edit files. Return the docs you would read, the guardrails you would enforce, the evidence label you would use before/after server runs, and the main reviewer risks to check.
+Use $truce-rec at local-workspace to prepare for this task: update TRUCE-Rec Ours adapter training so it remains comparable with official Qwen3-8B-LoRA baselines. Do not edit files. Return the docs you would read, the guardrails you would enforce, the evidence label you would use before/after server runs, and the main reviewer risks to check.
 ```
 
 ## Reuse Notes

@@ -78,7 +78,7 @@ python scripts/wiki.py catalog
 python scripts/wiki.py lint
 ```
 
-Then open `D:\Research\vipin's knowledgebase` as an Obsidian vault. The generated dashboard is [[obsidian-dashboard]], the generated base index is [[bases/README]], and the generated command index is [[obsidian-compatible-commands]].
+Then open `local-workspace's knowledgebase` as an Obsidian vault. The generated dashboard is [[obsidian-dashboard]], the generated base index is [[bases/README]], and the generated command index is [[obsidian-compatible-commands]].
 
 ## Sources
 

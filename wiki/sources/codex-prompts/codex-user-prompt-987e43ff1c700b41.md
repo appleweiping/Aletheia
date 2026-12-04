@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Read-only task in D:\Research\Prompt wiki. Inspect packages/prompts, packages...
+# Read-only task in local-workspace wiki. Inspect packages/prompts, packages...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only task in D:\Research\Prompt wiki. Inspect packages/prompts, packages/cli, apps/local-api, docs, README, tests. Find the smallest useful code feature we can add now that supports real users and differentiates Prompt Wiki: likely deterministic recommendations, dashboard insight, or prompt relationship surfacing. Do not modify files. Return exact files/functions to touch and tests to add.
+Read-only task in local-workspace wiki. Inspect packages/prompts, packages/cli, apps/local-api, docs, README, tests. Find the smallest useful code feature we can add now that supports real users and differentiates Prompt Wiki: likely deterministic recommendations, dashboard insight, or prompt relationship surfacing. Do not modify files. Return exact files/functions to touch and tests to add.
 ```
 
 ## Reuse Notes

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Plan-mode exploration only: do not edit files. Workspace: D:\Research\vipin's...
+# Plan-mode exploration only: do not edit files. Workspace: local-workspace's...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Plan-mode exploration only: do not edit files. Workspace: D:\Research\vipin's knowledgebase. This is a personal markdown wiki called vipin wiki. Inspect the current repo architecture. Focus on scripts, existing web artifacts, search/catalog/context flows, and coupling risks. Return a concise architecture assessment with: current components, what can be reused for a website, likely refactor boundaries, and risks. Do not modify any files.
+Plan-mode exploration only: do not edit files. Workspace: local-workspace's knowledgebase. This is a personal markdown wiki called vipin wiki. Inspect the current repo architecture. Focus on scripts, existing web artifacts, search/catalog/context flows, and coupling risks. Return a concise architecture assessment with: current components, what can be reused for a website, likely refactor boundaries, and risks. Do not modify any files.
 ```
 
 ## Reuse Notes

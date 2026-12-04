@@ -4,12 +4,12 @@ import * as Plugin from "./quartz/plugins"
 const configuredBaseUrl = process.env.QUARTZ_BASE_URL?.trim()
 const baseUrl =
   configuredBaseUrl?.replace(/^https?:\/\//, "").replace(/\/+$/, "") ||
-  "appleweiping.github.io/WEIPING_WIKI"
+  "appleweiping.github.io/VeriWiki"
 
 const config: QuartzConfig = {
   configuration: {
-    pageTitle: "Weiping Wiki",
-    pageTitleSuffix: "",
+    pageTitle: "VeriWiki",
+    pageTitleSuffix: " — Epistemic Knowledge Graph",
     enableSPA: true,
     enablePopovers: true,
     analytics: null,

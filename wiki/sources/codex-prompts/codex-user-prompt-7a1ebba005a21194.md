@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是实验复现和benchmark setting explorer。请在当前仓库 C:\Users\admin\.codex\worktrees\da20...
+# 你是实验复现和benchmark setting explorer。请在当前仓库 local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是实验复现和benchmark setting explorer。请在当前仓库 C:\Users\admin\.codex\worktrees\da20\UncertaintyProtein-AI4S 中找所有训练/实验脚本、数据说明、结果表、配置。尝试判断最小可运行实验是什么、需要哪些依赖/数据、是否有现成测试。输出：可运行命令、预期产物、阻塞点、顶会实验缺口。不要改文件。
+你是实验复现和benchmark setting explorer。请在当前仓库 local-workspace 中找所有训练/实验脚本、数据说明、结果表、配置。尝试判断最小可运行实验是什么、需要哪些依赖/数据、是否有现成测试。输出：可运行命令、预期产物、阻塞点、顶会实验缺口。不要改文件。
 ```
 
 ## Reuse Notes

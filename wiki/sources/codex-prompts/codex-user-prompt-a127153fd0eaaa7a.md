@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Repository: D:\Research\TGL-Rec. Narrow audit task while parent edits: inspec...
+# Repository: local-workspace Narrow audit task while parent edits: inspec...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Repository: D:\Research\TGL-Rec. Narrow audit task while parent edits: inspect the current Week8 LoRA/four-domain scripts and identify missing server commands or tests after adding a merged SFT pipeline. Do not edit. Return P0 gaps only.
+Repository: local-workspace Narrow audit task while parent edits: inspect the current Week8 LoRA/four-domain scripts and identify missing server commands or tests after adding a merged SFT pipeline. Do not edit. Return P0 gaps only.
 ```
 
 ## Reuse Notes

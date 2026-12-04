@@ -1,5 +1,5 @@
 ---
-title: Agent 1 - Read-only inspect D -\Research\vipin's knowledgebase and D -\Research\...
+title: Agent 1 - Read-only inspect D -\Research\VeriWiki and D -\Research\...
 type: source
 status: active
 created: 2026-05-16
@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Agent 1: Read-only inspect D:\Research\vipin's knowledgebase and D:\Research\...
+# Agent 1: Read-only inspect local-workspace's knowledgebase and local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Agent 1: Read-only inspect D:\Research\vipin's knowledgebase and D:\Research\Prompt wiki. Focus on vipin-wiki frontend visual style, layout, navigation, typography, and static site structure. Do not edit files. Return concrete implementation guidance for rebuilding Prompt Wiki's public frontend in that spirit without copying code.
+Agent 1: Read-only inspect local-workspace's knowledgebase and local-workspace wiki. Focus on vipin-wiki frontend visual style, layout, navigation, typography, and static site structure. Do not edit files. Return concrete implementation guidance for rebuilding Prompt Wiki's public frontend in that spirit without copying code.
 ```
 
 ## Reuse Notes

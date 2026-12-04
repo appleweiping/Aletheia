@@ -28,7 +28,7 @@ source_pages:
 ```text
 # Files mentioned by the user:
 
-## UMN_CS_BSCompSc_APAS_summary_2026-05-11.md: C:/Users/admin/Downloads/UMN_CS_BSCompSc_APAS_summary_2026-05-11.md
+## UMN_CS_BSCompSc_APAS_summary_2026-05-11.md: C:local-workspace
 
 ## My request for Codex:
 把这个放到wiki里，完整的放到该放的地方，这次别动他

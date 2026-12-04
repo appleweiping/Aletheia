@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\DoneBench 中做顶会审稿式 paper audit。请只读不改。重点检查 paper/sections/*.tex、r...
+# 在 local-workspace 中做顶会审稿式 paper audit。请只读不改。重点检查 paper/sections/*.tex、r...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\DoneBench 中做顶会审稿式 paper audit。请只读不改。重点检查 paper/sections/*.tex、reports/agent_handoff.md、reports/ablation_status.md、paper/tables/* 与 claims 是否一致。输出：1) 可能过强/不准确的 claim，带文件路径和行号；2) 缺 artifact/path 的地方；3) submission-ready 之前必须修的段落；4) 哪些内容已经足够稳。不要重复跑实验，不要改文件。
+在 local-workspace 中做顶会审稿式 paper audit。请只读不改。重点检查 paper/sections/*.tex、reports/agent_handoff.md、reports/ablation_status.md、paper/tables/* 与 claims 是否一致。输出：1) 可能过强/不准确的 claim，带文件路径和行号；2) 缺 artifact/path 的地方；3) submission-ready 之前必须修的段落；4) 哪些内容已经足够稳。不要重复跑实验，不要改文件。
 ```
 
 ## Reuse Notes

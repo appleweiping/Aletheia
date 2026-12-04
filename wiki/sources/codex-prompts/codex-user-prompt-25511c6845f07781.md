@@ -28,7 +28,7 @@ source_pages:
 ```text
 # Files mentioned by the user:
 
-## prompt-wiki-codex-build-spec.md: C:/Users/admin/Downloads/prompt-wiki-codex-build-spec.md
+## prompt-wiki-codex-build-spec.md: C:local-workspace
 
 ## My request for Codex:
 这个是我刚才和gpt讨论出来的一版项目的计划，另外有没有什么办法就是每次我在codex上的prompt他都能自动追踪到，即便不在promptwiki项目的codex聊天框里面，甚至使用别的ai软件的prompt他也能追踪到。比方说我现在这个prompt就是在promptwiki的聊天框内的，但我有时候基本是在别的聊天框工作，甚至我是在比如gpt gemini的聊天框里工作的，那这个时候我总不能每次都把我的prompt在复制一遍给你这边吧，太麻烦了。这就是一个我刚想补充的一个痛点

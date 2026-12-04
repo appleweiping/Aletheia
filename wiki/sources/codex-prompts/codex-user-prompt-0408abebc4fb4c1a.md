@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only task. Act as a strict top-conference reviewer for TGL-Rec's current original framework design. Inspect code/docs under D:\Research\TGL-Rec, especially time_graph_evidence, evidence, graph, rankers, configs, docs/phase10_master_plan.md. Judge if the method is original and strong enough or too much stitching. Recommend concrete code/framework upgrades that would raise originality, performance potential, and complexity without fabricating results. Do not edit files.
+Read-only task. Act as a strict top-conference reviewer for TGL-Rec's current original framework design. Inspect code/docs under local-workspace especially time_graph_evidence, evidence, graph, rankers, configs, docs/phase10_master_plan.md. Judge if the method is original and strong enough or too much stitching. Recommend concrete code/framework upgrades that would raise originality, performance potential, and complexity without fabricating results. Do not edit files.
 ```
 
 ## Reuse Notes

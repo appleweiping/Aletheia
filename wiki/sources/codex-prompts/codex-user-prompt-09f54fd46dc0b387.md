@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\Uncertainty, inspect the SETRec official adapter/training code...
+# In local-workspace inspect the SETRec official adapter/training code...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\Uncertainty, inspect the SETRec official adapter/training code for the pasted CUDA OOM during tokenize_all / AE encoder on the second domain. Focus on files main_train_score_setrec_upstream_adapter.py, src/baselines/official_runner/setrec.py, configs/official_external_baselines.yaml, and any SETRec command docs. Report: likely root cause, existing CLI knobs for memory reduction, safest code change if needed, files inspected, and exact server command changes to try. Do not edit files.
+In local-workspace inspect the SETRec official adapter/training code for the pasted CUDA OOM during tokenize_all / AE encoder on the second domain. Focus on files main_train_score_setrec_upstream_adapter.py, src/baselines/official_runner/setrec.py, configs/official_external_baselines.yaml, and any SETRec command docs. Report: likely root cause, existing CLI knobs for memory reduction, safest code change if needed, files inspected, and exact server command changes to try. Do not edit files.
 ```
 
 ## Reuse Notes

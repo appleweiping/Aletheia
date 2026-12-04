@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Review branch for a coding task. Repo: D:\Research\Agent-AI4EDA\analog-agent,...
+# Review branch for a coding task. Repo: local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Review branch for a coding task. Repo: D:\Research\Agent-AI4EDA\analog-agent, parent workspace D:\Research\Agent-AI4EDA. Do not edit files. Please inspect current tests/docs/scripts around repo hygiene and agent harness. Identify risks in implementing: AGENTS.md, docs/repo-map.md, docs/related_work_map.md, docs/stop_conditions.md, closeout review script, hygiene/harness/closeout tests, and archiving ignored local paper/research outputs into archive. Output concise recommendations and test names/paths to add or avoid. You are not alone in the codebase; do not modify files.
+Review branch for a coding task. Repo: local-workspace parent workspace local-workspace Do not edit files. Please inspect current tests/docs/scripts around repo hygiene and agent harness. Identify risks in implementing: AGENTS.md, docs/repo-map.md, docs/related_work_map.md, docs/stop_conditions.md, closeout review script, hygiene/harness/closeout tests, and archiving ignored local paper/research outputs into archive. Output concise recommendations and test names/paths to add or avoid. You are not alone in the codebase; do not modify files.
 ```
 
 ## Reuse Notes

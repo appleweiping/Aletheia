@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\DoneBench 中研究现有模型/provider 配置，提出 Qwen/GLM/Kimi cross-family sli...
+# 在 local-workspace 中研究现有模型/provider 配置，提出 Qwen/GLM/Kimi cross-family sli...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\DoneBench 中研究现有模型/provider 配置，提出 Qwen/GLM/Kimi cross-family slice 适配方案。只读不改。重点看 configs/models.yaml、configs/experiments.yaml、donebench/llm 或 provider adapter 相关代码、README/docs。输出：1) 现有模型配置格式；2) 要新增哪些 model ids/env vars；3) 如何配置 cross_family_slice 和 cross_family_token_matched_slice 替代 GPT/Claude/Gemini；4) 有无 LiteLLM/openai-compatible base_url 支持风险；5) 需要改哪些文件。
+在 local-workspace 中研究现有模型/provider 配置，提出 Qwen/GLM/Kimi cross-family slice 适配方案。只读不改。重点看 configs/models.yaml、configs/experiments.yaml、donebench/llm 或 provider adapter 相关代码、README/docs。输出：1) 现有模型配置格式；2) 要新增哪些 model ids/env vars；3) 如何配置 cross_family_slice 和 cross_family_token_matched_slice 替代 GPT/Claude/Gemini；4) 有无 LiteLLM/openai-compatible base_url 支持风险；5) 需要改哪些文件。
 ```
 
 ## Reuse Notes

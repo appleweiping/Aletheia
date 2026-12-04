@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\Uncertainty, focus on memory mitigation for the SETRec officia...
+# In local-workspace focus on memory mitigation for the SETRec officia...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\Uncertainty, focus on memory mitigation for the SETRec official Qwen3-8B runner. Inspect main_train_score_setrec_upstream_adapter.py, src/baselines/official_runner/setrec.py, tests/test_setrec_official_runner.py, and pinned SETRec model_qwen/Q_qwen if available. Recommend exact code changes to enable gradient checkpointing / disable cache / reduce micro batch while preserving effective batch via gradient accumulation and official baseline evidence. Do not edit files.
+In local-workspace focus on memory mitigation for the SETRec official Qwen3-8B runner. Inspect main_train_score_setrec_upstream_adapter.py, src/baselines/official_runner/setrec.py, tests/test_setrec_official_runner.py, and pinned SETRec model_qwen/Q_qwen if available. Recommend exact code changes to enable gradient checkpointing / disable cache / reduce micro batch while preserving effective batch via gradient accumulation and official baseline evidence. Do not edit files.
 ```
 
 ## Reuse Notes

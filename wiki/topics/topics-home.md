@@ -1,27 +1,29 @@
 ---
-title: Topics Home
+title: "Topics Home"
 type: topic
 status: active
 created: 2026-04-21
-updated: 2026-05-08
+updated: 2026-12-03
 tags:
   - topics
+  - veriwiki
 ---
 
 # Topics
 
-This section holds durable subject clusters that are broader than a single concept page.
+Durable domain clusters spanning multiple concepts, entities, analyses, and compiled source collections.
 
-## Intended Use
+## Active Domain Clusters
 
-- map a research area with multiple concepts and sources
-- group recurring questions that span multiple pages
-- provide a stable landing page for long-running domains
+- [[personal-knowledge-systems]] — Epistemic wikis, Obsidian-compatible Markdown workflows, and [[veriwiki-architecture]].
+- [[research-projects]] — Uncertainty-aware generative recommendation, agentic EDA, specification benchmarks, and closed-loop AI4Science.
+- [[karpathy-public-work]] — Compiled synthesis of Andrej Karpathy's public LLM, neural network, and LLM-Wiki materials.
+- [[shunyu-yao-public-corpora]] — Compiled map of Shunyu Yao's ReAct, Tree-of-Thoughts, SWE-agent, and language-agent corpora.
+- [[openai-cookbook]] — Structured engineering patterns across agent loops, evaluations, guardrails, and multimodal workflows.
+- [[codex-prompt-corpus]] — Taxonomy of coding-agent system prompts, harness contracts, and tool-use patterns.
+- [[frontend-frameworks-public]] — Reusable architecture notes across Quartz, Astro, Next.js, VitePress, Fumadocs, and modern web shells.
+- [[weekly-research-digests]] — Periodic research synthesis increments.
 
-## Current State
+## Counterpoints and Gaps
 
-- Durable topic pages:
-  - [[personal-knowledge-systems]]
-  - [[personal-music-preferences]]
-  - [[university-housing]]
-- Candidate next topics include `uncertainty-in-llm-recommendation` and a dedicated topic for `llm-based-recommendation`.
+- INFERRED: Broad corpus clusters must remain coupled to synthesis and comparison pages rather than growing as unlinked source lists.

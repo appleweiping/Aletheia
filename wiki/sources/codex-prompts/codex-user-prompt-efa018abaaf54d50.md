@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Audit D:\Research\TGL-Rec for stale wording after the new official baseline c...
+# Audit local-workspace for stale wording after the new official baseline c...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Audit D:\Research\TGL-Rec for stale wording after the new official baseline contract. Find docs/config/code references to 'Qwen3-8B LoRA backbone', 'LoRA/QLoRA backbone', or wording implying all baselines use same LoRA training. Also inspect README.md for sections that should be updated to Phase 9E current status. Return exact file/line-ish findings and suggested replacements. Do not edit files.
+Audit local-workspace for stale wording after the new official baseline contract. Find docs/config/code references to 'Qwen3-8B LoRA backbone', 'LoRA/QLoRA backbone', or wording implying all baselines use same LoRA training. Also inspect README.md for sections that should be updated to Phase 9E current status. Return exact file/line-ish findings and suggested replacements. Do not edit files.
 ```
 
 ## Reuse Notes

@@ -7,7 +7,7 @@ on:
     paths:
       - "wiki/**"
       - "site/**"
-      - "memory/**"
+      - "src/**"
       - ".github/workflows/deploy.yml"
   schedule:
     # Weekly redeploy every Sunday at 03:17 UTC — keeps site fresh even without wiki changes
@@ -33,38 +33,12 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Validate wiki catalog and lint gates
+      - name: Validate VeriWiki catalog and verification gates
+        env:
+          PYTHONPATH: src
         run: |
-          python scripts/wiki-catalog.py --root .
-          python - <<'PY'
-          import sys
-          from pathlib import Path
-
-          sys.path.insert(0, "scripts")
-          from wiki_core import lint_wiki
-
-          report = lint_wiki(Path(".").resolve())
-          fatal_keys = [
-              "broken_links",
-              "ambiguous_links",
-              "missing_from_index",
-              "private_leaks",
-          ]
-          failed = False
-          for key in fatal_keys:
-              items = report.get(key, [])
-              if items:
-                  failed = True
-                  print(f"::error title={key}::{len(items)} issue(s)")
-                  for item in items:
-                      print(f"- {item}")
-          if report.get("catalog_status") != "fresh":
-              failed = True
-              print(f"::error title=catalog_status::{report.get('catalog_status')}")
-          if failed:
-              raise SystemExit(1)
-          print("Wiki validation passed.")
-          PY
+          python -m veriwiki compile
+          python -m veriwiki verify --strict-catalog
 
       - name: Checkout Quartz
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5

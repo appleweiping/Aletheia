@@ -44,7 +44,7 @@ This topic tracks Vipin's active research projects and their durable claim bound
 
 ## Related
 
-- [[vipin-research-project-map]]
+- [[research-projects]]
 - [[research-ideation-policy]]
 - [[llm-based-recommendation]]
 - [[personal-knowledge-systems]]

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 工作区：D:\Research\DoneBench。你不是独自在代码库中工作，请不要回退他人的改动。当前项目是 DoneBench benchmark M...
+# 工作区：local-workspace DoneBench benchmark M...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-工作区：D:\Research\DoneBench。你不是独自在代码库中工作，请不要回退他人的改动。当前项目是 DoneBench benchmark MVP，已有 paper scaffold、reports、README、results。任务：扩展 paper-ready 输出框架，直接编辑你的 fork 中文件。职责范围只包括 paper/**、reports/reviewer2.md、reports/blockers.md、reports/next_actions.md、README.md 中与论文/复现实验说明相关的部分。目标：参考顶会 benchmark paper 的常见 artifact 结构，补齐 experiments/results tables placeholders、ablation checklist、reproducibility checklist、API实验填key流程。不要改代码 runner/数据生成。最后列出改动文件和如何运行。
+工作区：local-workspace DoneBench benchmark MVP，已有 paper scaffold、reports、README、results。任务：扩展 paper-ready 输出框架，直接编辑你的 fork 中文件。职责范围只包括 paper/**、reports/reviewer2.md、reports/blockers.md、reports/next_actions.md、README.md 中与论文/复现实验说明相关的部分。目标：参考顶会 benchmark paper 的常见 artifact 结构，补齐 experiments/results tables placeholders、ablation checklist、reproducibility checklist、API实验填key流程。不要改代码 runner/数据生成。最后列出改动文件和如何运行。
 ```
 
 ## Reuse Notes

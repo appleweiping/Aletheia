@@ -30,7 +30,7 @@ PLEASE IMPLEMENT THIS PLAN:
 # origin-plot-agent Production Alpha Plan
 
 ## Summary
-Build a complete production-grade first version from the provided GitHub repo. Current local folder is empty and not a git repo, while remote `appleweiping/origin-plot-agent` exists with only `LICENSE`, so implementation starts by cloning/initializing into `D:\Research\Agent-Origin`.
+Build a complete production-grade first version from the provided GitHub repo. Current local folder is empty and not a git repo, while remote `appleweiping/origin-plot-agent` exists with only `LICENSE`, so implementation starts by cloning/initializing into `local-workspace`.
 
 Grounding decisions:
 - Use FastAPI backend, static web UI served by API, typed Python 3.11+, Pydantic v2, pytest, ruff, mypy.

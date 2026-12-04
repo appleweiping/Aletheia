@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是顶会审稿视角的代码/方法 explorer。请在当前仓库 C:\Users\admin\.codex\worktrees\da20\Uncertain...
+# 你是顶会审稿视角的代码/方法 explorer。请在当前仓库 local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是顶会审稿视角的代码/方法 explorer。请在当前仓库 C:\Users\admin\.codex\worktrees\da20\UncertaintyProtein-AI4S 中审阅项目结构、README、核心代码。输出：1) 项目声称解决的问题和方法；2) 代码质量/可复现性/隐藏bug/缺失测试；3) 顶会审稿会卡住的高风险问题；4) 你建议优先修的具体文件和行为。不要改文件。请给出文件路径和尽量具体的证据。
+你是顶会审稿视角的代码/方法 explorer。请在当前仓库 local-workspace 中审阅项目结构、README、核心代码。输出：1) 项目声称解决的问题和方法；2) 代码质量/可复现性/隐藏bug/缺失测试；3) 顶会审稿会卡住的高风险问题；4) 你建议优先修的具体文件和行为。不要改文件。请给出文件路径和尽量具体的证据。
 ```
 
 ## Reuse Notes

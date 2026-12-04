@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 请只读检查 D:\Research\Uncertainty 之外服务器官方 repo 无法本地访问时的替代：在本地仓库中查 main_prepare_ll...
+# 请只读检查 local-workspace 之外服务器官方 repo 无法本地访问时的替代：在本地仓库中查 main_prepare_ll...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-请只读检查 D:\Research\Uncertainty 之外服务器官方 repo 无法本地访问时的替代：在本地仓库中查 main_prepare_llm2rec_upstream_adapter.py 和 tests/test_llm2rec_upstream_adapter.py 推断 LLM2Rec 官方 repo 的 seqrec 入口、数据格式、训练命令需求。不要改文件，输出官方训练 wrapper 应怎么接。
+请只读检查 local-workspace 之外服务器官方 repo 无法本地访问时的替代：在本地仓库中查 main_prepare_llm2rec_upstream_adapter.py 和 tests/test_llm2rec_upstream_adapter.py 推断 LLM2Rec 官方 repo 的 seqrec 入口、数据格式、训练命令需求。不要改文件，输出官方训练 wrapper 应怎么接。
 ```
 
 ## Reuse Notes

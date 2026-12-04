@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 请只读检查 D:\Research\Uncertainty 仓库的 README.md、docs/server_runbook.md、docs/miles...
+# 请只读检查 local-workspace 仓库的 README.md、docs/server_runbook.md、docs/miles...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-请只读检查 D:\Research\Uncertainty 仓库的 README.md、docs/server_runbook.md、docs/milestones/README.md、docs/paper_claims_and_status.md、docs/top_conference_review_gate.md，找出哪些地方需要加入“未来 agent 不跑偏”的长期项目方向、学长 baseline 建议、多 agent 协作、服务器不可见/用户回贴日志、自动 push 的约定。不要改文件，输出具体建议和文件位置。
+请只读检查 local-workspace 仓库的 README.md、docs/server_runbook.md、docs/milestones/README.md、docs/paper_claims_and_status.md、docs/top_conference_review_gate.md，找出哪些地方需要加入“未来 agent 不跑偏”的长期项目方向、学长 baseline 建议、多 agent 协作、服务器不可见/用户回贴日志、自动 push 的约定。不要改文件，输出具体建议和文件位置。
 ```
 
 ## Reuse Notes

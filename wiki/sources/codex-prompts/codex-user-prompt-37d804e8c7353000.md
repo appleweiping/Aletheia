@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 只读规划任务。仓库路径 D:\Research\Research Recon Prototype。作为“文档/知识库维护 agent”，检查 README...
+# 只读规划任务。仓库路径 local-workspace Recon Prototype。作为“文档/知识库维护 agent”，检查 README...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-只读规划任务。仓库路径 D:\Research\Research Recon Prototype。作为“文档/知识库维护 agent”，检查 README、DESIGN、ROADMAP、ARCHITECTURE_DECISIONS、EVALUATION、DEPLOYMENT_MODES 等文档中与推荐/LLM/评测相关的内容，规划新增 LLM4Rec 路线需要更新哪些文档与表述。不要编辑文件。中文回答。
+只读规划任务。仓库路径 local-workspace Recon Prototype。作为“文档/知识库维护 agent”，检查 README、DESIGN、ROADMAP、ARCHITECTURE_DECISIONS、EVALUATION、DEPLOYMENT_MODES 等文档中与推荐/LLM/评测相关的内容，规划新增 LLM4Rec 路线需要更新哪些文档与表述。不要编辑文件。中文回答。
 ```
 
 ## Reuse Notes

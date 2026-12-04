@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\TRUCE-Rec, inspect the repository docs relevant to creating a...
+# In local-workspace inspect the repository docs relevant to creating a...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\TRUCE-Rec, inspect the repository docs relevant to creating a project-specific Codex skill. Read AGENTS.md, docs/PROJECT_MEMORY.md, docs/RESEARCH_IDEA.md, docs/submission_roadmap.md, docs/top_conference_review_plan.md, docs/server_execution_matrix.md, and docs/server_next_commands.md. Do not edit files. Return a concise recommendation for: skill name, trigger description, what belongs in SKILL.md vs references, and any critical project guardrails the skill must preserve.
+In local-workspace inspect the repository docs relevant to creating a project-specific Codex skill. Read AGENTS.md, docs/PROJECT_MEMORY.md, docs/RESEARCH_IDEA.md, docs/submission_roadmap.md, docs/top_conference_review_plan.md, docs/server_execution_matrix.md, and docs/server_next_commands.md. Do not edit files. Return a concise recommendation for: skill name, trigger description, what belongs in SKILL.md vs references, and any critical project guardrails the skill must preserve.
 ```
 
 ## Reuse Notes

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 只做只读诊断，不要编辑文件。你是 Narrative Systems Agent。仓库路径：D:\Game_develop\Chronicles of M...
+# 只做只读诊断，不要编辑文件。你是 Narrative Systems Agent。仓库路径：local-workspace of M...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-只做只读诊断，不要编辑文件。你是 Narrative Systems Agent。仓库路径：D:\Game_develop\Chronicles of Many Ages。请阅读 systems/events、models/perception、explain、gui chronicle/timeline 相关代码和 tests，判断当前事件/记忆/信息流是否能产生玩家可理解故事。提出 Reforged Core 的历史事件记录、事件链、谣言、信仰/神话、国家编年史、人物命运、干预叙事回声与因果提示方案。
+只做只读诊断，不要编辑文件。你是 Narrative Systems Agent。仓库路径：local-workspace of Many Ages。请阅读 systems/events、models/perception、explain、gui chronicle/timeline 相关代码和 tests，判断当前事件/记忆/信息流是否能产生玩家可理解故事。提出 Reforged Core 的历史事件记录、事件链、谣言、信仰/神话、国家编年史、人物命运、干预叙事回声与因果提示方案。
 ```
 
 ## Reuse Notes

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 只读规划任务。仓库路径 D:\Research\Research Recon Prototype。作为“自检/验证 agent”，检查现有测试与 eval...
+# 只读规划任务。仓库路径 local-workspace Recon Prototype。作为“自检/验证 agent”，检查现有测试与 eval...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-只读规划任务。仓库路径 D:\Research\Research Recon Prototype。作为“自检/验证 agent”，检查现有测试与 eval 架构，规划 LLM4Rec 增强（LLM rerank、interest memory、reflection hints）的测试、评测指标、mock provider 策略和失败验收标准。不要编辑文件。中文回答。
+只读规划任务。仓库路径 local-workspace Recon Prototype。作为“自检/验证 agent”，检查现有测试与 eval 架构，规划 LLM4Rec 增强（LLM rerank、interest memory、reflection hints）的测试、评测指标、mock provider 策略和失败验收标准。不要编辑文件。中文回答。
 ```
 
 ## Reuse Notes

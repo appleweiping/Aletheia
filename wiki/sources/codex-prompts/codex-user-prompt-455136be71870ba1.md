@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Read-only exploration task. Compare Prompt Wiki content assets in D:\Research...
+# Read-only exploration task. Compare Prompt Wiki content assets in local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only exploration task. Compare Prompt Wiki content assets in D:\Research\Prompt wiki\prompts, wiki, evals, docs with vipin reference content organization in D:\Research\vipin's knowledgebase\wiki and templates. Do not modify files. Propose a mapping from prompt-wiki prompt assets/inbox/catalog/evals into vipin-style pages, graph, catalog, and public/private surfaces. Highlight privacy-sensitive mapping constraints. Return concise findings with file references.
+Read-only exploration task. Compare Prompt Wiki content assets in local-workspace wiki\prompts, wiki, evals, docs with vipin reference content organization in local-workspace's knowledgebase\wiki and templates. Do not modify files. Propose a mapping from prompt-wiki prompt assets/inbox/catalog/evals into vipin-style pages, graph, catalog, and public/private surfaces. Highlight privacy-sensitive mapping constraints. Return concise findings with file references.
 ```
 
 ## Reuse Notes

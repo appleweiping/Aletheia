@@ -28,7 +28,7 @@ source_pages:
 ```text
 # Files mentioned by the user:
 
-## donebench_codex_execution_pack.md: C:/Users/admin/Downloads/donebench_codex_execution_pack.md
+## donebench_codex_execution_pack.md: C:local-workspace
 
 ## My request for Codex:
 github 仓库 https://github.com/appleweiping/donebench.git

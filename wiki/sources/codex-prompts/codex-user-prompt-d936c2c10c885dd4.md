@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是 Codebase/Execution agent。请在 D:\Research\DoneBench 中只读分析当前真实 tool-plan exec...
+# 你是 Codebase/Execution agent。请在 local-workspace 中只读分析当前真实 tool-plan exec...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是 Codebase/Execution agent。请在 D:\Research\DoneBench 中只读分析当前真实 tool-plan executor、agents、runner、stats 模块。重点找：1) tool-plan executor 还不像真实执行的点；2) direct/plan/spec 是否公平；3) 下一步最该实现的可执行工程模块；4) 哪些测试必须补。不要改文件，给具体文件/函数建议。
+你是 Codebase/Execution agent。请在 local-workspace 中只读分析当前真实 tool-plan executor、agents、runner、stats 模块。重点找：1) tool-plan executor 还不像真实执行的点；2) direct/plan/spec 是否公平；3) 下一步最该实现的可执行工程模块；4) 哪些测试必须补。不要改文件，给具体文件/函数建议。
 ```
 
 ## Reuse Notes

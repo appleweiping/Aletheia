@@ -33,8 +33,8 @@ source_pages:
 
 ## Local Routing
 
-- Source mirror: `D:/Research/vipin's knowledgebase/skill/paper-orchestra/`.
-- Installed skill root: `D:/Research/vipin's knowledgebase/.codex/skills/`.
+- Source mirror: `D:/Research/VeriWiki/skill/paper-orchestra/`.
+- Installed skill root: `D:/Research/VeriWiki/.codex/skills/`.
 - Main installed skill: `.codex/skills/paper-orchestra/SKILL.md`.
 - Supporting installed skills:
   - `.codex/skills/agent-research-aggregator/`
@@ -170,5 +170,4 @@ For this wiki's D-drive setup, prefer placing the workspace under the relevant r
 ## Related Pages
 
 - [[2026-05-17-paper-orchestra-github]]
-- [[agent-skill-repositories]]
 - [[research-projects]]

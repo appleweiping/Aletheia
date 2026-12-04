@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Read-only task in D:\Research\Prompt wiki. Inspect the current Prompt Wiki co...
+# Read-only task in local-workspace wiki. Inspect the current Prompt Wiki co...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only task in D:\Research\Prompt wiki. Inspect the current Prompt Wiki code/docs after the recent vipin-style rebuild. Identify 5-8 concrete product/architecture weaknesses from a real-user perspective, focusing on prompt discovery, recommendations, publishing, onboarding, and local workflow. Do not modify files. Return concise findings with file references and implementation-sized improvement ideas.
+Read-only task in local-workspace wiki. Inspect the current Prompt Wiki code/docs after the recent vipin-style rebuild. Identify 5-8 concrete product/architecture weaknesses from a real-user perspective, focusing on prompt discovery, recommendations, publishing, onboarding, and local workflow. Do not modify files. Return concise findings with file references and implementation-sized improvement ideas.
 ```
 
 ## Reuse Notes

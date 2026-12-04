@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 工作区：D:\Research\DoneBench。你不是独自在代码库中工作，请不要回退他人的改动。当前项目是 DoneBench benchmark M...
+# 工作区：local-workspace DoneBench benchmark M...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-工作区：D:\Research\DoneBench。你不是独自在代码库中工作，请不要回退他人的改动。当前项目是 DoneBench benchmark MVP，已有 pyproject、donebench 包、data/tasks 100个生成任务、CLI、tests。任务：扩展 API-backed 模型实验框架，直接编辑你的 fork 中文件。职责范围只包括 donebench/agents/llm_adapters.py、donebench/agents/*.py、configs/models.yaml、configs/experiments.yaml、donebench/scripts/run_experiments.py 中的模型/runner相关改动。目标：支持 OpenAI-compatible、Anthropic、Gemini、OpenRouter、Ollama/vLLM 风格的配置占位；没有 key 时 graceful skip/blocker；有 key 时 runner 可选择模型矩阵。不要改数据生成/paper。最后列出改动文件和如何运行。
+工作区：local-workspace DoneBench benchmark MVP，已有 pyproject、donebench 包、data/tasks 100个生成任务、CLI、tests。任务：扩展 API-backed 模型实验框架，直接编辑你的 fork 中文件。职责范围只包括 donebench/agents/llm_adapters.py、donebench/agents/*.py、configs/models.yaml、configs/experiments.yaml、donebench/scripts/run_experiments.py 中的模型/runner相关改动。目标：支持 OpenAI-compatible、Anthropic、Gemini、OpenRouter、Ollama/vLLM 风格的配置占位；没有 key 时 graceful skip/blocker；有 key 时 runner 可选择模型矩阵。不要改数据生成/paper。最后列出改动文件和如何运行。
 ```
 
 ## Reuse Notes

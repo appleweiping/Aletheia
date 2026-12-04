@@ -28,9 +28,9 @@ source_pages:
 ```text
 # Files mentioned by the user:
 
-## design_report.zip: C:/Users/admin/Downloads/design_report.zip
+## design_report.zip: C:local-workspace
 
-## brainstorming.zip: C:/Users/admin/Downloads/brainstorming.zip
+## brainstorming.zip: C:local-workspace
 
 ## My request for Codex:
 你用的如果是payload没改过的话应该就是对的，或者你对一下看看，还有什么我要改的，改好

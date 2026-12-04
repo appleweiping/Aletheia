@@ -80,4 +80,3 @@ Vipin currently has three local research collections that together form an initi
 - [[2026-04-21-nh-baseline-paper-set]]
 - [[2026-04-21-nr-baseline-paper-set]]
 - [[2026-04-21-recommendation-paper-library]]
-- [[vipin]]

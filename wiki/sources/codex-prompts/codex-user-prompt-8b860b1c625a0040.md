@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Repo: D:\Research\Uncertainty. 作为 top-conference Reviewer/Auditor，强势挑刺：我们自己的...
+# Repo: local-workspace 作为 top-conference Reviewer/Auditor，强势挑刺：我们自己的...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Repo: D:\Research\Uncertainty. 作为 top-conference Reviewer/Auditor，强势挑刺：我们自己的 C-CRP/SRPD 是否单薄、是否像启发式而非方法、是否有泄漏/调参/消融/统计/表格资格风险，是否还需要代码升级才能算完成。请给 severity-ranked findings、可接受的修正、以及何时可宣布实验阶段结束。不要改文件。
+Repo: local-workspace 作为 top-conference Reviewer/Auditor，强势挑刺：我们自己的 C-CRP/SRPD 是否单薄、是否像启发式而非方法、是否有泄漏/调参/消融/统计/表格资格风险，是否还需要代码升级才能算完成。请给 severity-ranked findings、可接受的修正、以及何时可宣布实验阶段结束。不要改文件。
 ```
 
 ## Reuse Notes

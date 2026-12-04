@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\TRUCE-Rec, act as an implementation architect. Inspect Ours/ba...
+# In local-workspace act as an implementation architect. Inspect Ours/ba...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\TRUCE-Rec, act as an implementation architect. Inspect Ours/baseline/server docs and scripts. Propose concrete implementable milestones that make the project server-ready for: (1) observation sweep on Beauty full + books/electronics/movies 10k users using Qwen3-8B base and Qwen3-8B+four baselines; (2) formal Ours method training/eval under the same configuration as baselines; (3) reviewer<->implementation iterative loop. Identify files to update or scripts to add if needed, but do not edit. Return a practical plan with server commands that could be documented.
+In local-workspace act as an implementation architect. Inspect Ours/baseline/server docs and scripts. Propose concrete implementable milestones that make the project server-ready for: (1) observation sweep on Beauty full + books/electronics/movies 10k users using Qwen3-8B base and Qwen3-8B+four baselines; (2) formal Ours method training/eval under the same configuration as baselines; (3) reviewer<->implementation iterative loop. Identify files to update or scripts to add if needed, but do not edit. Return a practical plan with server commands that could be documented.
 ```
 
 ## Reuse Notes

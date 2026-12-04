@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Repository: D:\Research\UncertaintyProtein-AI4S. Plan-mode only. Do not edit...
+# Repository: local-workspace Plan-mode only. Do not edit...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Repository: D:\Research\UncertaintyProtein-AI4S. Plan-mode only. Do not edit files, do not run mutating commands. Read AGENTS.md and, if present, the default reading set listed there. Then inspect modules around baselines/external adapters/acquisition/protocol configs/tests. Audit current architecture for implementing eight modern protein optimization baselines. Return: current architecture summary, missing pieces for production-ready baseline implementation, recommended integration points, and risks. Cite absolute or repo-relative file paths.
+Repository: local-workspace Plan-mode only. Do not edit files, do not run mutating commands. Read AGENTS.md and, if present, the default reading set listed there. Then inspect modules around baselines/external adapters/acquisition/protocol configs/tests. Audit current architecture for implementing eight modern protein optimization baselines. Return: current architecture summary, missing pieces for production-ready baseline implementation, recommended integration points, and risks. Cite absolute or repo-relative file paths.
 ```
 
 ## Reuse Notes

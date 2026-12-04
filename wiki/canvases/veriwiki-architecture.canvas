@@ -1,0 +1,100 @@
+{
+  "nodes": [
+    {
+      "id": "n1",
+      "type": "file",
+      "file": "wiki/home.md",
+      "x": -480,
+      "y": -120,
+      "width": 360,
+      "height": 240
+    },
+    {
+      "id": "n2",
+      "type": "file",
+      "file": "wiki/concepts/veriwiki-architecture.md",
+      "x": -40,
+      "y": -260,
+      "width": 400,
+      "height": 260
+    },
+    {
+      "id": "n3",
+      "type": "file",
+      "file": "wiki/concepts/incremental-merkle-compilation.md",
+      "x": 440,
+      "y": -340,
+      "width": 380,
+      "height": 200
+    },
+    {
+      "id": "n4",
+      "type": "file",
+      "file": "wiki/concepts/epistemic-contradiction-and-drift.md",
+      "x": 440,
+      "y": -90,
+      "width": 380,
+      "height": 200
+    },
+    {
+      "id": "n5",
+      "type": "file",
+      "file": "wiki/concepts/submodular-context-packaging.md",
+      "x": 440,
+      "y": 160,
+      "width": 380,
+      "height": 200
+    },
+    {
+      "id": "n6",
+      "type": "file",
+      "file": "wiki/comparisons/agentic-knowledge-systems-2026.md",
+      "x": -40,
+      "y": 80,
+      "width": 400,
+      "height": 240
+    }
+  ],
+  "edges": [
+    {
+      "id": "e1",
+      "fromNode": "n1",
+      "fromSide": "right",
+      "toNode": "n2",
+      "toSide": "left",
+      "label": "architecture"
+    },
+    {
+      "id": "e2",
+      "fromNode": "n2",
+      "fromSide": "right",
+      "toNode": "n3",
+      "toSide": "left",
+      "label": "Stage 1: Merkle IR"
+    },
+    {
+      "id": "e3",
+      "fromNode": "n2",
+      "fromSide": "right",
+      "toNode": "n4",
+      "toSide": "left",
+      "label": "Stage 2: Verifier"
+    },
+    {
+      "id": "e4",
+      "fromNode": "n2",
+      "fromSide": "right",
+      "toNode": "n5",
+      "toSide": "left",
+      "label": "Stage 3: Packager"
+    },
+    {
+      "id": "e5",
+      "fromNode": "n1",
+      "fromSide": "right",
+      "toNode": "n6",
+      "toSide": "left",
+      "label": "benchmarks"
+    }
+  ]
+}

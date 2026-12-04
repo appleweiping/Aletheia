@@ -35,7 +35,7 @@ source_files:
 ## Relationships
 
 - Related to [[personal-knowledge-systems]] as a benchmark for turning vague goals into checkable completion criteria.
-- Useful as a reference for agent evaluation discipline across [[analog-agent]] and [[vipin-research-project-map]].
+- Useful as a reference for agent evaluation discipline across [[analog-agent]] and [[research-projects]].
 
 ## Open Questions
 
@@ -45,5 +45,4 @@ source_files:
 
 ## Related
 
-- [[vipin-research-project-map]]
-- [[2026-05-10-research-project-roots]]
+- [[research-projects]]

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 基于 D:\Research\TRUCE-Rec 现有 docs/external_project_baseline_packets.md 和 LLM4R...
+# 基于 local-workspace 现有 docs/external_project_baseline_packets.md 和 LLM4R...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-基于 D:\Research\TRUCE-Rec 现有 docs/external_project_baseline_packets.md 和 LLM4Rec baseline 方向，帮我从已有候选里推荐两个新增正规 official baseline family（除了 TALLRec/OpenP5/DEALRec/LC-Rec）。要求适合 official-native controlled：官方项目明确、代表性强、与现有四个互补。输出推荐的两个、理由、官方 repo URL、主表/robustness 定位、实现风险。只读，不改文件。
+基于 local-workspace 现有 docs/external_project_baseline_packets.md 和 LLM4Rec baseline 方向，帮我从已有候选里推荐两个新增正规 official baseline family（除了 TALLRec/OpenP5/DEALRec/LC-Rec）。要求适合 official-native controlled：官方项目明确、代表性强、与现有四个互补。输出推荐的两个、理由、官方 repo URL、主表/robustness 定位、实现风险。只读，不改文件。
 ```
 
 ## Reuse Notes

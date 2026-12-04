@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\TGL-Rec, inspect the current project docs and produce a detail...
+# In local-workspace inspect the current project docs and produce a detail...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\TGL-Rec, inspect the current project docs and produce a detailed next-steps checklist for the research plan: current completed work, current running/eval steps, official baseline adaptation steps, Week8 data integration, and paper-readiness gates. Do not edit files.
+In local-workspace inspect the current project docs and produce a detailed next-steps checklist for the research plan: current completed work, current running/eval steps, official baseline adaptation steps, Week8 data integration, and paper-readiness gates. Do not edit files.
 ```
 
 ## Reuse Notes

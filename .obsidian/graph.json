@@ -1,6 +1,44 @@
 {
   "collapse-filter": false,
-  "search": "",
-  "showTags": true,
-  "showAttachments": false
+  "search": "-path:wiki/_templates",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "colorGroups": [
+    {
+      "query": "path:wiki/concepts",
+      "color": {
+        "a": 1,
+        "rgb": 2654603
+      }
+    },
+    {
+      "query": "path:wiki/comparisons",
+      "color": {
+        "a": 1,
+        "rgb": 12872485
+      }
+    },
+    {
+      "query": "path:wiki/analyses",
+      "color": {
+        "a": 1,
+        "rgb": 7829454
+      }
+    },
+    {
+      "query": "path:wiki/entities",
+      "color": {
+        "a": 1,
+        "rgb": 2986344
+      }
+    },
+    {
+      "query": "path:wiki/sources",
+      "color": {
+        "a": 1,
+        "rgb": 9868950
+      }
+    }
+  ]
 }

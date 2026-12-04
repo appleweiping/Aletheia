@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\DoneBench, inspect the existing report/paper structure and tel...
+# In local-workspace inspect the existing report/paper structure and tel...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\DoneBench, inspect the existing report/paper structure and tell me where a generated pilot findings report and comparison CSV should fit. Also note any naming/style conventions in current report scripts. Do not modify files.
+In local-workspace inspect the existing report/paper structure and tell me where a generated pilot findings report and comparison CSV should fit. Also note any naming/style conventions in current report scripts. Do not modify files.
 ```
 
 ## Reuse Notes

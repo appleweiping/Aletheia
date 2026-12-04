@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 请只读审查 D:\Research\Uncertainty 中 baseline/protocol/official runner 相关文档和脚本，重点找...
+# 请只读审查 local-workspace 中 baseline/protocol/official runner 相关文档和脚本，重点找...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-请只读审查 D:\Research\Uncertainty 中 baseline/protocol/official runner 相关文档和脚本，重点找防止未来 agent 把 official baseline 做成 toy/style 的 guardrail 还缺什么。看 configs/official_external_baselines.yaml、docs/baseline_protocol.md、OFFICIAL_EXTERNAL_BASELINE_UPGRADE_PLAN_2026-05-07.md、main_make_official_external_adapter_plan.py、main_run_official_same_candidate_adapter.py。不要改文件，输出需要写入 AGENTS/onboarding 的精确规则。
+请只读审查 local-workspace 中 baseline/protocol/official runner 相关文档和脚本，重点找防止未来 agent 把 official baseline 做成 toy/style 的 guardrail 还缺什么。看 configs/official_external_baselines.yaml、docs/baseline_protocol.md、OFFICIAL_EXTERNAL_BASELINE_UPGRADE_PLAN_2026-05-07.md、main_make_official_external_adapter_plan.py、main_run_official_same_candidate_adapter.py。不要改文件，输出需要写入 AGENTS/onboarding 的精确规则。
 ```
 
 ## Reuse Notes

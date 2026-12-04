@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only user modeling task for Prompt Wiki. Infer realistic target users and workflows from README/docs/prompts/evals in D:\Research\Prompt wiki. Suggest public documentation changes and acceptance criteria that make the product understandable for real users while preserving private-by-default behavior. Do not modify files.
+Read-only user modeling task for Prompt Wiki. Infer realistic target users and workflows from README/docs/prompts/evals in local-workspace wiki. Suggest public documentation changes and acceptance criteria that make the product understandable for real users while preserving private-by-default behavior. Do not modify files.
 ```
 
 ## Reuse Notes

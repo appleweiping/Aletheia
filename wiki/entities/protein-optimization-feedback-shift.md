@@ -49,5 +49,4 @@ Exact local project-name entry: [[uncertaintyprotein-ai4s]].
 ## Related
 
 - [[uncertaintyprotein-ai4s]]
-- [[vipin-research-project-map]]
-- [[2026-05-10-research-project-roots]]
+- [[research-projects]]

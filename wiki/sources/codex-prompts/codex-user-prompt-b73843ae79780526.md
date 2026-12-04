@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Repo: D:\Research\Uncertainty. 请作为 reviewer/auditor 审核当前未提交的 SRPD formal 配置与...
+# Repo: local-workspace 请作为 reviewer/auditor 审核当前未提交的 SRPD formal 配置与...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Repo: D:\Research\Uncertainty. 请作为 reviewer/auditor 审核当前未提交的 SRPD formal 配置与 fail-fast 逻辑。重点检查：1) train/valid teacher 是否 required；2) test teacher 是否被禁止；3) training.use_sample_weights 是否强制；4) leakage_audit 是否必须且会失败；5) 默认 status/import 是否 same_schema_internal_ablation；6) server command generator 是否可能误导为 main-table result 或偷用 test。请不要改文件，只给 findings，按严重程度列出，附文件/行号。
+Repo: local-workspace 请作为 reviewer/auditor 审核当前未提交的 SRPD formal 配置与 fail-fast 逻辑。重点检查：1) train/valid teacher 是否 required；2) test teacher 是否被禁止；3) training.use_sample_weights 是否强制；4) leakage_audit 是否必须且会失败；5) 默认 status/import 是否 same_schema_internal_ablation；6) server command generator 是否可能误导为 main-table result 或偷用 test。请不要改文件，只给 findings，按严重程度列出，附文件/行号。
 ```
 
 ## Reuse Notes

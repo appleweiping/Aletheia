@@ -1,0 +1,60 @@
+[build-system]
+requires = []
+build-backend = "_veriwiki_build"
+backend-path = ["."]
+
+[project]
+name = "veriwiki"
+version = "1.0.0"
+description = "VeriWiki: Provenance-Bound Incremental Epistemic Knowledge Compiler & Submodular Context Engine for AI Agents"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Weiping Yan" }
+]
+keywords = [
+  "llm-wiki",
+  "knowledge-compiler",
+  "epistemic-verification",
+  "graphrag",
+  "submodular-optimization",
+  "mcp",
+  "model-context-protocol",
+  "obsidian",
+  "quartz",
+  "ai-agents",
+  "context-engineering",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Software Development :: Compilers",
+  "Topic :: Text Processing :: Markup :: Markdown",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+veriwiki = "veriwiki.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/appleweiping/VeriWiki"
+Documentation = "https://appleweiping.github.io/VeriWiki/"
+Repository = "https://github.com/appleweiping/VeriWiki"
+Issues = "https://github.com/appleweiping/VeriWiki/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

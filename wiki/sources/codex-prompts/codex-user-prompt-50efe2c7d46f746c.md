@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\TRUCE-Rec, perform a protocol/fairness reviewer pass for a pro...
+# In local-workspace perform a protocol/fairness reviewer pass for a pro...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\TRUCE-Rec, perform a protocol/fairness reviewer pass for a project-specific Codex skill intended to guide future agents working on this research repo. Read AGENTS.md, docs/PROJECT_MEMORY.md, docs/RESEARCH_IDEA.md, docs/qwen3_lora_controlled_baselines.md, and docs/top_conference_review_plan.md. Do not edit files. Return the top risks the skill must prevent, especially originality, baseline comparability, evidence boundaries, server claims, and paper-result integrity.
+In local-workspace perform a protocol/fairness reviewer pass for a project-specific Codex skill intended to guide future agents working on this research repo. Read AGENTS.md, docs/PROJECT_MEMORY.md, docs/RESEARCH_IDEA.md, docs/qwen3_lora_controlled_baselines.md, and docs/top_conference_review_plan.md. Do not edit files. Return the top risks the skill must prevent, especially originality, baseline comparability, evidence boundaries, server claims, and paper-result integrity.
 ```
 
 ## Reuse Notes

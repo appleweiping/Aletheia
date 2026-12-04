@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In repo D:\Research\TRUCE-Rec, inspect the Ours framework code and docs. Judg...
+# In repo local-workspace inspect the Ours framework code and docs. Judg...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In repo D:\Research\TRUCE-Rec, inspect the Ours framework code and docs. Judge whether the current design is strong/original enough or too generic, and recommend concrete source-level enhancements that can be implemented now without fabricating results. Focus on observation -> framework -> LoRA training -> baseline comparison. Do not edit files. Return file paths and implementation suggestions.
+In repo local-workspace inspect the Ours framework code and docs. Judge whether the current design is strong/original enough or too generic, and recommend concrete source-level enhancements that can be implemented now without fabricating results. Focus on observation -> framework -> LoRA training -> baseline comparison. Do not edit files. Return file paths and implementation suggestions.
 ```
 
 ## Reuse Notes

@@ -46,8 +46,3 @@ Do not answer "noted" or "I will remember" without writing the rule into a durab
 
 ## Related Pages
 
-- [[agent-skill-installation-workflow]]
-- [[agent-collaboration-tone-and-model-roles]]
-- [[codex-automation-model-policy]]
-- [[local-cc-sidecar-agent-workflow]]
-- [[readme-maintenance-workflow]]

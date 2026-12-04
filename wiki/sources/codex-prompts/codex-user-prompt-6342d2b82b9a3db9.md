@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 只做只读诊断，不要编辑文件。你是 Technical Refactor Agent。仓库路径：D:\Game_develop\Chronicles of...
+# 只做只读诊断，不要编辑文件。你是 Technical Refactor Agent。仓库路径：local-workspace of...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-只做只读诊断，不要编辑文件。你是 Technical Refactor Agent。仓库路径：D:\Game_develop\Chronicles of Many Ages。请阅读项目结构、pyproject、入口、core/simulation/gui/tests。判断模块边界、状态管理、存档、性能、测试、可维护性问题。提出 Reforged Core 的 domain/simulation/presentation/ui/content/persistence 分层、数据模型、save/load、测试和迁移计划。
+只做只读诊断，不要编辑文件。你是 Technical Refactor Agent。仓库路径：local-workspace of Many Ages。请阅读项目结构、pyproject、入口、core/simulation/gui/tests。判断模块边界、状态管理、存档、性能、测试、可维护性问题。提出 Reforged Core 的 domain/simulation/presentation/ui/content/persistence 分层、数据模型、save/load、测试和迁移计划。
 ```
 
 ## Reuse Notes

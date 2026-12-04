@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Read-only task. Audit D:\Research\TGL-Rec for server-run blockers in the full...
+# Read-only task. Audit local-workspace for server-run blockers in the full...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only task. Audit D:\Research\TGL-Rec for server-run blockers in the full path: four-domain import -> SFT build -> LoRA training -> LoRA eval -> diagnostics -> baseline comparison -> export. Focus on exact missing scripts/config flags/tests that would make the user need to keep returning to local. Do not edit files. Return prioritized blockers and recommended commands/configs.
+Read-only task. Audit local-workspace for server-run blockers in the full path: four-domain import -> SFT build -> LoRA training -> LoRA eval -> diagnostics -> baseline comparison -> export. Focus on exact missing scripts/config flags/tests that would make the user need to keep returning to local. Do not edit files. Return prioritized blockers and recommended commands/configs.
 ```
 
 ## Reuse Notes

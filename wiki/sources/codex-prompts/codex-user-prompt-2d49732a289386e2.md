@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是 Research Recon Prototype 的真实用户模拟 Agent B。请在仓库 D:\Research\Research Recon P...
+# 你是 Research Recon Prototype 的真实用户模拟 Agent B。请在仓库 local-workspace Recon P...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是 Research Recon Prototype 的真实用户模拟 Agent B。请在仓库 D:\Research\Research Recon Prototype 中工作。严格按 AGENTS.md、README.md、docs/CHANGE_MANAGEMENT.md、docs/DEPLOYMENT_MODES.md、docs/REFERENCE_AUDIT.md 来评估。你代表有更多环境选择的用户：自建服务器/VPS、GitHub Pages、Cloud split、团队/实验室、不同 API provider。请只读审计并尽可能模拟真实流程：环境变量、CORS、API_BASE_URL、静态 Pages、服务器启动、部署脚本/容器缺失、一键部署缺失、API docs/OpenAPI、README 是否能让别人舒服部署。不要改文件。输出：1) 多环境逐项可用性；2) API 调用模拟结果/风险；3) 部署/一键使用缺口；4) 与顶级参考项目相比最差的差距；5) 必须修的前 10 项。
+你是 Research Recon Prototype 的真实用户模拟 Agent B。请在仓库 local-workspace Recon Prototype 中工作。严格按 AGENTS.md、README.md、docs/CHANGE_MANAGEMENT.md、docs/DEPLOYMENT_MODES.md、docs/REFERENCE_AUDIT.md 来评估。你代表有更多环境选择的用户：自建服务器/VPS、GitHub Pages、Cloud split、团队/实验室、不同 API provider。请只读审计并尽可能模拟真实流程：环境变量、CORS、API_BASE_URL、静态 Pages、服务器启动、部署脚本/容器缺失、一键部署缺失、API docs/OpenAPI、README 是否能让别人舒服部署。不要改文件。输出：1) 多环境逐项可用性；2) API 调用模拟结果/风险；3) 部署/一键使用缺口；4) 与顶级参考项目相比最差的差距；5) 必须修的前 10 项。
 ```
 
 ## Reuse Notes

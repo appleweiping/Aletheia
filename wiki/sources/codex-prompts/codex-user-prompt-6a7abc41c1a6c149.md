@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 只做只读诊断，不要编辑文件。你是 Simulation Architect Agent。仓库路径：D:\Game_develop\Chronicles o...
+# 只做只读诊断，不要编辑文件。你是 Simulation Architect Agent。仓库路径：local-workspace o...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-只做只读诊断，不要编辑文件。你是 Simulation Architect Agent。仓库路径：D:\Game_develop\Chronicles of Many Ages。请阅读 src/coma_engine/core、models、systems、simulation、player、actions、scenario 和 tests，判断真实 simulation 结构、哪些系统有玩法价值、哪些是 formal/debug 负担。提出 Reforged Core 的世界时间、城市/国家/人物/派系、干预进入模拟、后果回传 UI 的具体重构方案。
+只做只读诊断，不要编辑文件。你是 Simulation Architect Agent。仓库路径：local-workspace of Many Ages。请阅读 src/coma_engine/core、models、systems、simulation、player、actions、scenario 和 tests，判断真实 simulation 结构、哪些系统有玩法价值、哪些是 formal/debug 负担。提出 Reforged Core 的世界时间、城市/国家/人物/派系、干预进入模拟、后果回传 UI 的具体重构方案。
 ```
 
 ## Reuse Notes

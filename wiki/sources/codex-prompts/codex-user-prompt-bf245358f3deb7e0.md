@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\TRUCE-Rec, review docs for the experiment/project framework na...
+# In local-workspace review docs for the experiment/project framework na...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\TRUCE-Rec, review docs for the experiment/project framework narrative. Recommend a precise durable framework outline that future agents should follow: observation -> Ours/CURE-TRUCE -> official Qwen3-LoRA baselines -> four-domain same-candidate evaluation -> top-conference review. Include what must be kept fresh after each completed stage. Do not edit files.
+In local-workspace review docs for the experiment/project framework narrative. Recommend a precise durable framework outline that future agents should follow: observation -> Ours/CURE-TRUCE -> official Qwen3-LoRA baselines -> four-domain same-candidate evaluation -> top-conference review. Include what must be kept fresh after each completed stage. Do not edit files.
 ```
 
 ## Reuse Notes

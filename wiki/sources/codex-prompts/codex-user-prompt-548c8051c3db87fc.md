@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是 Research Recon Prototype 的“doc-gardening / 清理 agent”。仓库在 D:\Research\Resea...
+# 你是 Research Recon Prototype 的“doc-gardening / 清理 agent”。仓库在 local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是 Research Recon Prototype 的“doc-gardening / 清理 agent”。仓库在 D:\Research\Research Recon Prototype。请扫描文档和代码中的过期说法、不一致项目名、过度承诺、README 单薄或与真实功能不符的内容。不要修改文件。输出 stale/incorrect docs findings，带文件路径。
+你是 Research Recon Prototype 的“doc-gardening / 清理 agent”。仓库在 local-workspace Recon Prototype。请扫描文档和代码中的过期说法、不一致项目名、过度承诺、README 单薄或与真实功能不符的内容。不要修改文件。输出 stale/incorrect docs findings，带文件路径。
 ```
 
 ## Reuse Notes

@@ -1,47 +1,55 @@
-name: Wiki quality
+name: VeriWiki Quality
 
 on:
   pull_request:
     paths:
+      - "src/**"
+      - "tests/**"
       - "scripts/**"
       - "site/**"
       - "wiki/**"
-      - ".codex/skills/vipin-wiki/**"
-      - ".claude/skills/vipin-wiki/**"
+      - "skills/**"
+      - ".claude/**"
+      - ".codex/**"
+      - "pyproject.toml"
+      - "_veriwiki_build.py"
       - ".wiki-schema.md"
       - "AGENTS.md"
       - "CLAUDE.md"
       - "purpose.md"
       - "README.md"
+      - "README.zh-CN.md"
       - "WORKFLOWS.md"
-      - ".github/workflows/deploy.yml"
-      - ".github/workflows/pages-health.yml"
-      - ".github/workflows/wiki-quality.yml"
+      - ".github/workflows/**"
   push:
     branches:
       - main
     paths:
+      - "src/**"
+      - "tests/**"
       - "scripts/**"
       - "site/**"
       - "wiki/**"
-      - ".codex/skills/vipin-wiki/**"
-      - ".claude/skills/vipin-wiki/**"
+      - "skills/**"
+      - ".claude/**"
+      - ".codex/**"
+      - "pyproject.toml"
+      - "_veriwiki_build.py"
       - ".wiki-schema.md"
       - "AGENTS.md"
       - "CLAUDE.md"
       - "purpose.md"
       - "README.md"
+      - "README.zh-CN.md"
       - "WORKFLOWS.md"
-      - ".github/workflows/deploy.yml"
-      - ".github/workflows/pages-health.yml"
-      - ".github/workflows/wiki-quality.yml"
+      - ".github/workflows/**"
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: wiki-quality-${{ github.ref }}
+  group: veriwiki-quality-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -49,6 +57,8 @@ jobs:
     name: Verify (${{ matrix.os }})
     runs-on: ${{ matrix.os }}
     timeout-minutes: 15
+    env:
+      PYTHONPATH: src
     strategy:
       fail-fast: false
       matrix:
@@ -66,32 +76,22 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Compile and run unit tests
+      - name: Install VeriWiki via offline PEP 660 editable build
         run: |
-          python -m compileall -q scripts
+          python -m pip install -e . --no-build-isolation
+          veriwiki --version
+
+      - name: Compile bytecode and run full test suites
+        run: |
+          python -m compileall -q src scripts tests
+          python -m unittest discover -s tests -p "test*.py" -v
           python -m unittest discover -s scripts -p "test*.py" -v
 
-      - name: Enforce public-wiki lint gates
-        shell: python
+      - name: Enforce VeriWiki static, epistemic, and catalog freshness gates
         run: |
-          import sys
-          from pathlib import Path
+          python -m veriwiki verify --strict-catalog
 
-          sys.path.insert(0, "scripts")
-          from wiki_core import lint_wiki
-
-          report = lint_wiki(Path(".").resolve())
-          fatal = ("broken_links", "ambiguous_links", "missing_from_index", "private_leaks")
-          failures = {key: report.get(key, []) for key in fatal if report.get(key)}
-          if failures:
-              for key, items in failures.items():
-                  print(f"::error title={key}::{len(items)} issue(s)")
-                  for item in items[:20]:
-                      print(f"- {item}")
-              raise SystemExit(1)
-          print("Public wiki lint gates passed.")
-
-      - name: Smoke-test citation-ready context output
+      - name: Smoke-test submodular citation-ready context output
         shell: python
         run: |
           import json
@@ -101,7 +101,8 @@ jobs:
 
           command = [
               sys.executable,
-              "scripts/wiki.py",
+              "-m",
+              "veriwiki",
               "context",
               "L2",
               "--query",
@@ -134,11 +135,10 @@ jobs:
                   assert ".." not in source.replace("\\", "/").split("/"), item
                   assert "wiki-private" not in source.casefold(), item
                   assert "raw/private-" not in source.casefold(), item
-          print("Evidence-pack smoke test passed.")
+          print("Submodular evidence-pack smoke test passed.")
 
       - name: Safety and repository cleanliness
-        shell: pwsh
         run: |
-          ./scripts/Test-PrePushSafety.ps1 -Path . -SkipHistory -ScanUntracked
+          python scripts/check_safety.py
           git diff --check
           git diff --exit-code -- wiki/catalog.json

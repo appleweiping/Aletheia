@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Data-layout auditor. Read docs/codex_project_memory.md and inspect local filesystem under D:\Research for uncertainty-llm4rec/data/processed if available. Do not edit. Task: identify domains/files relevant to beauty/electronic(s)/books/movie(s), likely schemas, whether they resemble TGL-Rec expected artifacts, and what importer/runbook changes are needed so user can run experiments directly. Return concise findings and risks.
+Data-layout auditor. Read docs/codex_project_memory.md and inspect local filesystem under local-workspace for uncertainty-llm4rec/data/processed if available. Do not edit. Task: identify domains/files relevant to beauty/electronic(s)/books/movie(s), likely schemas, whether they resemble TGL-Rec expected artifacts, and what importer/runbook changes are needed so user can run experiments directly. Return concise findings and risks.
 ```
 
 ## Reuse Notes

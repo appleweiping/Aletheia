@@ -12,7 +12,7 @@ tags:
   - llm
 origin: external-local-directory
 source_files:
-  - D:\Research\Uncertainty-LLM4Rec\Paper\BASELINE\NH
+  - local-workspace
 ---
 
 # NH Baseline Paper Set
@@ -23,7 +23,7 @@ This source records an external local paper collection under the `NH` baseline f
 
 ## Minimal Metadata
 
-- path: `D:\Research\Uncertainty-LLM4Rec\Paper\BASELINE\NH`
+- path: `local-workspace`
 - file count: 22
 - PDF count: 21
 - subdirectory count: 0

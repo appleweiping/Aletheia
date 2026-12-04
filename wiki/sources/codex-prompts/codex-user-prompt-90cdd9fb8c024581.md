@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\DoneBench 中只读梳理当前项目已有能力和缺口，目标是回答：除了 benchmark 贡献，还能自然长出哪些非缝合、非照...
+# 在 local-workspace 中只读梳理当前项目已有能力和缺口，目标是回答：除了 benchmark 贡献，还能自然长出哪些非缝合、非照...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\DoneBench 中只读梳理当前项目已有能力和缺口，目标是回答：除了 benchmark 贡献，还能自然长出哪些非缝合、非照抄的方法/分析贡献。请读 AGENTS.md、reports/agent_handoff.md、reports/related_work_gap_analysis.md、reports/ablation_status.md、paper/sections/*.tex、donebench 核心模块。输出：1) 当前已有创新资产；2) 最适合继续发展的 3-5 个原创方向；3) 哪些方向会像缝合/照抄；4) 需要写入计划文档的执行边界。只读不改。
+在 local-workspace 中只读梳理当前项目已有能力和缺口，目标是回答：除了 benchmark 贡献，还能自然长出哪些非缝合、非照抄的方法/分析贡献。请读 AGENTS.md、reports/agent_handoff.md、reports/related_work_gap_analysis.md、reports/ablation_status.md、paper/sections/*.tex、donebench 核心模块。输出：1) 当前已有创新资产；2) 最适合继续发展的 3-5 个原创方向；3) 哪些方向会像缝合/照抄；4) 需要写入计划文档的执行边界。只读不改。
 ```
 
 ## Reuse Notes

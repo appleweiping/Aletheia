@@ -139,9 +139,7 @@ For storage-heavy official baselines, use a one method-domain production loop: r
 
 ## Related
 
-- [[research-project-workbench]]
-- [[2026-05-17-research-project-roots-deep-review]]
-- [[2026-05-17-research-project-workbench-audit]]
+- [[research-projects]]
 - [[truce-rec]]
 - [[tgl-rec]]
 - [[llm-based-recommendation]]

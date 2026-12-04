@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\DoneBench, inspect experiment/full-run readiness: configs, par...
+# In local-workspace inspect experiment/full-run readiness: configs, par...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\DoneBench, inspect experiment/full-run readiness: configs, parse transparency gate, pilot findings, and pipeline. Identify remaining blockers to running topconf_deepseek_toolplan_full after audit is fixed, including parse quarantine behavior. Do not modify files. Return concrete recommendations.
+In local-workspace inspect experiment/full-run readiness: configs, parse transparency gate, pilot findings, and pipeline. Identify remaining blockers to running topconf_deepseek_toolplan_full after audit is fixed, including parse quarantine behavior. Do not modify files. Return concrete recommendations.
 ```
 
 ## Reuse Notes

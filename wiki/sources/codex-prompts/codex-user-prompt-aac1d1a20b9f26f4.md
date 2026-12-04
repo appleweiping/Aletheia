@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\Uncertainty, inspect the current SETRec official adapter code,...
+# In local-workspace inspect the current SETRec official adapter code,...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\Uncertainty, inspect the current SETRec official adapter code, especially main_train_score_setrec_upstream_adapter.py, src/baselines/official_runner/setrec.py, tests/test_setrec_official_runner.py, and the pinned SETRec source if available from temp or clone if needed. Goal: diagnose why server still reaches repeat_kv with a 5D tensor despite the wrapper. Recommend a robust implementation-level fix and what exact tensor/version diagnostics we should capture. Do not edit files.
+In local-workspace inspect the current SETRec official adapter code, especially main_train_score_setrec_upstream_adapter.py, src/baselines/official_runner/setrec.py, tests/test_setrec_official_runner.py, and the pinned SETRec source if available from temp or clone if needed. Goal: diagnose why server still reaches repeat_kv with a 5D tensor despite the wrapper. Recommend a robust implementation-level fix and what exact tensor/version diagnostics we should capture. Do not edit files.
 ```
 
 ## Reuse Notes

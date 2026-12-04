@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Repository: D:\Research\TGL-Rec. Narrow review task while parent edits: inspe...
+# Repository: local-workspace Narrow review task while parent edits: inspe...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Repository: D:\Research\TGL-Rec. Narrow review task while parent edits: inspect official baseline contract/docs/configs for inconsistencies with the user's updated requirement: unified Qwen3-8B base model; LoRA/adapter strategy follows each baseline official algorithm; shared protocol/schema/evaluator. Do not edit. Return exact files/phrases to fix.
+Repository: local-workspace Narrow review task while parent edits: inspect official baseline contract/docs/configs for inconsistencies with the user's updated requirement: unified Qwen3-8B base model; LoRA/adapter strategy follows each baseline official algorithm; shared protocol/schema/evaluator. Do not edit. Return exact files/phrases to fix.
 ```
 
 ## Reuse Notes

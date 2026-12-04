@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\Uncertainty, act as reviewer/auditor for the pasted SETRec off...
+# In local-workspace act as reviewer/auditor for the pasted SETRec off...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\Uncertainty, act as reviewer/auditor for the pasted SETRec official baseline OOM. Inspect canonical docs and SETRec provenance/status paths as needed. Determine whether any partial output from this failed run can be imported, what status label/blocker should be used, and the minimum gates before this second-domain SETRec row is table eligible. Do not edit files.
+In local-workspace act as reviewer/auditor for the pasted SETRec official baseline OOM. Inspect canonical docs and SETRec provenance/status paths as needed. Determine whether any partial output from this failed run can be imported, what status label/blocker should be used, and the minimum gates before this second-domain SETRec row is table eligible. Do not edit files.
 ```
 
 ## Reuse Notes

@@ -32,8 +32,8 @@ source_pages:
 
 ## Open tabs:
 - AGENTS.md: AGENTS.md
-- DEVELOPMENT_PLAN.md: c:\Users\admin\Downloads\DEVELOPMENT_PLAN.md
-- human_calibration_form_full_for_friend.md: d:\Research\DoneBench\reports\calibration_packets\human_calibration_form_full_for_friend.md
+- DEVELOPMENT_PLAN.md: local-workspace
+- human_calibration_form_full_for_friend.md: local-workspace
 
 ## My request for Codex:
 盘点一下，还缺哪个域

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In repo D:\Research\TRUCE-Rec, audit the current baseline/fairness/provenance...
+# In repo local-workspace audit the current baseline/fairness/provenance...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In repo D:\Research\TRUCE-Rec, audit the current baseline/fairness/provenance docs and configs. Focus on how to revise them to match this policy: all compared LLM baselines use Qwen3-8B base model, LoRA adaptation, official implementation/source where possible, official default/optimal hyperparameters for baselines, Ours may tune hyperparameters; shared TRUCE dataset/candidates/evaluator/score schema. Identify exact files/sections likely needing edits and any contradictions. Do not edit files. Return concise recommendations with file paths.
+In repo local-workspace audit the current baseline/fairness/provenance docs and configs. Focus on how to revise them to match this policy: all compared LLM baselines use Qwen3-8B base model, LoRA adaptation, official implementation/source where possible, official default/optimal hyperparameters for baselines, Ours may tune hyperparameters; shared TRUCE dataset/candidates/evaluator/score schema. Identify exact files/sections likely needing edits and any contradictions. Do not edit files. Return concise recommendations with file paths.
 ```
 
 ## Reuse Notes

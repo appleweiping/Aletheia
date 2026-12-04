@@ -1,5 +1,5 @@
 ---
-title: For D -\Research\vipin's knowledgebase, inspect AGENTS.md, WORKFLOWS.md, reade...
+title: For D -\Research\VeriWiki, inspect AGENTS.md, WORKFLOWS.md, reade...
 type: source
 status: active
 created: 2026-05-16
@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# For D:\Research\vipin's knowledgebase, inspect AGENTS.md, WORKFLOWS.md, reade...
+# For local-workspace's knowledgebase, inspect AGENTS.md, WORKFLOWS.md, reade...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-For D:\Research\vipin's knowledgebase, inspect AGENTS.md, WORKFLOWS.md, reader-context.md, and purpose.md. Need a concise policy addition: when the user uses abstract/general terms about projects or research, agents should broadly and deeply search multiple mainstream GitHub projects and top-conference paper/project pages for inspiration and experience, without copying. Do not edit files. Return suggested insertion points and wording.
+For local-workspace's knowledgebase, inspect AGENTS.md, WORKFLOWS.md, reader-context.md, and purpose.md. Need a concise policy addition: when the user uses abstract/general terms about projects or research, agents should broadly and deeply search multiple mainstream GitHub projects and top-conference paper/project pages for inspiration and experience, without copying. Do not edit files. Return suggested insertion points and wording.
 ```
 
 ## Reuse Notes

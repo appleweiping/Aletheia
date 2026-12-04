@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是 Research Recon Prototype 的“评审 agent”。仓库在 D:\Research\Research Recon Protot...
+# 你是 Research Recon Prototype 的“评审 agent”。仓库在 local-workspace Recon Protot...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是 Research Recon Prototype 的“评审 agent”。仓库在 D:\Research\Research Recon Prototype。请做 code review 风格审计，重点挑刺：耦合、前端 UX 缺陷、API client 错误、静态模式/本地模式不一致、设置/日志/报告不专业的问题。不要修改文件。输出按严重程度排序的 findings，带文件路径。
+你是 Research Recon Prototype 的“评审 agent”。仓库在 local-workspace Recon Prototype。请做 code review 风格审计，重点挑刺：耦合、前端 UX 缺陷、API client 错误、静态模式/本地模式不一致、设置/日志/报告不专业的问题。不要修改文件。输出按严重程度排序的 findings，带文件路径。
 ```
 
 ## Reuse Notes

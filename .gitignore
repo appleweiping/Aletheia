@@ -1,42 +1,35 @@
+# Build & Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+
+# Obsidian transient workspace state
 .obsidian/workspace*
 .obsidian/cache
 .trash/
+
+# OS & temporary caches
 Thumbs.db
 Desktop.ini
+.DS_Store
 .wiki-cache.json
 .llm-wiki-path
 .wiki-tmp/
+*.json.tmp
+
+# Quartz build caches
 node_modules/
 public/
 .quartz-cache/
 .quartz/
 .quartz-build/
-__pycache__/
-*.pyc
 
-# skill/ is a local junction into D:\agent-resources\skills\vipin.
-# Shared workstation-maintenance source is committed in agent-resources.
-skill/workstation-maintenance/
-
-# High-sensitivity local materials must never be published
+# Strict local-only / private layers (never published)
 raw/private*/
-raw/private-images/
-raw/private-videos/
-raw/private-chat/
-raw/private-journal/
-raw/private-docs/
 wiki-private/
-memory/facts/api-keys-*.md
-memory/facts/*credentials*.md
-
-# Graphify knowledge graph (keep graph.json and report, ignore cache)
-graphify-out/.graphify_*
-graphify-out/.semantic_cache/
-graphify-out/*.tmp
-graphify-out/cache/
-graphify-out/manifest.json
-raw/pdfs/
-
-# agentmemory is the active operational memory layer.
-# Markdown session dumps are local/historical unless deliberately crystallized.
-memory/sessions/*.md
+.agent/

@@ -54,7 +54,4 @@ When Codex delegates work to another model or searches external sources, the inp
 
 ## Related Pages
 
-- [[agent-collaboration-tone-and-model-roles]]
-- [[local-cc-sidecar-agent-workflow]]
 - [[research-ideation-policy]]
-- [[agent-skill-installation-workflow]]

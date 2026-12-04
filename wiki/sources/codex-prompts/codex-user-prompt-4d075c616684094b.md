@@ -28,10 +28,10 @@ source_pages:
 ```text
 # Context from my IDE setup:
 
-## Active file: d:\Research\TGL-Rec\.codex\config.toml
+## Active file: local-workspace
 
 ## Open tabs:
-- config.toml: d:\Research\TGL-Rec\.codex\config.toml
+- config.toml: local-workspace
 
 ## My request for Codex:
 好的，本地的文件最好也不要受那两次大改的影响。然后在分支上重新做v6，然后提交更新

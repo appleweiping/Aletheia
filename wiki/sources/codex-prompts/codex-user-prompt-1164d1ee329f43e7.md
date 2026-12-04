@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Read-only audit task in D:\Research\UncertaintyProtein-AI4S. The user locked...
+# Read-only audit task in local-workspace The user locked...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only audit task in D:\Research\UncertaintyProtein-AI4S. The user locked the first-wave external baseline IDs to exactly: esm3_generate_filter, metl_biophysical_plm, prospero_active_learning, glid2e_policy_finetune, dima_latent_diffusion, dplm_2_multimodal, activation_steering_plm, cfpgen_functional_generation. Please inspect docs and governance files only (AGENTS.md, README.md, protein_bo_conformal/README.md, protein_bo_conformal/docs/*.md) and report any occurrences where first-wave baseline wording/list is wrong, especially llm_secret_optimizer counted in first wave or cfpgen missing. Do not edit files. Return file paths and concise suggested corrections.
+Read-only audit task in local-workspace The user locked the first-wave external baseline IDs to exactly: esm3_generate_filter, metl_biophysical_plm, prospero_active_learning, glid2e_policy_finetune, dima_latent_diffusion, dplm_2_multimodal, activation_steering_plm, cfpgen_functional_generation. Please inspect docs and governance files only (AGENTS.md, README.md, protein_bo_conformal/README.md, protein_bo_conformal/docs/*.md) and report any occurrences where first-wave baseline wording/list is wrong, especially llm_secret_optimizer counted in first wave or cfpgen missing. Do not edit files. Return file paths and concise suggested corrections.
 ```
 
 ## Reuse Notes

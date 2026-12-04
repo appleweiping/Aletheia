@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 只做只读诊断，不要编辑文件。你是 Version Upgrade / Integration Agent。仓库路径：D:\Game_develop\Chr...
+# 只做只读诊断，不要编辑文件。你是 Version Upgrade / Integration Agent。仓库路径：local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-只做只读诊断，不要编辑文件。你是 Version Upgrade / Integration Agent。仓库路径：D:\Game_develop\Chronicles of Many Ages。请从集成角度阅读入口、GUI session、runner、tests。提出第一轮 >=约2000 行有意义变化的版本升级切片：哪些文件新增/改写/废弃，如何保证可运行，如何衡量玩家体验变化。不要编辑文件。
+只做只读诊断，不要编辑文件。你是 Version Upgrade / Integration Agent。仓库路径：local-workspace of Many Ages。请从集成角度阅读入口、GUI session、runner、tests。提出第一轮 >=约2000 行有意义变化的版本升级切片：哪些文件新增/改写/废弃，如何保证可运行，如何衡量玩家体验变化。不要编辑文件。
 ```
 
 ## Reuse Notes

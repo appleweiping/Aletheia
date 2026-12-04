@@ -3,27 +3,27 @@
     {
       "type": "file",
       "path": "wiki/home.md",
-      "title": "Home"
+      "title": "VeriWiki Command Center"
     },
     {
       "type": "file",
       "path": "wiki/index.md",
-      "title": "Index"
+      "title": "Master Catalog"
     },
     {
       "type": "file",
-      "path": "wiki/obsidian-dashboard.md",
-      "title": "Obsidian Dashboard"
+      "path": "wiki/concepts/veriwiki-architecture.md",
+      "title": "VeriWiki Architecture"
     },
     {
       "type": "file",
-      "path": "wiki/canvases/vipinknowledge-map.canvas",
-      "title": "VipinKnowledge Map"
+      "path": "wiki/comparisons/agentic-knowledge-systems-2026.md",
+      "title": "Agentic Knowledge Systems Comparison"
     },
     {
-      "type": "search",
-      "query": "tag:#maintenance",
-      "title": "Maintenance"
+      "type": "file",
+      "path": "wiki/canvases/veriwiki-architecture.canvas",
+      "title": "Architecture Canvas"
     }
   ]
 }

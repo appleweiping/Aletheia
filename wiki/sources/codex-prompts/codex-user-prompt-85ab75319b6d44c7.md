@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Read-only exploration. Inspect D:\academic-portfolio and D:\weipingyan-portfo...
+# Read-only exploration. Inspect local-workspace and local-workspace
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only exploration. Inspect D:\academic-portfolio and D:\weipingyan-portfolio if present. Do not modify anything. Identify project roots, purpose, tech stack, key docs/configs, likely public/private concerns, and what content-nature should be added to vipin wiki for quick answering. Names/structure may change, so include discovery heuristics. Return concise factual notes with uncertainty labels and absolute paths.
+Read-only exploration. Inspect local-workspace and local-workspace if present. Do not modify anything. Identify project roots, purpose, tech stack, key docs/configs, likely public/private concerns, and what content-nature should be added to vipin wiki for quick answering. Names/structure may change, so include discovery heuristics. Return concise factual notes with uncertainty labels and absolute paths.
 ```
 
 ## Reuse Notes

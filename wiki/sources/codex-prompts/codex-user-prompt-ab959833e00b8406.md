@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 工作区 D:\Research\DoneBench。你不是独自在代码库中工作，不要回退他人改动。任务：补统计与错误 taxonomy 模块。职责范围：do...
+# 工作区 local-workspace taxonomy 模块。职责范围：do...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-工作区 D:\Research\DoneBench。你不是独自在代码库中工作，不要回退他人改动。任务：补统计与错误 taxonomy 模块。职责范围：donebench/scripts/advanced_stats.py、failure_mining.py 或新增 invalid_donespec_taxonomy.py、reports/stats/failures、tests。目标：增加 invalid DoneSpec taxonomy、policy/confirmation failures、side-effect failures、paired bootstrap、pass^k consistency 汇总，输出 paper-ready CSV/JSON。最后报告改动文件和验证。
+工作区 local-workspace taxonomy 模块。职责范围：donebench/scripts/advanced_stats.py、failure_mining.py 或新增 invalid_donespec_taxonomy.py、reports/stats/failures、tests。目标：增加 invalid DoneSpec taxonomy、policy/confirmation failures、side-effect failures、paired bootstrap、pass^k consistency 汇总，输出 paper-ready CSV/JSON。最后报告改动文件和验证。
 ```
 
 ## Reuse Notes

@@ -47,4 +47,4 @@ Chinese shorthand: 禁止缝合，强制创新。This means avoiding collage-sty
 ## Related
 
 - [[research-projects]]
-- [[vipin-research-project-map]]
+- [[research-projects]]

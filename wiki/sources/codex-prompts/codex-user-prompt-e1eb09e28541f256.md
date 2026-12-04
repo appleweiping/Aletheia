@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Repository: D:\Research\UncertaintyProtein-AI4S. Plan-mode only. Do not edit...
+# Repository: local-workspace Plan-mode only. Do not edit...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Repository: D:\Research\UncertaintyProtein-AI4S. Plan-mode only. Do not edit files, do not run mutating commands. Audit protocol, reproducibility, and reviewer-risk readiness. Read AGENTS.md and default reading docs, plus server runbook, submission checklist, rebuttal notes, tests/configs around paper_main_configs and modern_baselines. Return harness-engineering gaps: missing contracts, tests, run budgets, evidence ledgers, stopping rules, cleanup/documentation needs. Cite file paths.
+Repository: local-workspace Plan-mode only. Do not edit files, do not run mutating commands. Audit protocol, reproducibility, and reviewer-risk readiness. Read AGENTS.md and default reading docs, plus server runbook, submission checklist, rebuttal notes, tests/configs around paper_main_configs and modern_baselines. Return harness-engineering gaps: missing contracts, tests, run budgets, evidence ledgers, stopping rules, cleanup/documentation needs. Cite file paths.
 ```
 
 ## Reuse Notes

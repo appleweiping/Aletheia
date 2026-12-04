@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 你是 QA Agent 6。先不要改代码。工作目录 D:\Research\Research Recon Prototype。任务：
+# 你是 QA Agent 6。先不要改代码。工作目录 local-workspace Recon Prototype。任务：
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-你是 QA Agent 6。先不要改代码。工作目录 D:\Research\Research Recon Prototype。任务：
+你是 QA Agent 6。先不要改代码。工作目录 local-workspace Recon Prototype。任务：
 1. 只读制定验证策略，覆盖 API、CLI、frontend type/lint/build、static Pages、multi-env settings、no secret leakage。
 2. 快速运行可负担的现有检查，记录 baseline。
 3. 等主 agent/implementation 后再做最终验证。不要修改源码，不要 revert 他人改动。输出：当前 baseline、建议增加的测试、潜在高风险区域。

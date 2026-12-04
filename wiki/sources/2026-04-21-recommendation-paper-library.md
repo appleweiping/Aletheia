@@ -12,7 +12,7 @@ tags:
   - llm
 origin: external-local-directory
 source_files:
-  - D:\Research\LLM\papers\recommendation
+  - local-workspace
 ---
 
 # Recommendation Paper Library
@@ -23,7 +23,7 @@ This source records a broader external local library of papers related to LLMs a
 
 ## Minimal Metadata
 
-- path: `D:\Research\LLM\papers\recommendation`
+- path: `local-workspace`
 - file count: 28
 - PDF count: 28
 - subdirectory count: 15

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在仓库 D:\Research\UncertaintyProtein-AI4S 中做一个只读审计：找出现有 day/main5/smoke 旧配置、pap...
+# 在仓库 local-workspace 中做一个只读审计：找出现有 day/main5/smoke 旧配置、pap...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在仓库 D:\Research\UncertaintyProtein-AI4S 中做一个只读审计：找出现有 day/main5/smoke 旧配置、paper_main_configs.yaml、protocols 目录和相关测试之间的关系。请输出：1) 建议的 semantic alias YAML schema；2) 应该映射哪些旧配置到哪些 semantic protocol id；3) 需要新增/修改哪些测试。不要改文件。
+在仓库 local-workspace 中做一个只读审计：找出现有 day/main5/smoke 旧配置、paper_main_configs.yaml、protocols 目录和相关测试之间的关系。请输出：1) 建议的 semantic alias YAML schema；2) 应该映射哪些旧配置到哪些 semantic protocol id；3) 需要新增/修改哪些测试。不要改文件。
 ```
 
 ## Reuse Notes

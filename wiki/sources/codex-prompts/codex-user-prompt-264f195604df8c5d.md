@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# In D:\Research\DoneBench, inspect audit-related modules and configs. Find the...
+# In local-workspace inspect audit-related modules and configs. Find the...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-In D:\Research\DoneBench, inspect audit-related modules and configs. Find the smallest credible way to unblock audit_gate for full-run readiness without faking human annotation. Look for existing AI audit outputs, queue schemas, and tests. Do not modify files. Return concrete recommended code changes and commands.
+In local-workspace inspect audit-related modules and configs. Find the smallest credible way to unblock audit_gate for full-run readiness without faking human annotation. Look for existing AI audit outputs, queue schemas, and tests. Do not modify files. Return concrete recommended code changes and commands.
 ```
 
 ## Reuse Notes

@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Read-only task. Inspect D:\Research for truce-rec, tgl-rec, and donebench rel...
+# Read-only task. Inspect local-workspace for truce-rec, tgl-rec, and donebench rel...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Read-only task. Inspect D:\Research for truce-rec, tgl-rec, and donebench related project folders. Do not modify anything. Identify project roots, README/docs/papers/configs, purpose, datasets/methods if visible, current status signals, and digest-worthy facts for vipin wiki. Return concise factual notes with absolute paths and uncertainty labels. Do not edit files.
+Read-only task. Inspect local-workspace for truce-rec, tgl-rec, and donebench related project folders. Do not modify anything. Identify project roots, README/docs/papers/configs, purpose, datasets/methods if visible, current status signals, and digest-worthy facts for vipin wiki. Return concise factual notes with absolute paths and uncertainty labels. Do not edit files.
 ```
 
 ## Reuse Notes

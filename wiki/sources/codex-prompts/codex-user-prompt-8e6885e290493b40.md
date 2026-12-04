@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Repo: D:\Research\Uncertainty. 作为 Method Engineer，审查我们自己的 C-CRP 与 SRPD 代码/配置/...
+# Repo: local-workspace 作为 Method Engineer，审查我们自己的 C-CRP 与 SRPD 代码/配置/...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Repo: D:\Research\Uncertainty. 作为 Method Engineer，审查我们自己的 C-CRP 与 SRPD 代码/配置/文档是否还有明显可优化点。重点看 main_select_ccrp_variant_on_valid.py, src/shadow/ccrp.py, src/training/srpd_dataset.py, src/training/lora_rank_trainer.py, docs/shadow_method.md, docs/paper_claims_and_status.md。输出：1) 当前方法设计是否技术深度足够；2) 必须补的严谨性/代码缺口；3) 可立刻实现的低风险升级；4) 不建议做的过度复杂化。不要改文件。附文件/行号。
+Repo: local-workspace 作为 Method Engineer，审查我们自己的 C-CRP 与 SRPD 代码/配置/文档是否还有明显可优化点。重点看 main_select_ccrp_variant_on_valid.py, src/shadow/ccrp.py, src/training/srpd_dataset.py, src/training/lora_rank_trainer.py, docs/shadow_method.md, docs/paper_claims_and_status.md。输出：1) 当前方法设计是否技术深度足够；2) 必须补的严谨性/代码缺口；3) 可立刻实现的低风险升级；4) 不建议做的过度复杂化。不要改文件。附文件/行号。
 ```
 
 ## Reuse Notes

@@ -1,159 +1,325 @@
 <div align="center">
-<img src="banner.png" alt="Weiping Wiki" width="720" />
+
+# VeriWiki
+
+**Provenance-Bound Incremental Epistemic Knowledge Compiler & Submodular Context Engine for AI Agents**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-0f172a.svg)](LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-2563eb.svg)](pyproject.toml)
+[![Dependencies: Zero](https://img.shields.io/badge/Runtime%20Deps-Zero%20(Stdlib)-059669.svg)](pyproject.toml)
+[![MCP Protocol](https://img.shields.io/badge/MCP-2024--11--05%20Stdio-0d9488.svg)](src/veriwiki/mcp_server.py)
+[![Live Corpus](https://img.shields.io/badge/Dogfooding%20Corpus-1%2C063%20Pages-d97706.svg)](wiki/index.md)
+
+[**English**](README.md) · [**简体中文**](README.zh-CN.md) · [**Live Knowledge Graph (Quartz)**](https://appleweiping.github.io/VeriWiki/) · [**Architecture Spec**](wiki/concepts/veriwiki-architecture.md) · [**Benchmarks**](wiki/analyses/veriwiki-corpus-benchmark.md)
+
 </div>
 
-# WEIPING_WIKI
+---
 
-A source-backed knowledge system for turning research, conversations, and agent work into maintained, interlinked Markdown.
+**VeriWiki** transforms plain, Git-versioned Markdown repositories from loose note folders into a **deterministic, provenance-verified knowledge compiler and budgeted context runtime** for AI agents (Claude Code, Codex, OpenCode, Cursor, Windsurf, and custom MCP pipelines) alongside human IDEs (**Obsidian** and **Quartz**).
 
-Current public identity: **WEIPING_WIKI** / **Weiping Wiki**.
+While Karpathy's *LLM Wiki* pattern rightly shifts agent memory from stateless query-time chunk rediscovery to persistent Markdown synthesis (*"Obsidian is the IDE; the LLM is the programmer; the wiki is the codebase"*), prompt-only LLM Wikis and naive RAG pipelines break down as knowledge bases scale past a few hundred pages. **VeriWiki** supplies the missing compiler middle-end and runtime: **Tarjan-SCC Merkle dependency tracking**, **signed contradiction and supersession verification**, **hub-penalized typed Personalized PageRank**, **monotone submodular context optimization**, and a **zero-dependency JSON-RPC 2.0 Stdio MCP server**.
 
-Historical aliases preserved for compatibility: `vipin wiki`, `vipinknowledge`, and `vipin-wiki`. Older paths, slugs, prompts, and automation snippets may still mention those names until they are safely migrated; treat them as aliases, not the current project identity.
+<div align="center">
+  <img src="assets/veriwiki-framework.png" alt="VeriWiki Framework Architecture" width="100%" />
+</div>
 
-The wiki is the public crystallization layer. Day-to-day agent memory and collaboration now live in `agentmemory`; stable facts, rules, source notes, and reusable answers are promoted back into `wiki/` when they deserve a durable public home.
+---
 
-## Start Here
+## Table of Contents
 
-| You are | First step | Then |
-| --- | --- | --- |
-| Weiping | Open Codex, Claude Code, or OpenCode | Talk naturally. Agents choose skills, use agentmemory, update the wiki, and make scoped commits when useful. |
-| A future agent | Read `AGENTS.md` | For whole-computer maintenance or local project routing, read `wiki/concepts/whole-computer-project-map.md`; for D-drive infrastructure detail and the WEIPING agentic constellation, read `wiki/concepts/d-drive-project-map.md` and `wiki/concepts/weiping-agentic-project-constellation.md`; for physical C:/D:/G: organization, use `D:\agent-resources\skills\vipin\workstation-maintenance`; then check `wiki/index.md`, `wiki/catalog.json`, and recent `wiki/log.md`; use agentmemory for active recall/collaboration. |
-| A human reader | Open `wiki/index.md` | Follow entities, concepts, sources, analyses, and saved query pages. |
-| A maintainer | Run `python scripts/wiki.py maintain --scope whole-computer --json` | Review the ignored maintenance report, make curated updates only when evidence changed, then validate before committing. |
+- [Diagnosed Bottlenecks in Naive LLM Wikis & RAG](#diagnosed-bottlenecks-in-naive-llm-wikis--rag)
+- [Core Architecture: Four-Stage Epistemic Compiler](#core-architecture-four-stage-epistemic-compiler)
+- [Comparison with Existing Knowledge Systems](#comparison-with-existing-knowledge-systems)
+- [Empirical Benchmarks on Live 1,063-Page Corpus](#empirical-benchmarks-on-live-1063-page-corpus)
+- [60-Second Quickstart](#60-second-quickstart)
+- [Native MCP Server Integration (Claude Code, Codex, Cursor, OpenCode)](#native-mcp-server-integration-claude-code-codex-cursor-opencode)
+- [CLI & Progressive Context Tiers (`L0`–`L3`)](#cli--progressive-context-tiers-l0l3)
+- [Python SDK Usage](#python-sdk-usage)
+- [Repository Layout & Live Dogfooding Corpus](#repository-layout--live-dogfooding-corpus)
+- [Configuration & Epistemic Governance](#configuration--epistemic-governance)
 
-## What This Repo Holds
+---
 
-| Layer | Path | Purpose |
-| --- | --- | --- |
-| Operating contract | `AGENTS.md`, `CLAUDE.md`, `.opencode/OPENCODE.md` | Rules for agent behavior, wiki edits, collaboration, skills, commits, and public/private boundaries. |
-| Public wiki | `wiki/` | Maintained knowledge graph: entities, concepts, topics, sources, analyses, queries, timelines, and logs. |
-| Private layer | `wiki-private/` | Local-only sensitive material; never indexed into the public wiki or public Git. |
-| Raw sources | `raw/` | Immutable public-safe source packages and manifests. |
-| Automation | `scripts/` | The canonical CLI is `python scripts/wiki.py <command>`. |
-| Publishing | `site/` | Quartz adapter for GitHub Pages; `wiki/` remains the source of truth. |
-| Skills | `.codex/skills/`, `.claude/skills/` | Project-local skills; broader reusable skills live in `D:\agent-resources`. |
+## Diagnosed Bottlenecks in Naive LLM Wikis & RAG
 
-## Agentmemory-First Collaboration
+1. **Silent Cascade Drift & Unbound Provenance**:
+   In prompt-only LLM Wikis, editing a primary `raw/` document or foundational `concept` page leaves downstream `analysis`, `comparison`, and `synthesis` pages silently stale. Without transitive Merkle digests or live content-hash rebinding, agents cite outdated prose while triple-duplicated JSON caches bloat Git repositories (e.g., 32 MB full-body dumps).
+2. **Hub Flood & Contradiction Blindness**:
+   Treating all `[[wikilinks]]` as uniform untyped edges lets generic navigation hubs (`index`, `home`, collection roots) monopolize 1-hop graph expansion. Meanwhile, opposing claims across notes, unbalanced signed `supports`/`contradicts` triangles, and uncollapsed `A → B → C` supersession chains accumulate without static verification.
+3. **Redundant Top-$K$ Context Collapse & OS Coupling**:
+   Independent top-$K$ BM25 or cosine ranking packs near-duplicate introductory sections from related notes into the prompt window, wasting 60%+ of token budgets while starving tail aspects and counterpoints. Worse, trusting cached metadata without live SHA-256 rebinding risks leaking local workstation paths or private files.
 
-The old custom Agent Hub is retired. Historical pages may still describe it, but active coordination should use [agentmemory](https://github.com/rohitg00/agentmemory).
+---
 
-Agents should use:
+## Core Architecture: Four-Stage Epistemic Compiler
 
-- `memory_recall` / smart search for active memory retrieval.
-- `memory_save` for important decisions, lessons, configurations, and findings.
-- `memory_signal_send` / signal reads for cross-agent handoffs.
-- action/checkpoint tools when a task needs coordination state.
+### Stage 1: Provenance-Bound Epistemic IR & Merkle Compiler (`ir.py`, `compiler.py`, `codegraph.py`)
 
-Markdown files under `memory/` are now a historical/superseded layer unless the user explicitly asks to work with them. Reusable public-safe knowledge should be crystallized into `wiki/` pages instead of requiring every agent to dual-write session files.
+- **Physical Confinement & Pre-Ingest Scrubbing**: Non-following `os.scandir` traversal strictly confines compilation to public `wiki/*.md`, rejecting symlinks, junctions, and `..` path escapes while `veriwiki scrub` blocks API keys (`sk-*`, `ghp_*`, `AKIA*`), PEM keys, and workstation user paths.
+- **Structured `PageIR`**: Extracts heading-scoped `SectionSpan` line bounds + SHA-256 hashes, structured `ClaimRecord` statements (`EXTRACTED`, `INFERRED`, `AMBIGUOUS`, `UNVERIFIED`, subject entities, $\pm 1$ polarity, quantitative metrics), resolved `TypedEdge` relations (`extends`, `supports`, `contradicts`, `compares`, `supersedes`, `depends-on`, `derived-from`), tiered Obsidian/Quartz symbol resolution (`id > stem > alias/title`), and 5-field BM25F term vectors (`title`, `tags`, `headings`, `claims`, `body` with Unicode + CJK bigram tokenization).
+- **Cycle-Safe Tarjan-SCC Merkle DAG**: Mutual concept cross-references are condensed via Tarjan's Strongly Connected Components ($O(V + E)$) before computing transitive digests:
+  $$H_{\text{merkle}}(u) = \operatorname{SHA256}\!\Big(h_{\text{self}}(u) \;\|\; \bigoplus_{r \in \text{Raw}(u)} h(r) \;\|\; \bigoplus_{v \in \text{Deps}(u)} \big(\operatorname{rel}(u,v) : H_{\text{merkle}}(v)\big)\Big)$$
+- **Compact Catalog v3 & Dirty Wavefronts**: Normalized serialization with a cryptographic `pages_sha256` tamper seal shrinks `wiki/catalog.json` by **80.1%** (from ~30–32 MB down to **5.93 MB**), while `veriwiki compile --plan` emits topological rebuild wavefronts (`Wave 1 → Wave 2 → ...`) in **~480 ms** (**12.4×** faster than cold builds).
 
-## Implicit Skill Routing
+### Stage 2: Epistemic Verifier & Belief Lifecycle Engine (`verifier.py`, `crystallizer.py`)
 
-Agents should not wait for the user to name a skill. For non-trivial work, classify the task intent, inspect available skill metadata, read the matched `SKILL.md`, and follow that workflow before acting.
+- **Signed Tension & Claim Polarity Auditor**: Detects unacknowledged `contradicts` edges, dual-sign edges, unbalanced signed triangles ($u \xrightarrow{+} w$, $v \xrightarrow{+} w$, $u \xleftrightarrow{-} v$), and opposing-polarity `EXTRACTED`/`INFERRED` claims sharing topical terms on the same entity.
+- **Supersession & Strict Freshness Gate**: Audits `superseded_by` cycles, uncollapsed multi-hop chains ($A \to B \to C$), stale active citations to superseded pages, missing `## Counterpoints and Gaps` on debatable types, and stale on-disk catalogs (`--strict-catalog`).
+- **Hub-Penalized Typed Personalized PageRank**: Suppresses structural hubs and discounts high-in-degree generic nodes while amplifying typed epistemic conductance:
+  $$w(u \to v) = \frac{\rho(\operatorname{rel}(u, v))}{\big(\log_2(2 + d_{\text{in}}(v))\big)^\gamma}, \qquad \gamma = 0.85,\; \alpha_{\text{ppr}} = 0.20$$
+- **Multi-Source Corroboration Retention**: Models belief decay using both qualitative/numeric confidence priors $c_0(p)$ (`EXTRACTED`: 0.95, `INFERRED`: 0.80, `AMBIGUOUS`: 0.55, `UNVERIFIED`: 0.35) and corroboration-expanded half-life:
+  $$R(p, t) = c_0(p)\cdot 2^{-\Delta t / \tau_{\text{eff}}(p)}, \qquad \tau_{\text{eff}}(p) = \tau_{\text{type}}(p)\Big(1 + \alpha\ln(1 + k_{\text{ind}}(p)) + \beta\ln(1 + d_{\text{cite}}(p))\Big)$$
 
-Primary skill roots:
+### Stage 3: Submodular Budgeted Context Compiler (`packager.py`)
 
-| Root | Use |
-| --- | --- |
-| `D:\agent-resources\SKILL-INDEX.md` | Broad curated skill index and routing map. |
-| `D:\agent-resources\skills\` | Shared reusable skill library. |
-| `D:\AGENT_RESOURCE` / `D:\agent-resources` | Shared reusable skill/resource library. The lowercase path is a compatibility junction. |
-| `D:\agent-resources\skills\vipin\workstation-maintenance` | Shared C:/D:/G: inventory, batch-move, rollback, and agent-infrastructure sync workflow. |
-| `.codex/skills/` | Codex project-local skills, including ARIS research audit workflows. |
-| `.claude/skills/` | Claude Code / OpenCode-visible project skills. |
+- **Hybrid Candidate Generation**: Combines 5-field BM25F (`3.5t + 2.5g + 2.0h + 1.8c + 1.0b`) with round-robin seed-balanced Typed-PPR discoveries via Reciprocal Rank Fusion, discounting superseded nodes.
+- **Cost-Normalized Submodular Marginal-Gain Selection**: Selects heading-scoped spans $s \in \mathcal{S}$ under strict character budgets $(B_{\text{total}}, B_{\text{source}})$ by greedily maximizing coverage minus pairwise Jaccard overlap:
+  $$\Delta F(s \mid S) = \operatorname{Rel}(q, s) + \lambda_c \!\!\sum_{t \in (\mathcal{T}(q)\cap s)\setminus \operatorname{Cov}(S)}\!\! \operatorname{idf}(t) \;-\; \lambda_r \max_{s' \in S} J(s, s'), \qquad u(s \mid S) = \frac{\Delta F(s \mid S)}{|s|^\eta}$$
+- **Fail-Closed Cryptographic Rebinding (`[W1..Wk]`)**: Re-reads live `wiki/*.md` files at query time, verifies physical confinement and canonical ID match, computes `page_sha256` & `section_sha256`, redacts unsafe local paths or URL query tokens, and attaches `epistemic_warnings` (`contradicts`, `superseded_by`).
 
-Research-audit work remains strict: use the appropriate ARIS skill and preserve evidence labels, baseline boundaries, and experiment integrity.
+### Stage 4: Protocol-Native Agent & Publishing Runtime (`mcp_server.py`, `cli.py`, `obsidian.py`, `site/`)
 
-## Common Commands
+- **Zero-Dependency Stdio MCP Server**: Auto-detects both newline-delimited JSON-RPC 2.0 (MCP 2024-11-05+) and `Content-Length` framed transports using pure Python stdlib.
+- **Closed-Loop Crystallization**: `veriwiki crystallize` runs secret scrubbing, routes durable syntheses into `wiki/`, updates `wiki/index.md` and `wiki/log.md`, and triggers incremental Merkle compilation.
+- **Dual-Stack Human Publishing**: Generates `.obsidian/` vault configs, Architecture Canvas (`wiki/canvases/veriwiki-architecture.canvas`), and Quartz static sites deployed via GitHub Actions.
 
-```powershell
-python scripts/wiki.py status
-python scripts/wiki.py health
-python scripts/wiki.py catalog
-python scripts/wiki.py lint
-python scripts/wiki.py search "agentmemory"
-python scripts/wiki.py context L1 --query "whole-computer maintenance"
-python scripts/wiki.py context L2 --query "uncertainty recommendation" --graph --max-chars 12000
-python scripts/wiki.py context L2 --query "uncertainty recommendation" --graph --json
-python scripts/wiki.py maintain --scope whole-computer --json
-python scripts/wiki.py obsidian export --json
-python scripts/wiki.py obsidian commands --json
-python scripts/wiki.py obsidian quick "whole-computer maintenance"
-python scripts/wiki.py obsidian backlinks weiping-wiki-maintenance-system
-python scripts/wiki.py crystallize --title "How to ingest sources" --type query --from-file notes.md
-python scripts/wiki.py lifecycle --json
-python scripts/wiki.py graph stats
-python scripts/wiki.py graph neighbors llm-wiki --depth 1
-python scripts/wiki.py search "llm wiki" --graph --semantic
-python scripts/wiki.py scrub raw/inbox/new-source.md
-python scripts/wiki.py health --fix --dry-run
-powershell .\scripts\computer-inventory.ps1
-powershell .\scripts\wiki-maintenance-audit.ps1
-powershell .\scripts\wiki-maintain.ps1 -Scope whole-computer -Json
-powershell D:\agent-resources\skills\vipin\workstation-maintenance\scripts\New-WorkstationInventory.ps1 -OutputDir ".wiki-tmp\workstation-maintenance"
-powershell D:\agent-resources\skills\vipin\workstation-maintenance\scripts\New-MovePlan.ps1 -ManifestPath "<manifest.json>"
-powershell D:\agent-resources\skills\vipin\workstation-maintenance\scripts\Test-MovePlanBatches.ps1 -MovePlanPath "<move-plan.json>"
-powershell D:\agent-resources\skills\vipin\workstation-maintenance\scripts\New-ApprovalPacket.ps1 -MovePlanPath "<move-plan.json>" -PreflightSummaryPath "<preflight-summary.json>"
-powershell D:\agent-resources\skills\vipin\workstation-maintenance\scripts\Invoke-ApprovedMoveBatch.ps1 -MovePlanPath "<move-plan.json>" -BatchId "<batch-id>" -PreflightOnly
-powershell D:\agent-resources\skills\vipin\workstation-maintenance\scripts\New-DriveRootOrganizationPlan.ps1 -DriveRoot "D:\" -OutputDir ".wiki-tmp\workstation-maintenance"
-powershell D:\agent-resources\skills\vipin\workstation-maintenance\scripts\Invoke-DriveRootOrganizationPlan.ps1 -PlanPath "<d-drive-root-plan.json>" -PreflightOnly
+---
+
+## Comparison with Existing Knowledge Systems
+
+| Dimension | Chunk Vector RAG | Prompt-Only LLM Wiki (`karpathy-llm-wiki`, `claude-obsidian`) | Entity GraphRAG (`GraphRAG`, `LightRAG`) | Temporal Memory Graphs (`Graphiti`, `Cognee`) | **VeriWiki** |
+| --- | --- | --- | --- | --- | --- |
+| **Source of Truth** | Opaque vector store | Plain Markdown + Git | Parquet / KV / Neo4j | Graph DB (Neo4j/FalkorDB) | **Plain Markdown + Git + Sealed IR v3** |
+| **Incremental Dirty-DAG** | Per-file re-chunk | None (manual LLM pass) | Costly LLM re-extraction | Append-only episodes | **Tarjan-SCC Merkle DAG + Wavefronts** |
+| **Contradiction & Drift Audit** | None | Prompt-only instruction | Community summary | Edge timestamp invalidation | **Signed Triangles + Claim Polarity + Supersession** |
+| **Context Optimization** | Top-$K$ cosine | Read `index.md` + full files | Community + token cap | Hybrid BFS + rerank | **BM25F + Hub-Penalized PPR + Submodular Gain** |
+| **Citation Integrity** | Chunk ID only | Unverified `[[links]]` | Extracted entity IDs | Episode UUID | **Fail-Closed Live SHA-256 Rebinding (`[W1..Wk]`)** |
+| **Runtime Dependencies** | Embedding API + DB | None (no engine) | Heavy LLM API + DB | Graph DB + LLM API | **Zero External Deps (Python 3.10+ Stdlib)** |
+| **Agent + Human Interfaces** | Python SDK / REST | Agent Skill + Obsidian | Python CLI / API | MCP + Graph DB | **Stdio MCP + Unified CLI + Obsidian + Quartz** |
+
+---
+
+## Empirical Benchmarks on Live 1,063-Page Corpus
+
+Reproduce every metric locally in seconds with `veriwiki benchmark` ([`src/veriwiki/benchmark.py`](src/veriwiki/benchmark.py)):
+
+### 1. Compiler Footprint & Incremental Merkle Speedup
+
+| Metric | Legacy Full-Body Catalog (v2) | **VeriWiki Compact Catalog (v3)** | Gain |
+| --- | --- | --- | --- |
+| **`wiki/catalog.json` Size** | 29.76 MB (32.0 MB pre-curation) | **5.93 MB** | **−80.1% (−81.5% vs. raw v2)** |
+| **Cold Full Compile (1,063 pages, 1,940 claims, 5,675 edges)** | — | **5,967 ms** | Full IR + Tarjan-SCC Merkle + Seal |
+| **Warm Incremental Merkle Compile** | — | **482 ms** | **12.4× speedup** |
+
+### 2. Budgeted Context Assembly (`max_chars = 3,600`, `top_k = 5`, 8 Multi-Aspect Synthesis Queries)
+
+| Method | Aspect Coverage ↑ | Pairwise Jaccard Redundancy ↓ | Off-Query Hub Pollution ↓ | Unique Terms / 1k Chars ↑ |
+| --- | --- | --- | --- | --- |
+| **B1: Naive Top-K Lexical** | 62.5% | 0.2500 | 18.8% | 46.1 |
+| **B2: BM25 + Uniform 1-Hop (v2)** | 72.9% | 0.1334 | 10.0% | 57.9 |
+| **VeriWiki (BM25F + Typed-PPR + Submodular)** | **85.4%** | **0.0372** | **12.5%** | **82.5** |
+
+> Submodular marginal-gain selection lifts multi-aspect coverage by **+22.9 pp** over Naive Top-$K$ (`62.5% → 85.4%`), cuts inter-citation redundancy by **6.7×** (`0.2500 → 0.0372`), and increases conceptual density by **+78.9%** (`46.1 → 82.5` unique terms / 1k chars). Across all 7 structural, epistemic, and privacy fault-injection classes, `veriwiki verify` + `veriwiki scrub` achieve **7 / 7 (100%) recall**.
+
+---
+
+## 60-Second Quickstart
+
+VeriWiki ships with its own zero-dependency PEP 517/660 build backend (`_veriwiki_build.py`), so editable installation works **even in offline or air-gapped environments** without `setuptools` or internet access:
+
+```bash
+git clone https://github.com/appleweiping/VeriWiki.git
+cd VeriWiki
+
+# Zero-dependency editable install (works online or completely offline)
+pip install -e . --no-build-isolation
+
+# 1. Inspect corpus telemetry & catalog freshness
+veriwiki status
+
+# 2. Incremental Merkle compilation -> Compact Catalog v3 (wiki/catalog.json)
+veriwiki compile
+veriwiki compile --plan          # Preview dirty-propagation rebuild wavefronts
+
+# 3. Run full static, privacy, contradiction & supersession verification
+veriwiki verify --strict-catalog
+
+# 4. Hybrid BM25F + Hub-Penalized Typed-PPR search
+veriwiki search "calibrated uncertainty recommendation" --graph
+
+# 5. Compile a budgeted, submodular, SHA-256 rebound L2 evidence pack
+veriwiki context L2 --query "LLM wiki incremental merkle contradiction" --graph --max-chars 4000
+veriwiki context L2 --query "LLM wiki incremental merkle contradiction" --graph --json
+
+# 6. Run the reproducible benchmark suite
+veriwiki benchmark
 ```
 
-The file move-plan command defaults to a 30-day age gate and 100-item batch cap for live manifests; recent files are deferred for review instead of placed in executable batches. `Test-MovePlanBatches.ps1` is a non-moving readiness check for every proposed batch, not approval to move files. D-root organization plans move eligible immediate root directories under `D:\_Organized\<bucket>\_RootDirs\` and leave old paths as junctions; locked roots stay classified in place until a later retry. Once broad approval is granted, future agents should execute currently passing low-risk batches without asking for trivial per-batch confirmations.
+---
 
-Compatibility wrappers still exist for older workflows, but `scripts/wiki.py` is the canonical surface.
+## Native MCP Server Integration (Claude Code, Codex, Cursor, OpenCode)
 
-## Evidence-First Context Packs
+VeriWiki includes a preconfigured [`.mcp.json`](.mcp.json) at the repository root. Any MCP-compatible coding agent can launch `veriwiki mcp` directly over `stdio` with **zero third-party pip packages**.
 
-`context L2` now returns citation-ready evidence instead of title-only previews. It validates catalog structure, page bindings, content digests, and corpus integrity; a missing, stale, corrupt, or tampered cache is rebuilt read-only in memory without mutating the repository. Catalog generation and retrieval reject Markdown paths that resolve outside the public `wiki/` tree. Retrieval ranks public pages, reserves a seed-balanced minority of the result set for one-hop graph discoveries, selects the most relevant heading-scoped excerpt, and enforces both total and per-source character budgets.
+### Claude Code / Cursor / Windsurf (`.mcp.json`)
 
-Every excerpt carries a pack-local citation (`[W1]`, `[W2]`, ...), authoritative `wiki/` path, retrieval route, section, and page SHA-256. Provenance is rebound from the live page rather than trusted from catalog metadata. Safe repository-relative source paths and public HTTP(S) locators may be emitted; absolute/UNC/drive-relative paths, traversal, URL credentials/query strings, and private-layer paths are omitted with counts. This prevents a default context pack from publishing workstation layout or private provenance merely because it exists in maintainer frontmatter.
+```json
+{
+  "mcpServers": {
+    "veriwiki": {
+      "command": "veriwiki",
+      "args": ["--root", "/path/to/VeriWiki", "mcp"]
+    }
+  }
+}
+```
 
-Use `--json` for agent pipelines. Successful JSON mode keeps stdout machine-parseable; usage and runtime failures return a JSON error object on stderr with a non-zero exit status. The documented `--root` option works both before and after the command.
+*(Or without installation: `"command": "python3", "args": ["-m", "veriwiki", "--root", ".", "mcp"]` with `"PYTHONPATH": "src"`.)*
 
-The implementation is dependency-free and locally adapted from four complementary public patterns; no upstream source code is copied:
+### Codex (`.codex/config.toml`)
 
-- [Microsoft GraphRAG local search](https://microsoft.github.io/graphrag/query/local_search/) combines graph relationships with ranked text units and filters them into a bounded context window.
-- [LlamaIndex CitationQueryEngine](https://docs.llamaindex.ai/en/stable/api_reference/query_engine/citation/) exposes citation granularity and source-node metadata.
-- [Quartz backlinks](https://quartz.jzhao.xyz/features/backlinks) and [graph view](https://quartz.jzhao.xyz/features/graph-view) make linked-note neighborhoods navigable.
-- [Khoj search](https://docs.khoj.dev/features/search/) demonstrates local knowledge search over document chunks while keeping self-hosting viable.
+```toml
+[mcp_servers.veriwiki]
+command = "veriwiki"
+args = ["--root", "/path/to/VeriWiki", "mcp"]
+```
 
-Graph expansion is deliberately a minority of the pack: direct lexical evidence remains primary, and high-degree generic hubs are discounted. `--max-chars` limits the sum of excerpt text; metadata is emitted separately so downstream agents can audit what they received.
+### Exposed MCP Surface
 
-The `Wiki quality` GitHub Actions workflow runs on both Linux and Windows, compiles every Python script, runs the full standard-library unit suite, enforces public-wiki link/privacy gates, smoke-tests structured evidence output against the real corpus (including provenance safety and deterministic budgets), runs the secret/path safety check, and verifies that read-only retrieval never rewrites `wiki/catalog.json`.
-
-## Knowledge Workflows
-
-| Workflow | When | Output |
+| Kind | Name | Description |
 | --- | --- | --- |
-| Answer | User asks a substantive question | Grounded answer from maintained pages and active memory when relevant. |
-| Crystallize | A conversation produced reusable knowledge | Query, concept, analysis, source, or topic page plus log/catalog updates. |
-| Ingest | A source should become durable knowledge | Source page plus linked entities, concepts, or topics. |
-| Maintain | Pages drift, duplicate, or go stale | Non-destructive cleanup, supersession notes, and validation. |
-| Publish | Public wiki changes | Catalog/lint checks, scoped commit, and GitHub push. |
+| **Tool** | `veriwiki_context_pack` | Compile budgeted submodular `[W1..Wk]` evidence packs with live SHA-256 digests and `epistemic_warnings`. |
+| **Tool** | `veriwiki_search` | Hybrid BM25F + Hub-Penalized Typed-PPR search across compiled pages. |
+| **Tool** | `veriwiki_verify` | Audit broken/ambiguous links, privacy leaks, signed contradiction triangles, claim polarity conflicts, and supersession chains. |
+| **Tool** | `veriwiki_compile_plan` | Compute Merkle dependency diffs, upstream temporal lag, and topological rebuild wavefronts. |
+| **Tool** | `veriwiki_crystallize` | Scrub secrets and promote verified Q&A, analyses, or comparisons into `wiki/` with index/log/catalog updates. |
+| **Tool** | `veriwiki_graph_neighbors` | Inspect global graph topology, $k$-hop semantic neighborhoods, or shortest paths. |
+| **Tool** | `veriwiki_scrub` | Scan raw text for API keys, credentials, PEM blocks, and workstation/private paths. |
+| **Tool** | `veriwiki_status` | Return corpus telemetry, quality score, claim/edge counts, and health diagnostics. |
+| **Resource** | `veriwiki://overview` | Architecture & domain overview (`wiki/overview.md`). |
+| **Resource** | `veriwiki://index` | Human-readable master catalog (`wiki/index.md`). |
+| **Resource** | `veriwiki://schema` | Epistemic object & relation specification (`.wiki-schema.md`). |
+| **Resource** | `veriwiki://page/{id}` | Full Markdown source of any public compiled page (`L3` tier). |
 
-## Quality Rules
+---
 
-- Use the `.wiki-schema.md` confidence taxonomy: `EXTRACTED`, `INFERRED`, `AMBIGUOUS`, `UNVERIFIED`.
-- Preserve public/private boundaries. Public pages must not expose secrets, tokens, private chats, private docs, or sensitive personal data.
-- Keep research project claims inside their evidence gates. Do not change experiment progress, datasets, checkpoints, or server state from this repo.
-- Stage only scoped files. Existing unrelated dirty work belongs to its owner.
-- Infrastructure changes must update the relevant operating docs in the same commit.
-- Whole-computer maintenance, local project routing, or file-organization work should start from [whole-computer project map](wiki/concepts/whole-computer-project-map.md); D-drive infrastructure detail stays in [D-drive project map](wiki/concepts/d-drive-project-map.md) so agent runtime cleanup stays separate from research experiments. Physical drive organization must use the shared workstation-maintenance skill, produce a dry-run manifest or D-root organization plan first, defer recent files and cap file batches by default, optionally preflight the full plan, exact batch, or D-root plan, and move only approved batches with rollback manifests. Broad approval counts for all currently passing low-risk batches.
-- Continuous WEIPING_WIKI maintenance is documented in [WEIPING_WIKI maintenance system](wiki/concepts/weiping-wiki-maintenance-system.md). Weekly automation should use `gpt-5.5` with `xhigh` reasoning when supported, report first, update only curated scoped files, validate, then commit and push when real evidence changed. The historical `vipinknowledge-maintenance-system` slug remains an alias for older links.
-- The WEIPING agentic roots are connected through [WEIPING agentic project constellation](wiki/concepts/weiping-agentic-project-constellation.md): keep routes and artifact handoffs tight, but do not make repos depend on each other's private `.env`, cache, DB, runtime state, or generated reports.
-- Obsidian-compatible local-first features are documented in [Obsidian feature parity](wiki/concepts/obsidian-feature-parity.md). Use `python scripts/wiki.py obsidian export --json` to refresh vault config, Bases, Canvas, command palette, templates, slides home, workspaces, and the dashboard.
+## CLI & Progressive Context Tiers (`L0`–`L3`)
 
-## Related Repositories
+| Tier / Command | Purpose | Example |
+| --- | --- | --- |
+| **`L0` Orientation** | Compact reader profile, purpose, overview, and recent log headings | `veriwiki context L0` |
+| **`L1` Navigation** | Master human-readable index (`wiki/index.md`), optionally paired with `L2` | `veriwiki context L1` |
+| **`L2` Evidence Pack** | Submodular budgeted `[W1..Wk]` section excerpts with live SHA-256 provenance | `veriwiki context L2 -q "ReAct tool agents" --graph --json` |
+| **`L3` Full Source** | Verified full Markdown page confined inside `wiki/` | `veriwiki context L3 --page concepts/veriwiki-architecture` |
+| **`compile`** | Incremental or `--full` Merkle IR build, or `--plan` dirty-wavefront preview | `veriwiki compile` / `veriwiki compile --plan` |
+| **`verify`** | Static + epistemic verification (`--strict-catalog`, `--json`) | `veriwiki verify --strict-catalog` |
+| **`lifecycle`** | Corroboration-weighted belief retention & staleness audit | `veriwiki lifecycle --json` |
+| **`crystallize`** | Route durable notes into `wiki/` + update index, log, and catalog | `veriwiki crystallize --title "..." --type analysis --from-file memo.md` |
+| **`scrub`** | Non-destructive secret & workstation-path redaction (`--apply`) | `veriwiki scrub raw/inbox/draft.md --apply` |
+| **`graph`** | Knowledge graph `stats`, `neighbors`, `path`, or `export` | `veriwiki graph path sources/2026-04-21-llm-wiki-pattern concepts/veriwiki-architecture` |
+| **`codegraph`** | Static Python/JS/TS AST symbol & blast-radius analyzer | `veriwiki codegraph blast-radius src/veriwiki/ir.py` |
+| **`obsidian`** | Refresh `.obsidian/`, Canvas, and Vault Dashboard (`export`, `report`, `backlinks`, `tags`) | `veriwiki obsidian export` |
+| **`health`** | Quality score distribution and non-destructive self-healing (`--fix`) | `veriwiki health --fix --dry-run` |
 
-| Repo | Purpose |
-| --- | --- |
-| [AGENT_RESOURCE / agent-resources](https://github.com/appleweiping/agent-resources) | Public curated skills, workflows, references, and implicit skill-routing guidance. |
-| [devtools-public](https://github.com/appleweiping/devtools-public) | Clean public export of D-drive-first local agent infrastructure. |
-| [AGENTIC_SCIENCE](https://github.com/appleweiping/AGENTIC_SCIENCE) | Public agentic-science methods repository; UUPF is used as an offline audit/planning forge for major skill upgrades. |
-| [agentmemory](https://github.com/rohitg00/agentmemory) | Upstream persistent memory and MCP coordination system. |
+---
 
-## For Agents
+## Python SDK Usage
 
-Read `AGENTS.md` first. It defines the mission, source hierarchy, collaboration tone, agentmemory policy, implicit skill routing, cross-project boundaries, validation gates, and commit discipline.
+```python
+from veriwiki import (
+    compile_wiki,
+    verify_wiki,
+    build_context_pack,
+    plan_incremental_rebuild,
+)
 
-Agent Hub references in older pages are historical unless explicitly marked active by a newer rule. The current operating model is agentmemory-first.
+# 1. Compile or incrementally update the Epistemic IR catalog
+catalog, report = compile_wiki(".", incremental=True)
+print(f"Compiled {report.page_count} pages and {report.claim_count} claims in {report.elapsed_ms} ms")
+
+# 2. Audit structural invariants, signed contradiction triangles & supersession chains
+verification = verify_wiki(".", require_fresh_catalog=True)
+assert verification.ok, verification.to_dict()
+
+# 3. Assemble a submodular budgeted evidence pack with live SHA-256 rebinding
+pack = build_context_pack(
+    ".",
+    catalog,
+    query="submodular context packaging merkle provenance",
+    top=5,
+    max_chars=4000,
+    use_graph=True,
+)
+for item in pack["citations"]:
+    print(f"[{item['citation_id']}] {item['title']} ({item['path']} @ {item['page_sha256'][:12]})")
+```
+
+---
+
+## Repository Layout & Live Dogfooding Corpus
+
+```text
+VeriWiki/
+├── src/veriwiki/                 # Zero-dependency Python 3.10+ compiler & runtime
+│   ├── config.py                 # Portable TOML/JSON/env VeriWikiConfig
+│   ├── ir.py                     # PageIR, SectionSpan, ClaimRecord, TypedEdge, confinement
+│   ├── compiler.py               # Tarjan-SCC Merkle DAG, dirty wavefronts, Compact Catalog v3
+│   ├── verifier.py               # Contradiction, polarity, supersession, Typed-PPR & retention
+│   ├── packager.py               # BM25F + Typed-PPR + Submodular L0-L3 context compiler
+│   ├── mcp_server.py             # JSON-RPC 2.0 Stdio MCP server (NDJSON + Content-Length)
+│   ├── crystallizer.py           # Routed page crystallization & self-healing
+│   ├── codegraph.py              # Static Python/TS/JS AST causal graph & blast radius
+│   ├── obsidian.py               # Obsidian vault, Canvas & dashboard exporter
+│   ├── benchmark.py              # Multi-baseline retrieval & fault-injection benchmark
+│   └── cli.py                    # Unified `veriwiki` CLI
+├── wiki/                         # 1,063-page compiled public AI & systems showcase corpus
+│   ├── concepts/                 # Compiler architecture, LLM-Wiki, uncertainty & agent patterns
+│   ├── comparisons/              # Side-by-side architectural tradeoff matrices
+│   ├── analyses/                 # Taxonomies, research maps & live benchmark reports
+│   ├── queries/                  # Crystallized technical Q&A
+│   ├── entities/                 # Systems, frameworks & researcher nodes
+│   ├── topics/                   # Domain cluster maps
+│   ├── sources/                  # Compiled Karpathy, Shunyu Yao, OpenAI Cookbook, Codex & Web corpora
+│   ├── home.md / index.md        # Command Center & human-readable Master Catalog
+│   └── catalog.json              # Tamper-sealed Normalized Compact Catalog v3
+├── raw/                          # Immutable public-safe primary source manifests
+├── skills/veriwiki/SKILL.md      # Universal Agent Skill (+ .claude/ & .codex/ adapters)
+├── site/                         # Quartz v4 static graph & GitHub Pages adapter
+├── scripts/                      # Compatibility CLI shims, safety gate & diagram generator
+├── tests/                        # Unit, security, MCP stdio & Merkle DAG test suite
+├── assets/                       # Vector & high-DPI architecture diagrams
+├── AGENTS.md / .wiki-schema.md   # Canonical agent operating contract & epistemic schema
+└── pyproject.toml                # PEP 621 package metadata + offline PEP 517/660 backend
+```
+
+---
+
+## Configuration & Epistemic Governance
+
+Optional repository-level settings can be placed in `veriwiki.toml` (or `.veriwiki.json`) and overridden via environment variables (`VERIWIKI_ROOT`, `VERIWIKI_SEMANTIC_URL`):
+
+```toml
+[veriwiki]
+default_max_chars = 12000
+default_max_source_chars = 2400
+default_top_k = 6
+ppr_alpha = 0.20
+hub_degree_exponent = 0.85
+submodular_coverage_weight = 2.40
+submodular_redundancy_weight = 3.20
+drift_lag_days = 30
+stale_retention_threshold = 0.35
+```
+
+### Verification & CI Quality Gates
+
+Every push and pull request runs two automated pipelines:
+- **[`wiki-quality.yml`](.github/workflows/wiki-quality.yml)** (Ubuntu + Windows): Compiles all Python packages, runs unit/security/MCP/Merkle test suites (`tests/` + `scripts/test_context_pack.py`), enforces `veriwiki verify --strict-catalog` (`0` broken/ambiguous links, `0` unindexed pages, `0` private leaks), smoke-tests `[W1..Wk]` SHA-256 provenance rebinding, and runs [`scripts/check_safety.py`](scripts/check_safety.py).
+- **[`deploy.yml`](.github/workflows/deploy.yml) & [`pages-health.yml`](.github/workflows/pages-health.yml)**: Builds the public `wiki/` tree via Quartz and verifies live GitHub Pages availability with zero private-layer leakage.
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE).

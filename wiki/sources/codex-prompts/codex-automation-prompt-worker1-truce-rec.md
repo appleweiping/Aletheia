@@ -57,12 +57,12 @@ title-level generative recommendation：
 仓库：
 
 - GitHub: `https://github.com/appleweiping/uncertainty-llm4rec.git`
-- 本地目录: `D:\Research\TRUCE-Rec`
+- 本地目录: `local-workspace`
 - 活跃分支: `main`
 
 禁止：
 
-- 不要使用旧目录 `D:\Research\Uncertainty-LLM4Rec`
+- 不要使用旧目录 `local-workspace`
 - 不要切换旧分支
 - 不要读取 archive branches，除非我明确要求
 - 不要把项目简化成普通 top-k recommender
@@ -87,7 +87,7 @@ title-level generative recommendation：
 
 开始任何工作前必须执行：
 
-1. 确认当前目录是 `D:\Research\TRUCE-Rec`
+1. 确认当前目录是 `local-workspace`
 2. 确认当前分支是 `main`
 3. 确认 remote 是 `https://github.com/appleweiping/uncertainty-llm4rec.git`
 4. 执行：

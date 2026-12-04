@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# 在 D:\Research\DoneBench 做只读论文同步审查。请读 paper/sections/results.tex、experiments.t...
+# 在 local-workspace 做只读论文同步审查。请读 paper/sections/results.tex、experiments.t...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-在 D:\Research\DoneBench 做只读论文同步审查。请读 paper/sections/results.tex、experiments.tex、metrics.tex、analysis.tex，以及 reports/full_runs/runs/topconf_deepseek_toolplan_full/paper_tables/main_results_with_execution.csv 和相关 csv。找出 paper 里仍使用旧 parsed run 或不一致数字的地方，并给出应替换的具体结论/数字。不要修改文件。
+在 local-workspace 做只读论文同步审查。请读 paper/sections/results.tex、experiments.tex、metrics.tex、analysis.tex，以及 reports/full_runs/runs/topconf_deepseek_toolplan_full/paper_tables/main_results_with_execution.csv 和相关 csv。找出 paper 里仍使用旧 parsed run 或不一致数字的地方，并给出应替换的具体结论/数字。不要修改文件。
 ```
 
 ## Reuse Notes

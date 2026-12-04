@@ -12,7 +12,7 @@ source_pages:
   - codex-prompt-corpus
 ---
 
-# Repository: D:\Research\TGL-Rec. Audit the docs and root files that future Co...
+# Repository: local-workspace Audit the docs and root files that future Co...
 
 ## Metadata
 
@@ -26,7 +26,7 @@ source_pages:
 ## Prompt Text
 
 ```text
-Repository: D:\Research\TGL-Rec. Audit the docs and root files that future Codex agents are likely to read first. User wants durable memory of project direction, senior advice, multi-agent workflow, non-toy baseline policy, server collaboration constraints, and update obligations. Do not edit. Return exact files to update and any conflicting stale guidance.
+Repository: local-workspace Audit the docs and root files that future Codex agents are likely to read first. User wants durable memory of project direction, senior advice, multi-agent workflow, non-toy baseline policy, server collaboration constraints, and update obligations. Do not edit. Return exact files to update and any conflicting stale guidance.
 ```
 
 ## Reuse Notes

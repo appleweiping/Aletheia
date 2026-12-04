@@ -54,6 +54,4 @@ It establishes:
 ## Related Pages
 
 - [[llm-wiki]]
-- [[vipin]]
-- [[2026-04-21-vipin-wiki-bootstrap]]
 
