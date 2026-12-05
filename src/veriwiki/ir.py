@@ -203,8 +203,9 @@ def read_text(path: Path) -> str:
 
 
 def read_text_with_digest(path: Path) -> tuple[str, str]:
-    data = path.read_bytes()
-    return data.decode("utf-8", errors="ignore"), hashlib.sha256(data).hexdigest()
+    decoded = path.read_bytes().decode("utf-8", errors="ignore")
+    normalized = decoded.replace("\r\n", "\n").replace("\r", "\n")
+    return normalized, hashlib.sha256(normalized.encode("utf-8")).hexdigest()
 
 
 def parse_iso_date(value: object) -> dt.date | None:

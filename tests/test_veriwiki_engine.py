@@ -348,6 +348,20 @@ None.
         payload = json.loads(res.stdout)
         self.assertTrue(payload["ok"])
 
+    def test_crlf_line_endings_preserve_catalog_freshness(self) -> None:
+        self._seed_mini_wiki()
+        write_catalog(self.root, incremental=False)
+        state_lf, _ = catalog_freshness(self.root)
+        self.assertEqual(state_lf, "fresh")
+
+        # Simulate Windows git core.autocrlf=true checkout (\n -> \r\n)
+        for md in (self.root / "wiki").rglob("*.md"):
+            raw_lf = md.read_bytes().replace(b"\r\n", b"\n")
+            md.write_bytes(raw_lf.replace(b"\n", b"\r\n"))
+
+        state_crlf, _ = catalog_freshness(self.root)
+        self.assertEqual(state_crlf, "fresh")
+
 
 if __name__ == "__main__":
     unittest.main()
