@@ -1,4 +1,4 @@
-"""Shared ingest utilities for VeriWiki corpus automation.
+"""Shared ingest utilities for Aletheia corpus automation.
 
 This module provides the common pipeline stages that all ingest scripts should use.
 New ingest scripts should import from here instead of reimplementing these patterns.

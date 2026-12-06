@@ -51,7 +51,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 def http_get(url: str, headers: dict | None = None, timeout: int = 30) -> bytes:
     """Simple HTTP GET with retry."""
     req = Request(url, headers=headers or {})
-    req.add_header("User-Agent", "veriwiki-ingest/1.0")
+    req.add_header("User-Agent", "aletheia-ingest/1.0")
     for attempt in range(3):
         try:
             with urlopen(req, timeout=timeout) as resp:

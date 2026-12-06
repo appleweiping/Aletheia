@@ -33,12 +33,12 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Validate VeriWiki catalog and verification gates
+      - name: Validate Aletheia catalog and verification gates
         env:
           PYTHONPATH: src
         run: |
-          python -m veriwiki compile
-          python -m veriwiki verify --strict-catalog
+          python -m aletheia compile
+          python -m aletheia verify --strict-catalog
 
       - name: Checkout Quartz
         uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
@@ -80,11 +80,11 @@ jobs:
         env:
           QUARTZ_BASE_URL: ${{ steps.pages.outputs.base_url }}
 
-      - name: Export VeriWiki Compiler Studio
+      - name: Export Aletheia Compiler Studio
         env:
           PYTHONPATH: src
         run: |
-          python -m veriwiki studio --export .quartz-build/public/studio
+          python -m aletheia studio --export .quartz-build/public/studio
           test -f .quartz-build/public/studio/index.html
           test -f .quartz-build/public/studio/studio-bundle.js
 
@@ -149,7 +149,7 @@ jobs:
                 && [[ "${studio_status}" == "200" ]] \
                 && grep -Fq 'id="quartz-root"' /tmp/site.html \
                 && grep -Fq 'Command Center' /tmp/site.html \
-                && grep -Fq 'VeriWiki Compiler Studio' /tmp/studio.html; then
+                && grep -Fq 'Aletheia Compiler Studio' /tmp/studio.html; then
                 echo "Verified Quartz wiki home (${last_url}) and Compiler Studio (${studio_url})"
                 exit 0
               fi

@@ -42,7 +42,7 @@ EXTRACTED, each item as stated by the source:
 
 EXTRACTED: WEIPING_WIKI is already an implementation of the v1 LLM-Wiki pattern (see [[llm-wiki]], [[2026-04-21-llm-wiki-pattern]]). Several v2 modules were already present in embryo (a confidence taxonomy in `.wiki-schema.md`, an `entities/` layer, a `distill` command, `log.md` as an audit trail) or covered by the active [[agentmemory-first-agent-collaboration|agentmemory]] layer (consolidation tiers, mesh-sync, contradiction-heal, graph query).
 
-INFERRED: The transferable, missing pieces for the local `wiki.py` CLI were: a real `crystallize` command, a working self-healing `health --fix`, an advisory memory-lifecycle audit (confidence/retention-decay/supersession), wiki-link graph traversal in the unified CLI, graph/semantic search fusion, a content-quality score, and an ingest privacy-scrub. These were adopted on 2026-06-19; see [[veriwiki-architecture]].
+INFERRED: The transferable, missing pieces for the local `wiki.py` CLI were: a real `crystallize` command, a working self-healing `health --fix`, an advisory memory-lifecycle audit (confidence/retention-decay/supersession), wiki-link graph traversal in the unified CLI, graph/semantic search fusion, a content-quality score, and an ingest privacy-scrub. These were adopted on 2026-06-19; see [[aletheia-architecture]].
 
 ## Related Pages
 
@@ -50,4 +50,4 @@ INFERRED: The transferable, missing pieces for the local `wiki.py` CLI were: a r
 - [[2026-04-21-llm-wiki-pattern]]
 - [[2026-04-22-karpathy-llm-wiki-zh-compilation]]
 - [[agentmemory-first-agent-collaboration]]
-- [[veriwiki-architecture]]
+- [[aletheia-architecture]]

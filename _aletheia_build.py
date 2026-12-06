@@ -1,4 +1,4 @@
-"""Zero-dependency PEP 517 & PEP 660 build backend for VeriWiki.
+"""Zero-dependency PEP 517 & PEP 660 build backend for Aletheia.
 
 Allows `pip install .` and `pip install -e . --no-build-isolation` to succeed in
 air-gapped, minimal, or sandboxed Python environments without requiring external
@@ -13,27 +13,27 @@ import io
 from pathlib import Path
 import zipfile
 
-NAME = "veriwiki"
+NAME = "aletheia"
 VERSION = "1.0.0"
 DIST_INFO = f"{NAME}-{VERSION}.dist-info"
 
 METADATA = f"""Metadata-Version: 2.1
 Name: {NAME}
 Version: {VERSION}
-Summary: VeriWiki: Provenance-Bound Incremental Epistemic Knowledge Compiler & Submodular Context Engine for AI Agents
+Summary: Aletheia: Provenance-Bound Incremental Epistemic Knowledge Compiler & Submodular Context Engine for AI Agents
 Author: Weiping Yan
 License: MIT
 Requires-Python: >=3.10
 """
 
 WHEEL_TEXT = """Wheel-Version: 1.0
-Generator: veriwiki-pep517
+Generator: aletheia-pep517
 Root-Is-Purelib: true
 Tag: py3-none-any
 """
 
 ENTRY_POINTS = """[console_scripts]
-veriwiki = veriwiki.cli:main
+aletheia = aletheia.cli:main
 """
 
 
@@ -72,7 +72,7 @@ def build_wheel(wheel_directory: str, config_settings=None, metadata_directory=N
     root = Path(__file__).resolve().parent
     src_dir = root / "src"
     files: list[tuple[str, bytes]] = []
-    for p in sorted((src_dir / "veriwiki").rglob("*.py")):
+    for p in sorted((src_dir / "aletheia").rglob("*.py")):
         rel = p.relative_to(src_dir).as_posix()
         files.append((rel, p.read_bytes()))
 

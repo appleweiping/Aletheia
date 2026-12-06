@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "veriwiki": {
+    "aletheia": {
       "command": "python3",
-      "args": ["-m", "veriwiki", "--root", ".", "mcp"],
+      "args": ["-m", "aletheia", "--root", ".", "mcp"],
       "env": {
         "PYTHONPATH": "src"
       }

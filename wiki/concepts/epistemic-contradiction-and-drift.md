@@ -9,18 +9,18 @@ tags:
   - epistemic-verification
   - contradiction-detection
   - belief-lifecycle
-  - veriwiki
+  - aletheia
 source_pages:
-  - concepts/veriwiki-architecture
+  - concepts/aletheia-architecture
 source_files:
-  - src/veriwiki/verifier.py
+  - src/aletheia/verifier.py
 ---
 
 # Epistemic Contradiction and Drift Verification
 
 **Epistemic Contradiction and Drift Verification** elevates wiki linting from syntactic link checking to graph-theoretic belief auditing and corroboration-aware retention modeling.
 
-depends-on [[veriwiki-architecture]]
+depends-on [[aletheia-architecture]]
 extends [[llm-wiki]]
 
 ## Four Verification Passes

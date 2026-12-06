@@ -1,4 +1,4 @@
-"""VeriWiki Compiler Studio Exporter & Local Dev Server (`veriwiki studio`).
+"""Aletheia Compiler Studio Exporter & Local Dev Server (`aletheia studio`).
 
 Compiles real corpus telemetry, high-signal spans, an epistemic dependency
 subgraph, live tension diagnostics, belief-retention trajectories, and authentic
@@ -16,7 +16,7 @@ from pathlib import Path
 from typing import Any
 
 from .compiler import load_catalog
-from .config import DEFAULT_TYPE_HALFLIFE_DAYS, STRUCTURAL_HUB_STEMS, VeriWikiConfig
+from .config import DEFAULT_TYPE_HALFLIFE_DAYS, STRUCTURAL_HUB_STEMS, AletheiaConfig
 from .ir import read_text, resolve_root
 from .packager import build_context_pack, split_markdown_sections
 from .verifier import compute_corroborated_retention, verify_wiki
@@ -48,7 +48,7 @@ STUDIO_PRESETS: list[dict[str, Any]] = [
 def build_studio_payload(root: str | Path = ".") -> dict[str, Any]:
     """Build real, public-safe studio bundle from the compiled corpus."""
     root_path = resolve_root(root)
-    cfg = VeriWikiConfig.load(root_path)
+    cfg = AletheiaConfig.load(root_path)
     catalog, _ = load_catalog(root_path)
     ver = verify_wiki(root_path, require_fresh_catalog=False)
     pages = catalog.get("pages", [])
@@ -106,16 +106,16 @@ def build_studio_payload(root: str | Path = ".") -> dict[str, Any]:
         "sources/2026-04-21-recommendation-paper-library",
         "sources/2026-05-16-yao-shunyu-public-corpora",
         "concepts/llm-wiki",
-        "concepts/veriwiki-architecture",
+        "concepts/aletheia-architecture",
         "concepts/incremental-merkle-compilation",
         "concepts/epistemic-contradiction-and-drift",
         "concepts/submodular-context-packaging",
         "concepts/llm-based-recommendation",
         "comparisons/llm-wiki-vs-rag",
         "comparisons/agentic-knowledge-systems-2026",
-        "analyses/veriwiki-corpus-benchmark",
+        "analyses/aletheia-corpus-benchmark",
         "analyses/2026-04-21-llm-rec-research-map",
-        "queries/how-veriwiki-prevents-silent-cascade-drift",
+        "queries/how-aletheia-prevents-silent-cascade-drift",
     ]
     dag_set = {pid for pid in dag_ids if pid in by_id}
     dag_nodes = []
@@ -158,7 +158,7 @@ def build_studio_payload(root: str | Path = ".") -> dict[str, Any]:
 
     dag_seeds = [
         {"id": "sources/2026-04-21-llm-wiki-pattern", "label": "Edit: Karpathy LLM-Wiki Source"},
-        {"id": "concepts/veriwiki-architecture", "label": "Edit: VeriWiki Architecture"},
+        {"id": "concepts/aletheia-architecture", "label": "Edit: Aletheia Architecture"},
         {"id": "sources/2026-04-21-recommendation-paper-library", "label": "Edit: RecSys Paper Library"},
     ]
 
@@ -170,10 +170,10 @@ def build_studio_payload(root: str | Path = ".") -> dict[str, Any]:
     }
     retention_samples = []
     sample_candidates = [
-        "concepts/veriwiki-architecture",
+        "concepts/aletheia-architecture",
         "concepts/llm-wiki",
         "comparisons/agentic-knowledge-systems-2026",
-        "analyses/veriwiki-corpus-benchmark",
+        "analyses/aletheia-corpus-benchmark",
         "concepts/llm-based-recommendation",
         "entities/uncertainty",
         "queries/when-to-use-submodular-context-packaging-over-top-k-rag",
@@ -221,13 +221,13 @@ def build_studio_payload(root: str | Path = ".") -> dict[str, Any]:
     )
     mcp_examples = [
         {
-            "name": "veriwiki_context_pack",
+            "name": "aletheia_context_pack",
             "request": {
                 "jsonrpc": "2.0",
                 "id": 1,
                 "method": "tools/call",
                 "params": {
-                    "name": "veriwiki_context_pack",
+                    "name": "aletheia_context_pack",
                     "arguments": {
                         "query": "submodular context packaging merkle provenance",
                         "top": 3,
@@ -239,26 +239,26 @@ def build_studio_payload(root: str | Path = ".") -> dict[str, Any]:
             "response": {"jsonrpc": "2.0", "id": 1, "result": live_pack},
         },
         {
-            "name": "veriwiki_verify",
+            "name": "aletheia_verify",
             "request": {
                 "jsonrpc": "2.0",
                 "id": 2,
                 "method": "tools/call",
                 "params": {
-                    "name": "veriwiki_verify",
+                    "name": "aletheia_verify",
                     "arguments": {"require_fresh_catalog": True},
                 },
             },
             "response": {"jsonrpc": "2.0", "id": 2, "result": ver.to_dict()},
         },
         {
-            "name": "veriwiki_compile_plan",
+            "name": "aletheia_compile_plan",
             "request": {
                 "jsonrpc": "2.0",
                 "id": 3,
                 "method": "tools/call",
                 "params": {
-                    "name": "veriwiki_compile_plan",
+                    "name": "aletheia_compile_plan",
                     "arguments": {"drift_lag_days": 30},
                 },
             },
@@ -280,18 +280,18 @@ def build_studio_payload(root: str | Path = ".") -> dict[str, Any]:
                 "id": 4,
                 "method": "resources/read",
                 "params": {
-                    "uri": f"veriwiki://page/{'concepts/veriwiki-architecture' if 'concepts/veriwiki-architecture' in by_id else (pages[0]['id'] if pages else 'index')}"
+                    "uri": f"aletheia://page/{'concepts/aletheia-architecture' if 'concepts/aletheia-architecture' in by_id else (pages[0]['id'] if pages else 'index')}"
                 },
             },
             "response": {
                 "jsonrpc": "2.0",
                 "id": 4,
                 "result": {
-                    "uri": f"veriwiki://page/{'concepts/veriwiki-architecture' if 'concepts/veriwiki-architecture' in by_id else (pages[0]['id'] if pages else 'index')}",
+                    "uri": f"aletheia://page/{'concepts/aletheia-architecture' if 'concepts/aletheia-architecture' in by_id else (pages[0]['id'] if pages else 'index')}",
                     "mimeType": "text/markdown",
                     "preview": (
-                        read_text(root_path / "wiki/concepts/veriwiki-architecture.md")[:600] + "\n…"
-                        if (root_path / "wiki/concepts/veriwiki-architecture.md").is_file()
+                        read_text(root_path / "wiki/concepts/aletheia-architecture.md")[:600] + "\n…"
+                        if (root_path / "wiki/concepts/aletheia-architecture.md").is_file()
                         else (
                             read_text(root_path / pages[0]["path"])[:600] + "\n…"
                             if pages and (root_path / pages[0]["path"]).is_file()
@@ -328,7 +328,7 @@ def build_studio_payload(root: str | Path = ".") -> dict[str, Any]:
 
 
 def export_studio_site(root: str | Path = ".", out_dir: str | Path | None = None) -> Path:
-    """Export the static VeriWiki Compiler Studio bundle into `out_dir`."""
+    """Export the static Aletheia Compiler Studio bundle into `out_dir`."""
     root_path = resolve_root(root)
     src_studio = root_path / "site" / "studio"
     if not src_studio.is_dir():
@@ -346,7 +346,7 @@ def export_studio_site(root: str | Path = ".", out_dir: str | Path | None = None
     serialized = serialized.replace("wiki-private", "[redacted-private-layer]").replace(
         "raw/private", "[redacted-private-raw]"
     )
-    bundle_js = "window.VERIWIKI_STUDIO_DATA = " + serialized + ";\n"
+    bundle_js = "window.ALETHEIA_STUDIO_DATA = " + serialized + ";\n"
     (dest / "studio-bundle.js").write_text(bundle_js, encoding="utf-8")
     return dest
 
@@ -357,5 +357,5 @@ def serve_studio(root: str | Path = ".", *, host: str = "127.0.0.1", port: int =
     handler = functools.partial(http.server.SimpleHTTPRequestHandler, directory=str(dest))
     socketserver.TCPServer.allow_reuse_address = True
     with socketserver.TCPServer((host, port), handler) as httpd:
-        print(f"VeriWiki Compiler Studio live at http://{host}:{port}/")
+        print(f"Aletheia Compiler Studio live at http://{host}:{port}/")
         httpd.serve_forever()

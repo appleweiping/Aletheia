@@ -1,4 +1,4 @@
-"""Unified CLI for VeriWiki (`veriwiki` and `python scripts/wiki.py`)."""
+"""Unified CLI for Aletheia (`aletheia` and `python scripts/wiki.py`)."""
 from __future__ import annotations
 
 import argparse
@@ -20,7 +20,7 @@ from .compiler import (
     plan_incremental_rebuild,
     write_catalog,
 )
-from .config import VeriWikiConfig
+from .config import AletheiaConfig
 from .crystallizer import build_health_report, crystallize_page, heal_wiki
 from .ir import iter_public_wiki_pages, read_text, resolve_root
 from .mcp_server import serve_stdio
@@ -57,7 +57,7 @@ def _emit_json_error(code: str, message: str) -> None:
     )
 
 
-class _VeriWikiArgumentParser(argparse.ArgumentParser):
+class _AletheiaArgumentParser(argparse.ArgumentParser):
     def error(self, message: str) -> None:
         if _JSON_ERROR_MODE:
             _emit_json_error("usage_error", message)
@@ -94,7 +94,7 @@ def build_status_dict(root: str | Path = ".") -> dict[str, Any]:
         len(list(priv_dir.rglob("*.md"))) if priv_dir.is_dir() else 0
     )
     return {
-        "engine": "VeriWiki",
+        "engine": "Aletheia",
         "version": __version__,
         "root": str(root_path),
         "public_markdown": catalog.get("page_count", 0),
@@ -116,7 +116,7 @@ def _cmd_status(args: argparse.Namespace) -> None:
         print(json.dumps(st, ensure_ascii=False, indent=2))
         return
     sec = st["section_counts"]
-    print(f"# VeriWiki Status (v{st['version']})\n")
+    print(f"# Aletheia Status (v{st['version']})\n")
     print(f"- Root: {st['root']}")
     print(f"- Public markdown pages: {st['public_markdown']}")
     print(f"- Extracted claims: {st['claim_count']}")
@@ -191,13 +191,13 @@ def _cmd_verify(args: argparse.Namespace) -> None:
 
     if total_list_issues == 0 and has_epistemic == 0 and not cat_stale:
         if rep.catalog_status != "fresh":
-            print(f"No structural/epistemic issues found (note: catalog is {rep.catalog_status}; run `veriwiki compile`).")
+            print(f"No structural/epistemic issues found (note: catalog is {rep.catalog_status}; run `aletheia compile`).")
         else:
             print("No issues found.")
         return
 
     if cat_stale:
-        print(f"\n## catalog_status (1)\n  - catalog is {rep.catalog_status} (run `veriwiki compile`)")
+        print(f"\n## catalog_status (1)\n  - catalog is {rep.catalog_status} (run `aletheia compile`)")
     for name, items in categories:
         if items:
             print(f"\n## {name} ({len(items)})")
@@ -218,10 +218,10 @@ def _cmd_verify(args: argparse.Namespace) -> None:
         raise SystemExit(1)
 
 
-def _semantic_probe(cfg: VeriWikiConfig, query: str, top: int) -> dict[str, Any]:
+def _semantic_probe(cfg: AletheiaConfig, query: str, top: int) -> dict[str, Any]:
     url = cfg.semantic_endpoint
     if not url:
-        return {"available": False, "reason": "VERIWIKI_SEMANTIC_URL not configured"}
+        return {"available": False, "reason": "ALETHEIA_SEMANTIC_URL not configured"}
     try:
         req = urllib.request.Request(
             f"{url.rstrip('/')}/search?q={urllib.parse.quote(query)}&limit={top}",
@@ -235,7 +235,7 @@ def _semantic_probe(cfg: VeriWikiConfig, query: str, top: int) -> dict[str, Any]
 
 
 def _cmd_search(args: argparse.Namespace) -> None:
-    cfg = VeriWikiConfig.load(args.root)
+    cfg = AletheiaConfig.load(args.root)
     catalog, _ = load_catalog(cfg.root)
     if args.graph:
         results = search_hybrid_graph(catalog, args.query, top=args.top, ppr_alpha=cfg.ppr_alpha)
@@ -331,7 +331,7 @@ def _cmd_health(args: argparse.Namespace) -> None:
     if args.json:
         print(json.dumps(rep, ensure_ascii=False, indent=2))
     else:
-        print(f"# VeriWiki Health Report\n")
+        print(f"# Aletheia Health Report\n")
         print(f"- Pages: {rep['total_pages']} (catalog: {rep['catalog_status']}, v{rep['schema_version']})")
         print(f"- Mean quality score: {rep['mean_quality_score']}")
         print(f"- Claims: {rep['claim_count']}, Typed edges: {rep['typed_edge_count']}")
@@ -469,13 +469,13 @@ def _cmd_benchmark(args: argparse.Namespace) -> None:
     ce = res["compiler_efficiency"]
     rq = res["retrieval_quality"]["methods"]
     fi = res["epistemic_fault_injection"]
-    print("# VeriWiki Empirical Benchmark\n")
+    print("# Aletheia Empirical Benchmark\n")
     print(
         f"- Corpus: {res['corpus']['pages']} pages, {res['corpus']['claims']} claims, "
         f"{res['corpus']['resolved_edges']} edges ({res['corpus']['typed_edges']} typed)"
     )
     print(
-        f"- Catalog footprint: {ce['veriwiki_v3_catalog_mb']} MB "
+        f"- Catalog footprint: {ce['aletheia_v3_catalog_mb']} MB "
         f"(vs. {ce['legacy_v2_estimated_mb']} MB v2 full-body, -{ce['size_reduction_pct']}%)"
     )
     print(
@@ -517,7 +517,7 @@ def _cmd_studio(args: argparse.Namespace) -> None:
             print(json.dumps(info, ensure_ascii=False, indent=2))
         else:
             print(
-                f"Exported VeriWiki Compiler Studio -> {dest} "
+                f"Exported Aletheia Compiler Studio -> {dest} "
                 f"(studio-bundle.js: {bundle_bytes / 1024:.1f} KB)"
             )
         return
@@ -525,12 +525,12 @@ def _cmd_studio(args: argparse.Namespace) -> None:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = _VeriWikiArgumentParser(
-        prog="veriwiki",
-        description="VeriWiki: Provenance-Bound Incremental Epistemic Knowledge Compiler & Submodular Context Engine",
+    parser = _AletheiaArgumentParser(
+        prog="aletheia",
+        description="Aletheia: Provenance-Bound Incremental Epistemic Knowledge Compiler & Submodular Context Engine",
     )
     parser.add_argument("--root", default=".", help="Repository root path")
-    parser.add_argument("--version", action="version", version=f"veriwiki {__version__}")
+    parser.add_argument("--version", action="version", version=f"aletheia {__version__}")
 
     sub = parser.add_subparsers(dest="command", required=True)
 
@@ -635,7 +635,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_maint.set_defaults(func=_cmd_maintain)
 
     for alias in ("studio", "demo"):
-        p_stu = sub.add_parser(alias, help="Export or serve the interactive VeriWiki Compiler Studio workbench")
+        p_stu = sub.add_parser(alias, help="Export or serve the interactive Aletheia Compiler Studio workbench")
         p_stu.add_argument("--export", default="", help="Directory path to export static studio bundle")
         p_stu.add_argument("--host", default="127.0.0.1", help="Bind host for local HTTP server")
         p_stu.add_argument("--port", type=int, default=8765, help="Bind port for local HTTP server")

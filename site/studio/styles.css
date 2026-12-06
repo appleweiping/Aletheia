@@ -1,4 +1,4 @@
-/* VeriWiki Compiler Studio — Editorial Systems Design System */
+/* Aletheia Compiler Studio — Editorial Systems Design System */
 :root {
   --bg-canvas: #f6f7f9;
   --bg-surface: #ffffff;
@@ -428,7 +428,7 @@ input[type="range"] {
   gap: 14px;
 }
 
-.lane-card.veriwiki-lane {
+.lane-card.aletheia-lane {
   border-color: var(--border-strong);
 }
 

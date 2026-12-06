@@ -1,5 +1,5 @@
 ---
-title: In workspace D -\Research\VeriWiki, do read-only exploration for...
+title: In workspace D -\Research\Aletheia, do read-only exploration for...
 type: source
 status: active
 created: 2026-05-16

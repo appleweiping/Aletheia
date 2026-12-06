@@ -1,38 +1,38 @@
 ---
-title: "VeriWiki"
+title: "Aletheia"
 type: overview
 status: active
 created: 2026-04-21
 updated: 2026-12-03
 tags:
-  - veriwiki
+  - aletheia
   - overview
   - knowledge-compiler
 cssclasses:
   - dashboard
 ---
 
-# VeriWiki
+# Aletheia
 
 **Provenance-Bound Incremental Epistemic Knowledge Compiler & Submodular Context Engine for AI Agents.**
 
-**Language:** English · [中文](./zh/) · [日本語](./ja/) · **[Interactive Compiler Studio](https://appleweiping.github.io/VeriWiki/studio/)**
+**Language:** English · [中文](./zh/) · [日本語](./ja/) · **[Interactive Compiler Studio](https://appleweiping.github.io/Aletheia/studio/)**
 
 > [!tip] Start here
-> Press `Ctrl+K` or `/` to search the compiled public knowledge graph, or open the **[Interactive Compiler Studio](https://appleweiping.github.io/VeriWiki/studio/)** to test submodular context packaging, Tarjan-SCC Merkle dirty wavefronts, and belief retention curves live.
+> Press `Ctrl+K` or `/` to search the compiled public knowledge graph, or open the **[Interactive Compiler Studio](https://appleweiping.github.io/Aletheia/studio/)** to test submodular context packaging, Tarjan-SCC Merkle dirty wavefronts, and belief retention curves live.
 
 ## Command Center
 
-| Stage / Lane | Role in VeriWiki | Entry Points |
+| Stage / Lane | Role in Aletheia | Entry Points |
 | --- | --- | --- |
-| **Epistemic Architecture** | Four-stage compiler design, Merkle DAG, contradiction auditing, and submodular context packaging. | [[veriwiki]], [[veriwiki-architecture]], [[incremental-merkle-compilation]], [[epistemic-contradiction-and-drift]], [[submodular-context-packaging]] |
-| **System Comparisons & Benchmarks** | Side-by-side evaluation against Chunk RAG, Prompt-Only LLM Wikis, GraphRAG, and Temporal Memory Graphs. | [[agentic-knowledge-systems-2026]], [[llm-wiki-vs-rag]], [[veriwiki-corpus-benchmark]] |
-| **Fast Grounded Queries** | Reusable technical Q&A compiled from maintained pages with live SHA-256 provenance. | [[queries-home]], [[how-veriwiki-prevents-silent-cascade-drift]], [[when-to-use-submodular-context-packaging-over-top-k-rag]], [[how-to-connect-veriwiki-mcp-server-to-coding-agents]] |
+| **Epistemic Architecture** | Four-stage compiler design, Merkle DAG, contradiction auditing, and submodular context packaging. | [[aletheia]], [[aletheia-architecture]], [[incremental-merkle-compilation]], [[epistemic-contradiction-and-drift]], [[submodular-context-packaging]] |
+| **System Comparisons & Benchmarks** | Side-by-side evaluation against Chunk RAG, Prompt-Only LLM Wikis, GraphRAG, and Temporal Memory Graphs. | [[agentic-knowledge-systems-2026]], [[llm-wiki-vs-rag]], [[aletheia-corpus-benchmark]] |
+| **Fast Grounded Queries** | Reusable technical Q&A compiled from maintained pages with live SHA-256 provenance. | [[queries-home]], [[how-aletheia-prevents-silent-cascade-drift]], [[when-to-use-submodular-context-packaging-over-top-k-rag]], [[how-to-connect-aletheia-mcp-server-to-coding-agents]] |
 | **AI & Systems Knowledge Corpus** | Curated public corpora across LLMs, Agentic Reasoning, Uncertainty-Aware Recommendation, OpenAI Cookbook, and Modern Web Frameworks. | [[index|Catalog]], [[topics-home]], [[overview]], [[log]] |
 
 ## Active Technical Domains
 
-- **Epistemic Knowledge Compilation** — [[veriwiki-architecture]], [[llm-wiki]], [[personal-knowledge-systems]], [[obsidian-feature-parity]]
+- **Epistemic Knowledge Compilation** — [[aletheia-architecture]], [[llm-wiki]], [[personal-knowledge-systems]], [[obsidian-feature-parity]]
 - **LLM-Based Recommendation & Calibrated Uncertainty** — [[llm-based-recommendation]], [[2026-04-21-llm-rec-research-map]], [[uncertainty]], [[truce-rec]], [[tgl-rec]]
 - **Agentic Reasoning & Benchmarks** — [[shunyu-yao-public-corpora]], [[shunyu-yao-paper-map]], [[donebench]], [[analog-agent]], [[paper-orchestra]]
 - **Foundational AI & Prompt Engineering** — [[karpathy-public-work]], [[karpathy-idea-map]], [[openai-cookbook]], [[codex-prompt-corpus]]
@@ -42,10 +42,10 @@ cssclasses:
 
 | I want to... | Open |
 | --- | --- |
-| launch the interactive Compiler Studio | [VeriWiki Compiler Studio](https://appleweiping.github.io/VeriWiki/studio/) |
+| launch the interactive Compiler Studio | [Aletheia Compiler Studio](https://appleweiping.github.io/Aletheia/studio/) |
 | browse every compiled public page | [[index|Master Catalog]] |
-| inspect VeriWiki's compiler stages | [[veriwiki-architecture]] |
-| compare RAG vs. GraphRAG vs. VeriWiki | [[agentic-knowledge-systems-2026]] |
+| inspect Aletheia's compiler stages | [[aletheia-architecture]] |
+| compare RAG vs. GraphRAG vs. Aletheia | [[agentic-knowledge-systems-2026]] |
 | read compiled technical Q&A | [[queries-home]] |
 | explore domain clusters | [[topics-home]] |
 | inspect recent compilation logs | [[log]] |

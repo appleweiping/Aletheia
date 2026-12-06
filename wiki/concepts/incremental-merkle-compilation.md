@@ -9,20 +9,20 @@ tags:
   - compiler
   - merkle-dag
   - incremental-build
-  - veriwiki
+  - aletheia
 source_pages:
-  - concepts/veriwiki-architecture
+  - concepts/aletheia-architecture
   - concepts/llm-wiki
 source_files:
-  - src/veriwiki/compiler.py
-  - src/veriwiki/ir.py
+  - src/aletheia/compiler.py
+  - src/aletheia/ir.py
 ---
 
 # Incremental Merkle Compilation
 
 **Incremental Merkle Compilation** models an interlinked Markdown knowledge base as a content-addressed dependency graph analogous to incremental software build systems (such as Bazel or Salsa).
 
-depends-on [[veriwiki-architecture]]
+depends-on [[aletheia-architecture]]
 extends [[llm-wiki]]
 
 ## Mechanism

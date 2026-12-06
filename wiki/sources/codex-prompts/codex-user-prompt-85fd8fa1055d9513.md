@@ -1,5 +1,5 @@
 ---
-title: For D -\Research\VeriWiki, inspect AGENTS.md, WORKFLOWS.md, reade...
+title: For D -\Research\Aletheia, inspect AGENTS.md, WORKFLOWS.md, reade...
 type: source
 status: active
 created: 2026-05-16

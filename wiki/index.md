@@ -7,20 +7,20 @@ updated: 2026-12-03
 tags:
   - index
   - catalog
-  - veriwiki
+  - aletheia
 ---
 
 # Master Index
 
-Human-readable master catalog of **1063** compiled public pages in **VeriWiki**.
+Human-readable master catalog of **1063** compiled public pages in **Aletheia**.
 
 ## Navigation & Dashboards (8)
 
 - [[bases/README|Obsidian Bases]]
 - [[commands/obsidian-compatible-commands|Obsidian-Compatible Commands]]
-- [[home|VeriWiki]]
-- [[home-ja|VeriWiki（日本語）]]
-- [[home-zh|VeriWiki（中文）]]
+- [[home|Aletheia]]
+- [[home-ja|Aletheia（日本語）]]
+- [[home-zh|Aletheia（中文）]]
 - [[obsidian-dashboard|Obsidian Vault Dashboard]]
 - [[overview|Overview]]
 - [[slides/README|Slides]]
@@ -38,7 +38,7 @@ Human-readable master catalog of **1063** compiled public pages in **VeriWiki**.
 - [[concepts/obsidian-feature-parity|Obsidian Feature Parity]]
 - [[concepts/research-ideation-policy|Research Ideation Policy]]
 - [[concepts/submodular-context-packaging|Submodular Context Packaging]]
-- [[concepts/veriwiki-architecture|VeriWiki Architecture]]
+- [[concepts/aletheia-architecture|Aletheia Architecture]]
 
 ## System Comparisons (3)
 
@@ -58,14 +58,14 @@ Human-readable master catalog of **1063** compiled public pages in **VeriWiki**.
 - [[analyses/public-corpus-ingest-workflow|Public Corpus Ingest Workflow]]
 - [[analyses/shunyu-yao-paper-map|Shunyu Yao Paper Map]]
 - [[analyses/shunyu-yao-project-taxonomy|Shunyu Yao Project Taxonomy]]
-- [[analyses/veriwiki-corpus-benchmark|VeriWiki Corpus Benchmark]]
+- [[analyses/aletheia-corpus-benchmark|Aletheia Corpus Benchmark]]
 - [[analyses/weekly-research-digest-2026-w20|Weekly Research Digest 2026-W20]]
 
 ## Compiled Technical Queries (5)
 
 - [[queries/how-epistemic-contradiction-and-supersession-auditing-works|How Epistemic Contradiction and Supersession Auditing Works]]
-- [[queries/how-to-connect-veriwiki-mcp-server-to-coding-agents|How to Connect VeriWiki MCP Server to Coding Agents]]
-- [[queries/how-veriwiki-prevents-silent-cascade-drift|How VeriWiki Prevents Silent Cascade Drift]]
+- [[queries/how-to-connect-aletheia-mcp-server-to-coding-agents|How to Connect Aletheia MCP Server to Coding Agents]]
+- [[queries/how-aletheia-prevents-silent-cascade-drift|How Aletheia Prevents Silent Cascade Drift]]
 - [[queries/queries-home|Queries Home]]
 - [[queries/when-to-use-submodular-context-packaging-over-top-k-rag|When to Use Submodular Context Packaging Over Top-K RAG]]
 
@@ -112,7 +112,7 @@ Human-readable master catalog of **1063** compiled public pages in **VeriWiki**.
 - [[entities/truce-rec|TRUCE-Rec]]
 - [[entities/uncertainty|Uncertainty]]
 - [[entities/uncertaintyprotein-ai4s|UncertaintyProtein-AI4S]]
-- [[entities/veriwiki|VeriWiki]]
+- [[entities/aletheia|Aletheia]]
 - [[entities/yao-shunyu-alfred|Dr. Shunyu Yao / alfredyao]]
 - [[entities/yao-shunyu-ysymyth|Yao Shunyu / Shunyu Yao / ysymyth]]
 
@@ -315,7 +315,7 @@ Human-readable master catalog of **1063** compiled public pages in **VeriWiki**.
 - [[sources/codex-prompts/codex-user-prompt-834558664795bf05|Read-only task. Inspect D -\Research for the AI4S and AI4eda / analog-agent re...]]
 - [[sources/codex-prompts/codex-user-prompt-840448f9bd1b24f6|你应该能看到我本地codex的所有我对codex的prompt吧，这个对我过分重要，我希望能让wiki ingest，分好类，定时自动爬取加更新东西。然后...]]
 - [[sources/codex-prompts/codex-user-prompt-85ab75319b6d44c7|Read-only exploration. Inspect D -\academic-portfolio and D -\weipingyan-portfo...]]
-- [[sources/codex-prompts/codex-user-prompt-85fd8fa1055d9513|For D -\Research\VeriWiki, inspect AGENTS.md, WORKFLOWS.md, reade...]]
+- [[sources/codex-prompts/codex-user-prompt-85fd8fa1055d9513|For D -\Research\Aletheia, inspect AGENTS.md, WORKFLOWS.md, reade...]]
 - [[sources/codex-prompts/codex-user-prompt-86db633112406c1e|我建议仿照vipin-wiki来做，特别是前端，但别动那个项目的代码，大胆删去我们这边多余的一些文件。但我们的内核仍然是prompt-wiki，所以原材料...]]
 - [[sources/codex-prompts/codex-user-prompt-881474b76b729526|你是 Experiment/Artifact agent。请在 D -\Research\DoneBench 中只读分析 configs、CLI、repor...]]
 - [[sources/codex-prompts/codex-user-prompt-8983321fc3c7f7e5|只读调研任务，不要编辑文件。请基于当前对话目标，核对这些 GitHub 参考项目的真实状态和可借鉴点：dw-dengwei/daily-arXiv-ai-...]]
@@ -380,7 +380,7 @@ Human-readable master catalog of **1063** compiled public pages in **VeriWiki**.
 - [[sources/codex-prompts/codex-user-prompt-adf1736a425fa5cc|Automation - Light Crawl Lidang Public Ideas]]
 - [[sources/codex-prompts/codex-user-prompt-adfcb36ff0fb8019|你在电脑上应该能够看到两个vscode一个是本地的一个是我想去连接服务器，但我不知道为什么现在这么慢跑的，还有我也想问你，我该怎么样才能让codex在服务...]]
 - [[sources/codex-prompts/codex-user-prompt-b01b034ae755071e|Complex TRUCE-Rec task. Read startup docs and inspect scripts/src/tests aroun...]]
-- [[sources/codex-prompts/codex-user-prompt-b4f4dd5c74c33882|Agent 1 - Read-only inspect D -\Research\VeriWiki and D -\Research\...]]
+- [[sources/codex-prompts/codex-user-prompt-b4f4dd5c74c33882|Agent 1 - Read-only inspect D -\Research\Aletheia and D -\Research\...]]
 - [[sources/codex-prompts/codex-user-prompt-b5161ded533ee0f2|Read the docs folder first.]]
 - [[sources/codex-prompts/codex-user-prompt-b5307a63b3c9f880|你是 audit 工作流梳理 agent。只读梳理 audit gate / AI audit / human audit 工作流现状。请重点阅读 don...]]
 - [[sources/codex-prompts/codex-user-prompt-b5eb230936e58acb|Prompt Wiki reference Agent 3 - Study Humanloop as a reference for prompt engi...]]
@@ -460,7 +460,7 @@ Human-readable master catalog of **1063** compiled public pages in **VeriWiki**.
 - [[sources/codex-prompts/codex-user-prompt-ea89b0a29355e38a|研究规划任务，不要修改文件。请围绕“LLM/agent 自动模拟电路设计、AI4EDA、world model / model-based plannin...]]
 - [[sources/codex-prompts/codex-user-prompt-eac70cefcfd63480|You own the top-conference review pass only. Use official conference sources...]]
 - [[sources/codex-prompts/codex-user-prompt-eb9851b3d49f40ed|你是 Research Recon Prototype 的项目 reviewer。请在仓库 D -\Research\Research Recon Prot...]]
-- [[sources/codex-prompts/codex-user-prompt-ed25a7d3da4e0e76|In workspace D -\Research\VeriWiki, do read-only exploration for...]]
+- [[sources/codex-prompts/codex-user-prompt-ed25a7d3da4e0e76|In workspace D -\Research\Aletheia, do read-only exploration for...]]
 - [[sources/codex-prompts/codex-user-prompt-edc989d0ae27cc09|你是并行科研定位审计子 agent。请只读仓库 D -\Research\UncertaintyProtein-AI4S，不要修改文件。目标：从科研叙事角度...]]
 - [[sources/codex-prompts/codex-user-prompt-ee032e74c8e9aba7|把这些结果整理进 paper/report，并自动生成一份 pilot_findings.md：]]
 - [[sources/codex-prompts/codex-user-prompt-ef245c1c14e4f2e4|Files mentioned by the user -]]
@@ -474,7 +474,7 @@ Human-readable master catalog of **1063** compiled public pages in **VeriWiki**.
 - [[sources/codex-prompts/codex-user-prompt-f36fdafc41743906|Read-only exploration task for cleanup planning. Do not modify files. In D -\R...]]
 - [[sources/codex-prompts/codex-user-prompt-f38a91585edc14c5|Inspect the current repository file set and identify which docs/plans should...]]
 - [[sources/codex-prompts/codex-user-prompt-f4478b666788fc5b|采用多agent协作，推进下一步，同时梳理全部的项目和文档，整理适配于agent工作的文档，让之后的codex能够清楚的知道已经做了什么目前要做什么后面要...]]
-- [[sources/codex-prompts/codex-user-prompt-f502f65fa0227372|In D -\Research\VeriWiki, inspect the local vipin wiki site publi...]]
+- [[sources/codex-prompts/codex-user-prompt-f502f65fa0227372|In D -\Research\Aletheia, inspect the local vipin wiki site publi...]]
 - [[sources/codex-prompts/codex-user-prompt-f588ceb0f4571c69|X 官方 profile 可访问，但未直接暴露 status 链接；3 个辅助 mirror 当前不可达，已作为 3 条 crawl errors 记录进...]]
 - [[sources/codex-prompts/codex-user-prompt-f68c64f7705aaa5d|e-shadow-v6$ pgrep -af 'run_week8_large_scale_10k_100neg|main_generate_llmesr...]]
 - [[sources/codex-prompts/codex-user-prompt-f7c8b8dd66a4dd66|在 D -\Research\TRUCE-Rec 中检查 controlled baseline 相关代码、YAML 和测试。重点找：base_model/...]]

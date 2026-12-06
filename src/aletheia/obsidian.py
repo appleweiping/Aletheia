@@ -1,4 +1,4 @@
-"""Portable Obsidian Vault & Canvas Adapter for VeriWiki."""
+"""Portable Obsidian Vault & Canvas Adapter for Aletheia."""
 from __future__ import annotations
 
 import json
@@ -75,11 +75,11 @@ def export_obsidian_vault(root: str | Path = ".") -> dict[str, Any]:
         obs_dir / "bookmarks.json",
         {
             "items": [
-                {"type": "file", "path": "wiki/home.md", "title": "VeriWiki Command Center"},
+                {"type": "file", "path": "wiki/home.md", "title": "Aletheia Command Center"},
                 {"type": "file", "path": "wiki/index.md", "title": "Master Catalog"},
-                {"type": "file", "path": "wiki/concepts/veriwiki-architecture.md", "title": "VeriWiki Architecture"},
+                {"type": "file", "path": "wiki/concepts/aletheia-architecture.md", "title": "Aletheia Architecture"},
                 {"type": "file", "path": "wiki/comparisons/agentic-knowledge-systems-2026.md", "title": "Agentic Knowledge Systems Comparison"},
-                {"type": "file", "path": "wiki/canvases/veriwiki-architecture.canvas", "title": "Architecture Canvas"},
+                {"type": "file", "path": "wiki/canvases/aletheia-architecture.canvas", "title": "Architecture Canvas"},
             ]
         },
     )
@@ -102,13 +102,13 @@ def export_obsidian_vault(root: str | Path = ".") -> dict[str, Any]:
     )
 
     # Architecture Canvas
-    canvas_path = root_path / "wiki" / "canvases" / "veriwiki-architecture.canvas"
+    canvas_path = root_path / "wiki" / "canvases" / "aletheia-architecture.canvas"
     _write_json(
         canvas_path,
         {
             "nodes": [
                 {"id": "n1", "type": "file", "file": "wiki/home.md", "x": -480, "y": -120, "width": 360, "height": 240},
-                {"id": "n2", "type": "file", "file": "wiki/concepts/veriwiki-architecture.md", "x": -40, "y": -260, "width": 400, "height": 260},
+                {"id": "n2", "type": "file", "file": "wiki/concepts/aletheia-architecture.md", "x": -40, "y": -260, "width": 400, "height": 260},
                 {"id": "n3", "type": "file", "file": "wiki/concepts/incremental-merkle-compilation.md", "x": 440, "y": -340, "width": 380, "height": 200},
                 {"id": "n4", "type": "file", "file": "wiki/concepts/epistemic-contradiction-and-drift.md", "x": 440, "y": -90, "width": 380, "height": 200},
                 {"id": "n5", "type": "file", "file": "wiki/concepts/submodular-context-packaging.md", "x": 440, "y": 160, "width": 380, "height": 200},
@@ -142,7 +142,7 @@ def export_obsidian_vault(root: str | Path = ".") -> dict[str, Any]:
             "",
             "# Obsidian Vault Dashboard",
             "",
-            "Local-first IDE entrypoint for browsing the compiled **VeriWiki** knowledge graph in Obsidian.",
+            "Local-first IDE entrypoint for browsing the compiled **Aletheia** knowledge graph in Obsidian.",
             "",
             "## Corpus Telemetry",
             "",
@@ -157,7 +157,7 @@ def export_obsidian_vault(root: str | Path = ".") -> dict[str, Any]:
             "- [[home|Command Center]]",
             "- [[index|Master Index]]",
             "- [[overview|Architecture Overview]]",
-            "- [[veriwiki-architecture|VeriWiki Epistemic Compiler]]",
+            "- [[aletheia-architecture|Aletheia Epistemic Compiler]]",
             "- [[obsidian-feature-parity|Obsidian Feature Parity]]",
             "",
         ]

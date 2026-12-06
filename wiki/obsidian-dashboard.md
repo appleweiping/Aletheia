@@ -11,7 +11,7 @@ tags:
 
 # Obsidian Vault Dashboard
 
-Local-first IDE entrypoint for browsing the compiled **VeriWiki** knowledge graph in Obsidian.
+Local-first IDE entrypoint for browsing the compiled **Aletheia** knowledge graph in Obsidian.
 
 ## Corpus Telemetry
 
@@ -26,5 +26,5 @@ Local-first IDE entrypoint for browsing the compiled **VeriWiki** knowledge grap
 - [[home|Command Center]]
 - [[index|Master Index]]
 - [[overview|Architecture Overview]]
-- [[veriwiki-architecture|VeriWiki Epistemic Compiler]]
+- [[aletheia-architecture|Aletheia Epistemic Compiler]]
 - [[obsidian-feature-parity|Obsidian Feature Parity]]

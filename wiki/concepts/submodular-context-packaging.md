@@ -9,19 +9,19 @@ tags:
   - context-engineering
   - submodular-optimization
   - graphrag
-  - veriwiki
+  - aletheia
 source_pages:
-  - concepts/veriwiki-architecture
+  - concepts/aletheia-architecture
   - comparisons/llm-wiki-vs-rag
 source_files:
-  - src/veriwiki/packager.py
+  - src/aletheia/packager.py
 ---
 
 # Submodular Context Packaging
 
 **Submodular Context Packaging** formulates agent context assembly as a budgeted facility-location and diversity optimization problem over heading-scoped wiki sections rather than naive top-$K$ document concatenation.
 
-depends-on [[veriwiki-architecture]]
+depends-on [[aletheia-architecture]]
 compares [[llm-wiki-vs-rag]]
 
 ## Algorithmic Formulation
@@ -37,4 +37,4 @@ Given a query $q$ with IDF-weighted terms $\mathcal{T}(q)$, total character budg
 
 ## Counterpoints and Gaps
 
-- INFERRED: Token-set Jaccard redundancy penalization captures lexical duplication deterministically in sub-millisecond latency, whereas paraphrased semantic duplication across multilingual notes requires an optional dense embedding adapter (`VERIWIKI_SEMANTIC_URL`).
+- INFERRED: Token-set Jaccard redundancy penalization captures lexical duplication deterministically in sub-millisecond latency, whereas paraphrased semantic duplication across multilingual notes requires an optional dense embedding adapter (`ALETHEIA_SEMANTIC_URL`).

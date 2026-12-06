@@ -1,9 +1,9 @@
 # Skills Layout
 
-The canonical cross-agent skill specification for **VeriWiki** lives at [`skills/veriwiki/SKILL.md`](../../skills/veriwiki/SKILL.md).
+The canonical cross-agent skill specification for **Aletheia** lives at [`skills/aletheia/SKILL.md`](../../skills/aletheia/SKILL.md).
 
 Agent-specific entrypoints mirror it without duplicating divergent rules:
 
-- `.claude/skills/veriwiki/SKILL.md` — Claude Code & OpenCode discovery path
-- `.codex/skills/veriwiki/SKILL.md` — Codex discovery path
-- `.mcp.json` — Zero-dependency `veriwiki mcp` stdio server registration
+- `.claude/skills/aletheia/SKILL.md` — Claude Code & OpenCode discovery path
+- `.codex/skills/aletheia/SKILL.md` — Codex discovery path
+- `.mcp.json` — Zero-dependency `aletheia mcp` stdio server registration

@@ -10,9 +10,9 @@ tags:
   - paper-writing
   - research-workflow
 source_files:
-  - "D:/Research/VeriWiki/skill/paper-orchestra/README.md"
-  - "D:/Research/VeriWiki/skill/paper-orchestra/docs/architecture.md"
-  - "D:/Research/VeriWiki/skill/paper-orchestra/docs/paper-fidelity.md"
+  - "D:/Research/Aletheia/skill/paper-orchestra/README.md"
+  - "D:/Research/Aletheia/skill/paper-orchestra/docs/architecture.md"
+  - "D:/Research/Aletheia/skill/paper-orchestra/docs/paper-fidelity.md"
 source_pages:
   - https://github.com/Ar9av/PaperOrchestra
   - https://arxiv.org/pdf/2604.05018

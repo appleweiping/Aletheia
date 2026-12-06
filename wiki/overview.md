@@ -7,23 +7,23 @@ updated: 2026-12-03
 tags:
   - overview
   - architecture
-  - veriwiki
+  - aletheia
 ---
 
 # Overview
 
-This page describes the architecture and domain layout of **VeriWiki**.
+This page describes the architecture and domain layout of **Aletheia**.
 
 ## System Layers
 
 1. **Raw Layer (`raw/`)** — Immutable public-safe primary materials and manifests.
 2. **Compiled Public Wiki (`wiki/`)** — Interlinked Markdown pages (`concept`, `entity`, `topic`, `source`, `analysis`, `comparison`, `query`, `synthesis`, `timeline`) compiled into Normalized Compact Catalog v3 (`wiki/catalog.json`).
-3. **Compiler & Runtime (`src/veriwiki/`)** — Pure Python 3.10+ zero-dependency engine implementing Epistemic IR, Tarjan-SCC Merkle DAG incremental compilation, contradiction/supersession verification, submodular budgeted context packaging, codebase AST causal analysis, and a JSON-RPC 2.0 Stdio MCP server.
+3. **Compiler & Runtime (`src/aletheia/`)** — Pure Python 3.10+ zero-dependency engine implementing Epistemic IR, Tarjan-SCC Merkle DAG incremental compilation, contradiction/supersession verification, submodular budgeted context packaging, codebase AST causal analysis, and a JSON-RPC 2.0 Stdio MCP server.
 4. **Dual-Stack Publishing (`site/`, `.obsidian/`)** — Quartz static web publisher and Obsidian-compatible vault metadata.
 
 ## Active Public Domains
 
-- [[veriwiki-architecture]]
+- [[aletheia-architecture]]
 - [[llm-wiki]]
 - [[agentic-knowledge-systems-2026]]
 - [[llm-based-recommendation]]

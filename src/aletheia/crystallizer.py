@@ -1,4 +1,4 @@
-"""Crystallization & Self-Healing Engine for VeriWiki.
+"""Crystallization & Self-Healing Engine for Aletheia.
 
 Promotes verified answers, syntheses, and comparisons into durable `wiki/` pages,
 automatically runs privacy-scrub preflight, updates `wiki/index.md` and
@@ -77,7 +77,7 @@ def crystallize_page(
     _redacted, findings = scrub_text(body)
     if findings:
         raise ValueError(
-            f"Privacy scrub blocked crystallization ({len(findings)} finding(s), e.g. {findings[0]['kind']} at line {findings[0]['line']}). Run `veriwiki scrub` first."
+            f"Privacy scrub blocked crystallization ({len(findings)} finding(s), e.g. {findings[0]['kind']} at line {findings[0]['line']}). Run `aletheia scrub` first."
         )
 
     subdir, canonical_type = TYPE_TO_SUBDIR[page_type]

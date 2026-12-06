@@ -1,8 +1,8 @@
-/* VeriWiki Compiler Studio — Interactive Client Engine */
+/* Aletheia Compiler Studio — Interactive Client Engine */
 (function () {
   "use strict";
 
-  const DATA = window.VERIWIKI_STUDIO_DATA || {
+  const DATA = window.ALETHEIA_STUDIO_DATA || {
     telemetry: { pages: 1063, claims: 1940, v3_mb: 5.93, reduction_pct: 80.1, warm_ms: 482, speedup_x: 12.4, corpus_sha256: "" },
     presets: [],
     spans: [],
@@ -89,7 +89,7 @@
     scored.sort((a, b) => b.rel - a.rel);
     const maxRel = scored.length ? Math.max(1.0, scored[0].rel) : 1.0;
 
-    // 1. VeriWiki Lazy-Greedy Submodular Selection
+    // 1. Aletheia Lazy-Greedy Submodular Selection
     const vwSelected = [];
     const chosenIds = new Set();
     const coveredQ = new Set();
@@ -588,9 +588,9 @@
         listEl.querySelectorAll(".mcp-tool-btn").forEach((b) => b.classList.remove("active"));
         btn.classList.add("active");
         wireEl.textContent =
-          "// ── Client → veriwiki mcp (stdio JSON-RPC 2.0) ──\n" +
+          "// ── Client → aletheia mcp (stdio JSON-RPC 2.0) ──\n" +
           JSON.stringify(ex.request, null, 2) +
-          "\n\n// ── veriwiki mcp → Client (deterministic response) ──\n" +
+          "\n\n// ── aletheia mcp → Client (deterministic response) ──\n" +
           JSON.stringify(ex.response, null, 2);
       });
       listEl.appendChild(btn);
@@ -598,9 +598,9 @@
     if (DATA.mcp_examples.length) {
       const ex0 = DATA.mcp_examples[0];
       wireEl.textContent =
-        "// ── Client → veriwiki mcp (stdio JSON-RPC 2.0) ──\n" +
+        "// ── Client → aletheia mcp (stdio JSON-RPC 2.0) ──\n" +
         JSON.stringify(ex0.request, null, 2) +
-        "\n\n// ── veriwiki mcp → Client (deterministic response) ──\n" +
+        "\n\n// ── aletheia mcp → Client (deterministic response) ──\n" +
         JSON.stringify(ex0.response, null, 2);
     }
   }

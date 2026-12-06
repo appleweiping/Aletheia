@@ -388,7 +388,7 @@ def compile_wiki(
         section_counts[p.get("type", "overview")] += 1
 
     catalog: dict[str, Any] = {
-        "engine": "veriwiki",
+        "engine": "aletheia",
         "schema_version": CATALOG_SCHEMA_VERSION,
         "corpus_sha256": corpus_sha,
         "meta": {

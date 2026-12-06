@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compatibility adapter exposing VeriWiki core APIs under legacy `wiki_core` names."""
+"""Compatibility adapter exposing Aletheia core APIs under legacy `wiki_core` names."""
 from __future__ import annotations
 
 import datetime as dt
@@ -12,15 +12,15 @@ _SRC = _REPO_ROOT / "src"
 if str(_SRC) not in sys.path:
     sys.path.insert(0, str(_SRC))
 
-from veriwiki.cli import build_status_dict as build_status  # noqa: E402
-from veriwiki.compiler import (  # noqa: E402
+from aletheia.cli import build_status_dict as build_status  # noqa: E402
+from aletheia.compiler import (  # noqa: E402
     CATALOG_SCHEMA_VERSION,
     catalog_freshness as _vw_catalog_freshness,
     compile_wiki,
     load_catalog,
 )
-from veriwiki.crystallizer import quality_score  # noqa: E402
-from veriwiki.ir import (  # noqa: E402
+from aletheia.crystallizer import quality_score  # noqa: E402
+from aletheia.ir import (  # noqa: E402
     PageIR as PageRecord,
     body_without_frontmatter as _vw_body_no_fm,
     canonical_page_id,
@@ -34,14 +34,14 @@ from veriwiki.ir import (  # noqa: E402
     sanitize_public_provenance as _public_provenance,
     tokenize,
 )
-from veriwiki.packager import (  # noqa: E402
+from aletheia.packager import (  # noqa: E402
     build_context_pack,
     recent_log_headings,
     search_bm25f as search_catalog,
     search_hybrid_graph as search_catalog_graph,
     select_best_section as relevant_excerpt,
 )
-from veriwiki.verifier import (  # noqa: E402
+from aletheia.verifier import (  # noqa: E402
     belief_retention_audit as lifecycle_audit,
     build_typed_graph as build_link_graph,
     compute_corroborated_retention,
@@ -99,7 +99,7 @@ def build_evidence_pack(
 
 
 def resolve_page(catalog: dict[str, Any], page_id: str) -> dict[str, Any] | None:
-    from veriwiki.compiler import build_symbol_table, resolve_symbol
+    from aletheia.compiler import build_symbol_table, resolve_symbol
 
     pages = catalog.get("pages", [])
     sym = build_symbol_table(pages)

@@ -33,8 +33,8 @@ source_pages:
 
 ## Local Routing
 
-- Source mirror: `D:/Research/VeriWiki/skill/paper-orchestra/`.
-- Installed skill root: `D:/Research/VeriWiki/.codex/skills/`.
+- Source mirror: `D:/Research/Aletheia/skill/paper-orchestra/`.
+- Installed skill root: `D:/Research/Aletheia/.codex/skills/`.
 - Main installed skill: `.codex/skills/paper-orchestra/SKILL.md`.
 - Supporting installed skills:
   - `.codex/skills/agent-research-aggregator/`

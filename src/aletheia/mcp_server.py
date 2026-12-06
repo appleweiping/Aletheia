@@ -5,20 +5,20 @@ Implements JSON-RPC 2.0 over stdio supporting both newline-delimited JSON-RPC
 messages, requiring zero external runtime dependencies.
 
 Exposed MCP Tools:
-  - `veriwiki_status`          — Corpus scale, catalog freshness, and health summary
-  - `veriwiki_search`          — BM25F + Hub-Penalized Typed-PPR hybrid search
-  - `veriwiki_context_pack`    — Budgeted Submodular `[W1..Wk]` evidence pack
-  - `veriwiki_verify`          — Epistemic tension, supersession, link & leak audit
-  - `veriwiki_compile_plan`    — Incremental Merkle DAG dirty-propagation plan
-  - `veriwiki_graph_neighbors` — Typed knowledge-graph neighborhood & shortest path
-  - `veriwiki_crystallize`     — Promote verified knowledge into durable `wiki/`
-  - `veriwiki_scrub`           — Privacy & secret preflight check
+  - `aletheia_status`          — Corpus scale, catalog freshness, and health summary
+  - `aletheia_search`          — BM25F + Hub-Penalized Typed-PPR hybrid search
+  - `aletheia_context_pack`    — Budgeted Submodular `[W1..Wk]` evidence pack
+  - `aletheia_verify`          — Epistemic tension, supersession, link & leak audit
+  - `aletheia_compile_plan`    — Incremental Merkle DAG dirty-propagation plan
+  - `aletheia_graph_neighbors` — Typed knowledge-graph neighborhood & shortest path
+  - `aletheia_crystallize`     — Promote verified knowledge into durable `wiki/`
+  - `aletheia_scrub`           — Privacy & secret preflight check
 
 Exposed MCP Resources:
-  - `veriwiki://overview`
-  - `veriwiki://index`
-  - `veriwiki://schema`
-  - `veriwiki://page/{page_id}`
+  - `aletheia://overview`
+  - `aletheia://index`
+  - `aletheia://schema`
+  - `aletheia://page/{page_id}`
 """
 from __future__ import annotations
 
@@ -49,8 +49,8 @@ MCP_PROTOCOL_VERSION = "2024-11-05"
 
 MCP_TOOLS_SPEC: list[dict[str, Any]] = [
     {
-        "name": "veriwiki_status",
-        "description": "Return VeriWiki corpus telemetry, catalog freshness, claim/edge counts, and verification summary.",
+        "name": "aletheia_status",
+        "description": "Return Aletheia corpus telemetry, catalog freshness, claim/edge counts, and verification summary.",
         "inputSchema": {
             "type": "object",
             "properties": {},
@@ -58,8 +58,8 @@ MCP_TOOLS_SPEC: list[dict[str, Any]] = [
         },
     },
     {
-        "name": "veriwiki_search",
-        "description": "Search the compiled VeriWiki knowledge graph using BM25F and optional Hub-Penalized Typed Personalized PageRank.",
+        "name": "aletheia_search",
+        "description": "Search the compiled Aletheia knowledge graph using BM25F and optional Hub-Penalized Typed Personalized PageRank.",
         "inputSchema": {
             "type": "object",
             "properties": {
@@ -76,7 +76,7 @@ MCP_TOOLS_SPEC: list[dict[str, Any]] = [
         },
     },
     {
-        "name": "veriwiki_context_pack",
+        "name": "aletheia_context_pack",
         "description": "Compile a strictly budgeted, submodular, SHA-256 rebound evidence pack ([W1..Wk]) with epistemic warnings.",
         "inputSchema": {
             "type": "object",
@@ -92,7 +92,7 @@ MCP_TOOLS_SPEC: list[dict[str, Any]] = [
         },
     },
     {
-        "name": "veriwiki_verify",
+        "name": "aletheia_verify",
         "description": "Run static + epistemic verification (broken/ambiguous links, privacy leaks, contradiction tensions, supersession chains).",
         "inputSchema": {
             "type": "object",
@@ -103,7 +103,7 @@ MCP_TOOLS_SPEC: list[dict[str, Any]] = [
         },
     },
     {
-        "name": "veriwiki_compile_plan",
+        "name": "aletheia_compile_plan",
         "description": "Inspect the Merkle Dependency DAG and compute incremental dirty-propagation rebuild wavefronts.",
         "inputSchema": {
             "type": "object",
@@ -114,7 +114,7 @@ MCP_TOOLS_SPEC: list[dict[str, Any]] = [
         },
     },
     {
-        "name": "veriwiki_graph_neighbors",
+        "name": "aletheia_graph_neighbors",
         "description": "Inspect typed graph statistics, k-hop semantic neighbors of a page, or shortest path between two pages.",
         "inputSchema": {
             "type": "object",
@@ -127,7 +127,7 @@ MCP_TOOLS_SPEC: list[dict[str, Any]] = [
         },
     },
     {
-        "name": "veriwiki_crystallize",
+        "name": "aletheia_crystallize",
         "description": "Crystallize a verified answer, analysis, or comparison into a durable `wiki/` page and update the index, log, and catalog.",
         "inputSchema": {
             "type": "object",
@@ -162,7 +162,7 @@ MCP_TOOLS_SPEC: list[dict[str, Any]] = [
         },
     },
     {
-        "name": "veriwiki_scrub",
+        "name": "aletheia_scrub",
         "description": "Scan candidate text for API keys, credentials, private keys, and local workstation paths.",
         "inputSchema": {
             "type": "object",
@@ -176,8 +176,8 @@ MCP_TOOLS_SPEC: list[dict[str, Any]] = [
 ]
 
 
-class VeriWikiMCPServer:
-    """Deterministic MCP request dispatcher bound to a VeriWiki repository root."""
+class AletheiaMCPServer:
+    """Deterministic MCP request dispatcher bound to an Aletheia repository root."""
 
     def __init__(self, root: str | Path = ".") -> None:
         self.root = resolve_root(root)
@@ -200,7 +200,7 @@ class VeriWikiMCPServer:
                         "resources": {"subscribe": False, "listChanged": False},
                     },
                     "serverInfo": {
-                        "name": "veriwiki",
+                        "name": "aletheia",
                         "version": __version__,
                     },
                 }
@@ -219,8 +219,8 @@ class VeriWikiMCPServer:
                 result = {
                     "resourceTemplates": [
                         {
-                            "uriTemplate": "veriwiki://page/{page_id}",
-                            "name": "VeriWiki Compiled Page",
+                            "uriTemplate": "aletheia://page/{page_id}",
+                            "name": "Aletheia Compiled Page",
                             "mimeType": "text/markdown",
                             "description": "Read any public compiled page in `wiki/` by canonical ID or stem.",
                         }
@@ -247,9 +247,9 @@ class VeriWikiMCPServer:
 
     def _call_tool(self, name: str, args: dict[str, Any]) -> dict[str, Any]:
         try:
-            if name == "veriwiki_status":
+            if name == "aletheia_status":
                 payload: Any = build_health_report(self.root)
-            elif name == "veriwiki_search":
+            elif name == "aletheia_search":
                 catalog, _ = load_catalog(self.root)
                 q = str(args["query"])
                 top = int(args.get("top", 8))
@@ -257,7 +257,7 @@ class VeriWikiMCPServer:
                     payload = search_hybrid_graph(catalog, q, top=top)
                 else:
                     payload = search_bm25f(catalog, q, top=top)
-            elif name == "veriwiki_context_pack":
+            elif name == "aletheia_context_pack":
                 catalog, state = load_catalog(self.root)
                 pack = build_context_pack(
                     self.root,
@@ -271,19 +271,19 @@ class VeriWikiMCPServer:
                 )
                 pack["catalog"] = state
                 payload = pack
-            elif name == "veriwiki_verify":
+            elif name == "aletheia_verify":
                 rep = verify_wiki(
                     self.root,
                     require_fresh_catalog=bool(args.get("require_fresh_catalog", False)),
                 )
                 payload = rep.to_dict()
-            elif name == "veriwiki_compile_plan":
+            elif name == "aletheia_compile_plan":
                 plan = plan_incremental_rebuild(
                     self.root,
                     drift_lag_days=int(args.get("drift_lag_days", 30)),
                 )
                 payload = plan.to_dict()
-            elif name == "veriwiki_graph_neighbors":
+            elif name == "aletheia_graph_neighbors":
                 catalog, _ = load_catalog(self.root)
                 src = args.get("page")
                 dst = args.get("target")
@@ -295,7 +295,7 @@ class VeriWikiMCPServer:
                     )
                 else:
                     payload = graph_stats(catalog)
-            elif name == "veriwiki_crystallize":
+            elif name == "aletheia_crystallize":
                 payload = crystallize_page(
                     self.root,
                     title=str(args["title"]),
@@ -306,7 +306,7 @@ class VeriWikiMCPServer:
                     confidence=str(args.get("confidence", "INFERRED")),
                     dry_run=bool(args.get("dry_run", False)),
                 )
-            elif name == "veriwiki_scrub":
+            elif name == "aletheia_scrub":
                 redacted, findings = scrub_text(str(args["text"]))
                 payload = {
                     "clean": len(findings) == 0,
@@ -337,34 +337,34 @@ class VeriWikiMCPServer:
     def _list_resources(self) -> list[dict[str, Any]]:
         return [
             {
-                "uri": "veriwiki://overview",
-                "name": "VeriWiki Overview",
+                "uri": "aletheia://overview",
+                "name": "Aletheia Overview",
                 "mimeType": "text/markdown",
                 "description": "High-level architecture and domain overview of the wiki.",
             },
             {
-                "uri": "veriwiki://index",
-                "name": "VeriWiki Master Index",
+                "uri": "aletheia://index",
+                "name": "Aletheia Master Index",
                 "mimeType": "text/markdown",
                 "description": "Human-readable master catalog of public wiki pages.",
             },
             {
-                "uri": "veriwiki://schema",
-                "name": "VeriWiki Epistemic Schema",
+                "uri": "aletheia://schema",
+                "name": "Aletheia Epistemic Schema",
                 "mimeType": "text/markdown",
                 "description": "Authoritative object taxonomy, confidence markers, and relation rules.",
             },
         ]
 
     def _read_resource(self, uri: str) -> dict[str, Any]:
-        if uri == "veriwiki://overview":
+        if uri == "aletheia://overview":
             txt = read_text(self.root / "wiki" / "overview.md")
-        elif uri == "veriwiki://index":
+        elif uri == "aletheia://index":
             txt = read_text(self.root / "wiki" / "index.md")
-        elif uri == "veriwiki://schema":
+        elif uri == "aletheia://schema":
             txt = read_text(self.root / ".wiki-schema.md")
-        elif uri.startswith("veriwiki://page/"):
-            pid = uri[len("veriwiki://page/") :].strip("/")
+        elif uri.startswith("aletheia://page/"):
+            pid = uri[len("aletheia://page/") :].strip("/")
             txt = build_l3_page_pack(self.root, pid)
         else:
             raise ValueError(f"Unsupported resource URI: {uri}")
@@ -388,7 +388,7 @@ def serve_stdio(
     """Run the MCP JSON-RPC 2.0 loop over stdio (auto-detects framing style)."""
     reader = instream if instream is not None else sys.stdin.buffer
     writer = outstream if outstream is not None else sys.stdout.buffer
-    server = VeriWikiMCPServer(root)
+    server = AletheiaMCPServer(root)
 
     while True:
         first_line = reader.readline()

@@ -3,7 +3,7 @@
     {
       "type": "file",
       "path": "wiki/home.md",
-      "title": "VeriWiki Command Center"
+      "title": "Aletheia Command Center"
     },
     {
       "type": "file",
@@ -12,8 +12,8 @@
     },
     {
       "type": "file",
-      "path": "wiki/concepts/veriwiki-architecture.md",
-      "title": "VeriWiki Architecture"
+      "path": "wiki/concepts/aletheia-architecture.md",
+      "title": "Aletheia Architecture"
     },
     {
       "type": "file",
@@ -22,7 +22,7 @@
     },
     {
       "type": "file",
-      "path": "wiki/canvases/veriwiki-architecture.canvas",
+      "path": "wiki/canvases/aletheia-architecture.canvas",
       "title": "Architecture Canvas"
     }
   ]

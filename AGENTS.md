@@ -1,8 +1,8 @@
 # AGENTS.md
 
-This repository is **VeriWiki** (`veriwiki`), a provenance-bound incremental epistemic knowledge compiler and submodular context engine for AI agents.
+This repository is **Aletheia** (`aletheia`), a provenance-bound incremental epistemic knowledge compiler and submodular context engine for AI agents.
 
-Historical aliases (`WEIPING_WIKI`, `Weiping Wiki`, `vipin wiki`, `vipinknowledge`, `vipin-wiki`) may still appear in historical commit messages or legacy compatibility shims, but **VeriWiki** / `veriwiki` is the canonical identity across code, documentation, skills, MCP tools, and site publishing.
+Historical aliases (`WEIPING_WIKI`, `Weiping Wiki`, `vipin wiki`, `vipinknowledge`, `vipin-wiki`) may still appear in historical commit messages or legacy compatibility shims, but **Aletheia** / `aletheia` is the canonical identity across code, documentation, skills, MCP tools, and site publishing.
 
 Agents working here must behave like disciplined epistemic compiler & wiki maintainers, not generic chatbots.
 
@@ -16,25 +16,25 @@ AGENTS.md                      ← canonical operating rules for ALL agents (win
   └── Agent-specific adapters (must never contradict AGENTS.md):
       ├── CLAUDE.md            ← Claude Code entrypoint
       ├── .opencode/OPENCODE.md← OpenCode entrypoint
-      ├── .mcp.json            ← Stdio MCP server registration (`veriwiki mcp`)
-      ├── site/studio/         ← Interactive Compiler Studio workbench (`veriwiki studio`)
-      └── skills/veriwiki/     ← Universal Agent Skill (+ .claude/ and .codex/ mirrors)
+      ├── .mcp.json            ← Stdio MCP server registration (`aletheia mcp`)
+      ├── site/studio/         ← Interactive Compiler Studio workbench (`aletheia studio`)
+      └── skills/aletheia/     ← Universal Agent Skill (+ .claude/ and .codex/ mirrors)
 ```
 
 Rules:
 - Agent-specific adapters adapt canonical policy to tool-specific discovery paths; they never redefine it.
 - Any change to agent behavior or architecture must update `AGENTS.md` first and propagate to adapters in the same commit.
-- The canonical automation surface is `veriwiki <command>` (`python3 -m veriwiki <command>`, with `python3 scripts/wiki.py <command>` preserved as a backward-compatible shim).
+- The canonical automation surface is `aletheia <command>` (`python3 -m aletheia <command>`, with `python3 scripts/wiki.py <command>` preserved as a backward-compatible shim).
 
 ## Mission & Two-Lane Operating Contract
 
 Your job is to maintain and compound knowledge into a verified, interlinked Markdown knowledge graph while keeping the compiler and runtime deterministic, zero-dependency, and leak-free.
 
 1. **Fast Grounded Answer Lane (First)**:
-   - Use `veriwiki context L2 --query "..." --graph` (or MCP tool `veriwiki_context_pack`) to assemble a budgeted, live-rebound `[W1..Wk]` evidence pack before reading full `L3` pages.
+   - Use `aletheia context L2 --query "..." --graph` (or MCP tool `aletheia_context_pack`) to assemble a budgeted, live-rebound `[W1..Wk]` evidence pack before reading full `L3` pages.
    - Cite `[W1]`, `[W2]`, ... alongside their authoritative `wiki/` paths.
 2. **Durable Crystallization Lane (Second)**:
-   - When an exchange yields reusable synthesis, comparisons, or technical Q&A, scrub sensitive data (`veriwiki scrub`) and crystallize into `wiki/` (`veriwiki crystallize`), then run `veriwiki compile` and `veriwiki verify --strict-catalog`.
+   - When an exchange yields reusable synthesis, comparisons, or technical Q&A, scrub sensitive data (`aletheia scrub`) and crystallize into `wiki/` (`aletheia crystallize`), then run `aletheia compile` and `aletheia verify --strict-catalog`.
 
 ## Epistemic & Structural Discipline
 
@@ -57,11 +57,11 @@ Your job is to maintain and compound knowledge into a verified, interlinked Mark
 
 ## Mandatory Pre-Commit Verification Gates
 
-Before committing or pushing changes to `wiki/`, `src/veriwiki/`, `scripts/`, or `site/`:
+Before committing or pushing changes to `wiki/`, `src/aletheia/`, `scripts/`, or `site/`:
 
 ```bash
-veriwiki compile
-veriwiki verify --strict-catalog
+aletheia compile
+aletheia verify --strict-catalog
 python3 -m unittest discover -s tests -p "test*.py"
 python3 -m unittest discover -s scripts -p "test*.py"
 python3 scripts/check_safety.py

@@ -34,7 +34,7 @@ from .config import (
     DEFAULT_TYPE_HALFLIFE_DAYS,
     RELATION_WEIGHTS,
     STRUCTURAL_HUB_STEMS,
-    VeriWikiConfig,
+    AletheiaConfig,
     parse_confidence_value,
 )
 from .ir import (
@@ -127,7 +127,7 @@ class VerificationReport:
             "private_leaks": self.private_leaks,
             "catalog_status": self.catalog_status,
             "catalog_issues": (
-                [f"catalog is {self.catalog_status} (run `veriwiki compile`)"]
+                [f"catalog is {self.catalog_status} (run `aletheia compile`)"]
                 if strict_catalog and self.catalog_status != "fresh"
                 else []
             ),
@@ -666,7 +666,7 @@ def compute_corroborated_retention(
     confidence: float | None = None,
     corroborating_sources: int = 0,
     inbound_citations: int = 0,
-    config: VeriWikiConfig | None = None,
+    config: AletheiaConfig | None = None,
 ) -> tuple[float | None, float]:
     """Compute Multi-Source Corroboration-Weighted Belief Retention `R(p, t)`.
 
@@ -701,7 +701,7 @@ def belief_retention_audit(
     top: int = 25,
 ) -> dict[str, Any]:
     """Audit epistemic confidence, corroboration-weighted retention, and supersession."""
-    cfg = VeriWikiConfig.load(root)
+    cfg = AletheiaConfig.load(root)
     today = today or dt.date.today()
     threshold = (
         stale_threshold

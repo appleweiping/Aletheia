@@ -1,4 +1,4 @@
-"""Portable, OS-independent configuration for VeriWiki."""
+"""Portable, OS-independent configuration for Aletheia."""
 from __future__ import annotations
 
 import json
@@ -68,7 +68,7 @@ STRUCTURAL_HUB_STEMS: frozenset[str] = frozenset(
 
 
 @dataclass(frozen=True)
-class VeriWikiConfig:
+class AletheiaConfig:
     """Immutable configuration resolved from project root, config file, and env vars."""
 
     root: Path
@@ -111,19 +111,19 @@ class VeriWikiConfig:
         return self.root / self.catalog_relpath
 
     @classmethod
-    def load(cls, root: str | Path | None = None) -> "VeriWikiConfig":
+    def load(cls, root: str | Path | None = None) -> "AletheiaConfig":
         resolved_root = Path(
-            root or os.environ.get("VERIWIKI_ROOT") or "."
+            root or os.environ.get("ALETHEIA_ROOT") or "."
         ).resolve()
 
         overrides: dict[str, Any] = {}
-        toml_path = resolved_root / "veriwiki.toml"
-        json_path = resolved_root / ".veriwiki.json"
+        toml_path = resolved_root / "aletheia.toml"
+        json_path = resolved_root / ".aletheia.json"
         if toml_path.is_file() and tomllib is not None:
             try:
                 raw_toml = tomllib.loads(toml_path.read_text(encoding="utf-8"))
-                if isinstance(raw_toml.get("veriwiki"), dict):
-                    overrides.update(raw_toml["veriwiki"])
+                if isinstance(raw_toml.get("aletheia"), dict):
+                    overrides.update(raw_toml["aletheia"])
                 else:
                     overrides.update(raw_toml)
             except (OSError, ValueError):
@@ -136,7 +136,7 @@ class VeriWikiConfig:
             except (OSError, ValueError):
                 pass
 
-        semantic_url = os.environ.get("VERIWIKI_SEMANTIC_URL") or overrides.get(
+        semantic_url = os.environ.get("ALETHEIA_SEMANTIC_URL") or overrides.get(
             "semantic_endpoint"
         )
         halflives = dict(DEFAULT_TYPE_HALFLIFE_DAYS)

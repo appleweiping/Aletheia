@@ -1,5 +1,5 @@
 ---
-title: In D -\Research\VeriWiki, inspect the local vipin wiki site publi...
+title: In D -\Research\Aletheia, inspect the local vipin wiki site publi...
 type: source
 status: active
 created: 2026-05-16

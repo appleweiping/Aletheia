@@ -1,9 +1,9 @@
-"""Reproducible Corpus & Epistemic Verification Benchmark Suite for VeriWiki.
+"""Reproducible Corpus & Epistemic Verification Benchmark Suite for Aletheia.
 
 Evaluates three retrieval/packaging regimes on the live repository corpus:
   1. `B1: Naive Top-K Lexical`     — Single-field body BM25 + greedy prefix truncation
   2. `B2: BM25 + Uniform 1-Hop`    — Unpenalized 1-hop link expansion + greedy packing
-  3. `VeriWiki (Full)`             — BM25F + Hub-Penalized Typed-PPR + Submodular
+  3. `Aletheia (Full)`             — BM25F + Hub-Penalized Typed-PPR + Submodular
                                      Facility-Location Excerpt Optimization
 
 Plus deterministic fault-injection verification recall tests (contradiction edges,
@@ -329,7 +329,7 @@ def run_benchmark(
     agg: dict[str, Counter[str]] = {
         "naive_topk": Counter(),
         "uniform_1hop_v2": Counter(),
-        "veriwiki_submodular": Counter(),
+        "aletheia_submodular": Counter(),
     }
     n_q = len(BENCHMARK_QUERIES)
 
@@ -367,7 +367,7 @@ def run_benchmark(
         for key, ex_list in (
             ("naive_topk", b1_ex),
             ("uniform_1hop_v2", b2_ex),
-            ("veriwiki_submodular", vw_ex),
+            ("aletheia_submodular", vw_ex),
         ):
             m = _score_excerpts(ex_list, aspects, high_degree_hubs, q_tok_set)
             for mk, mv in m.items():
@@ -391,7 +391,7 @@ def run_benchmark(
         },
         "compiler_efficiency": {
             "legacy_v2_estimated_mb": round(raw_body_bytes / (1024 * 1024), 2),
-            "veriwiki_v3_catalog_mb": round(v3_bytes / (1024 * 1024), 2),
+            "aletheia_v3_catalog_mb": round(v3_bytes / (1024 * 1024), 2),
             "size_reduction_pct": round(
                 (1.0 - v3_bytes / max(1, raw_body_bytes)) * 100.0, 1
             ),

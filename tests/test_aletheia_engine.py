@@ -1,4 +1,4 @@
-"""Comprehensive unit and integration test suite for the VeriWiki engine."""
+"""Comprehensive unit and integration test suite for the Aletheia engine."""
 from __future__ import annotations
 
 import datetime as dt
@@ -15,19 +15,19 @@ SRC_DIR = REPO_ROOT / "src"
 if str(SRC_DIR) not in sys.path:
     sys.path.insert(0, str(SRC_DIR))
 
-from veriwiki.codegraph import compute_blast_radius, scan_codebase_graph  # noqa: E402
-from veriwiki.compiler import (  # noqa: E402
+from aletheia.codegraph import compute_blast_radius, scan_codebase_graph  # noqa: E402
+from aletheia.compiler import (  # noqa: E402
     catalog_freshness,
     compile_wiki,
     plan_incremental_rebuild,
     write_catalog,
 )
-from veriwiki.config import parse_confidence_value  # noqa: E402
-from veriwiki.crystallizer import crystallize_page, heal_wiki  # noqa: E402
-from veriwiki.ir import parse_page_ir  # noqa: E402
-from veriwiki.mcp_server import VeriWikiMCPServer, serve_stdio  # noqa: E402
-from veriwiki.packager import build_context_pack, search_bm25f, search_hybrid_graph  # noqa: E402
-from veriwiki.verifier import (  # noqa: E402
+from aletheia.config import parse_confidence_value  # noqa: E402
+from aletheia.crystallizer import crystallize_page, heal_wiki  # noqa: E402
+from aletheia.ir import parse_page_ir  # noqa: E402
+from aletheia.mcp_server import AletheiaMCPServer, serve_stdio  # noqa: E402
+from aletheia.packager import build_context_pack, search_bm25f, search_hybrid_graph  # noqa: E402
+from aletheia.verifier import (  # noqa: E402
     belief_retention_audit,
     graph_neighbors,
     graph_shortest_path,
@@ -36,7 +36,7 @@ from veriwiki.verifier import (  # noqa: E402
 )
 
 
-class VeriWikiEngineTests(unittest.TestCase):
+class AletheiaEngineTests(unittest.TestCase):
     def setUp(self) -> None:
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
@@ -292,8 +292,8 @@ None.
             b'{"jsonrpc":"2.0","id":1,"method":"initialize","params":{}}\n'
             b'{"jsonrpc":"2.0","method":"notifications/initialized"}\n'
             b'{"jsonrpc":"2.0","id":2,"method":"tools/list","params":{}}\n'
-            b'{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"veriwiki_context_pack","arguments":{"query":"Tarjan SCC merkle","top":2}}}\n'
-            b'{"jsonrpc":"2.0","id":4,"method":"resources/read","params":{"uri":"veriwiki://page/concepts/core-model"}}\n'
+            b'{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"aletheia_context_pack","arguments":{"query":"Tarjan SCC merkle","top":2}}}\n'
+            b'{"jsonrpc":"2.0","id":4,"method":"resources/read","params":{"uri":"aletheia://page/concepts/core-model"}}\n'
         )
         ndjson_out = io.BytesIO()
         serve_stdio(self.root, instream=ndjson_in, outstream=ndjson_out)
@@ -303,7 +303,7 @@ None.
             if ln.strip()
         ]
         self.assertEqual(len(lines), 4)
-        self.assertEqual(lines[0]["result"]["serverInfo"]["name"], "veriwiki")
+        self.assertEqual(lines[0]["result"]["serverInfo"]["name"], "aletheia")
         self.assertEqual(len(lines[1]["result"]["tools"]), 8)
         pack_payload = json.loads(lines[2]["result"]["content"][0]["text"])
         self.assertGreaterEqual(pack_payload["returned"], 1)
@@ -322,7 +322,7 @@ None.
     def test_codegraph_and_graph_traversal(self) -> None:
         cg = scan_codebase_graph(REPO_ROOT)
         self.assertGreaterEqual(cg["module_count"], 10)
-        br = compute_blast_radius(cg, "src/veriwiki/ir.py")
+        br = compute_blast_radius(cg, "src/aletheia/ir.py")
         self.assertGreaterEqual(br["blast_radius_size"], 4)
 
         self._seed_mini_wiki()
@@ -368,7 +368,7 @@ None.
             [
                 sys.executable,
                 "-m",
-                "veriwiki",
+                "aletheia",
                 "--root",
                 str(REPO_ROOT),
                 "studio",
@@ -387,10 +387,10 @@ None.
             self.assertIn(fname, meta["files"])
             self.assertTrue((out_dir / fname).is_file())
         bundle_txt = (out_dir / "studio-bundle.js").read_text(encoding="utf-8")
-        self.assertTrue(bundle_txt.startswith("window.VERIWIKI_STUDIO_DATA = "))
+        self.assertTrue(bundle_txt.startswith("window.ALETHEIA_STUDIO_DATA = "))
         self.assertNotIn("wiki-private", bundle_txt)
         self.assertNotIn("raw/private", bundle_txt)
-        json_str = bundle_txt.removeprefix("window.VERIWIKI_STUDIO_DATA = ").strip().removesuffix(";")
+        json_str = bundle_txt.removeprefix("window.ALETHEIA_STUDIO_DATA = ").strip().removesuffix(";")
         parsed = json.loads(json_str)
         self.assertGreaterEqual(parsed["telemetry"]["pages"], 1000)
         self.assertGreaterEqual(len(parsed["spans"]), 50)

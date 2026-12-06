@@ -1,9 +1,9 @@
-"""VeriWiki: Provenance-Bound Incremental Epistemic Knowledge Compiler & Submodular Context Engine."""
+"""Aletheia: Provenance-Bound Incremental Epistemic Knowledge Compiler & Submodular Context Engine."""
 from __future__ import annotations
 
 __version__ = "1.0.0"
 
-from .config import VeriWikiConfig
+from .config import AletheiaConfig
 from .ir import ClaimRecord, PageIR, SectionSpan, TypedEdge
 from .compiler import CompileReport, compile_wiki, load_catalog, plan_incremental_rebuild
 from .verifier import (
@@ -18,7 +18,7 @@ from .studio import build_studio_payload, export_studio_site
 
 __all__ = [
     "__version__",
-    "VeriWikiConfig",
+    "AletheiaConfig",
     "ClaimRecord",
     "PageIR",
     "SectionSpan",

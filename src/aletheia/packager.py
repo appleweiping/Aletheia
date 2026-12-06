@@ -27,7 +27,7 @@ from .compiler import (
     load_catalog,
     resolve_symbol,
 )
-from .config import STRUCTURAL_HUB_STEMS, VeriWikiConfig
+from .config import STRUCTURAL_HUB_STEMS, AletheiaConfig
 from .ir import (
     body_without_frontmatter,
     parse_page_ir,
@@ -625,7 +625,7 @@ def build_context_pack(
         raise ValueError("max_source_chars must be at least 80")
 
     root_path = resolve_root(root)
-    cfg = VeriWikiConfig.load(root_path)
+    cfg = AletheiaConfig.load(root_path)
     q_tokens = tokenize(query)
     pages = [p for p in catalog.get("pages", []) if isinstance(p, dict) and "id" in p]
     by_id = {p["id"]: p for p in pages}
@@ -874,7 +874,7 @@ def recent_log_headings(log_path: Path, limit: int = 8) -> list[str]:
 def build_l0_pack(root: str | Path = ".") -> str:
     root_path = resolve_root(root)
     parts = [
-        "# L0 Context Pack (VeriWiki Orientation)",
+        "# L0 Context Pack (Aletheia Orientation)",
         "",
         "## Reader Context",
         read_text(root_path / "reader-context.md").strip(),

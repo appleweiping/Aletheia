@@ -1,6 +1,6 @@
 # Purpose
 
-**VeriWiki** (`veriwiki`) is an open-source epistemic knowledge compiler and submodular context engine paired with a live, verified technical Markdown corpus.
+**Aletheia** (`aletheia`) is an open-source epistemic knowledge compiler and submodular context engine paired with a live, verified technical Markdown corpus.
 
 ## Primary Engineering & Research Domains
 

@@ -1,5 +1,5 @@
 ---
-title: Agent 1 - Read-only inspect D -\Research\VeriWiki and D -\Research\...
+title: Agent 1 - Read-only inspect D -\Research\Aletheia and D -\Research\...
 type: source
 status: active
 created: 2026-05-16

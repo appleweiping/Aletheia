@@ -17,7 +17,7 @@ _SRC = _REPO_ROOT / "src"
 if str(_SRC) not in sys.path:
     sys.path.insert(0, str(_SRC))
 
-from veriwiki.verifier import PRIVATE_LEAK_PATTERNS  # noqa: E402
+from aletheia.verifier import PRIVATE_LEAK_PATTERNS  # noqa: E402
 
 FORBIDDEN_PATH_PREFIXES = (
     "wiki-private/",
@@ -64,9 +64,9 @@ def scan_repository(root: Path, *, include_untracked: bool = True) -> list[str]:
         is_scanner_or_test = (
             rel
             in {
-                "src/veriwiki/ir.py",
-                "src/veriwiki/verifier.py",
-                "src/veriwiki/benchmark.py",
+                "src/aletheia/ir.py",
+                "src/aletheia/verifier.py",
+                "src/aletheia/benchmark.py",
                 "scripts/check_safety.py",
                 "scripts/test_context_pack.py",
             }
@@ -93,7 +93,7 @@ def scan_repository(root: Path, *, include_untracked: bool = True) -> list[str]:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="VeriWiki secret & boundary pre-push gate")
+    parser = argparse.ArgumentParser(description="Aletheia secret & boundary pre-push gate")
     parser.add_argument("--root", default=".")
     parser.add_argument("--tracked-only", action="store_true")
     args = parser.parse_args()
@@ -105,7 +105,7 @@ def main() -> None:
         for v in violations[:30]:
             print(f"  - {v}", file=sys.stderr)
         raise SystemExit(1)
-    print("VeriWiki safety check passed (0 secret/private/workstation leaks).")
+    print("Aletheia safety check passed (0 secret/private/workstation leaks).")
 
 
 if __name__ == "__main__":

@@ -64,7 +64,7 @@ The pattern was extended with production lessons from the agentmemory engine (se
 - **Event-driven hooks** — optional `scripts/hooks/session-start.py` and `session-end.py` helpers.
 - **Covered by agentmemory** — consolidation tiers, mesh-sync, contradiction-heal, and graph query come from the active [[agentmemory-first-agent-collaboration|agentmemory]] layer rather than being reimplemented in the wiki.
 
-See [[veriwiki-architecture]] for the full audit and verification.
+See [[aletheia-architecture]] for the full audit and verification.
 
 ## Counterpoints and Gaps
 
@@ -77,7 +77,7 @@ See [[veriwiki-architecture]] for the full audit and verification.
 - [[2026-04-21-llm-wiki-pattern]]
 - [[2026-06-19-llm-wiki-v2-pattern]]
 - [[2026-04-22-karpathy-llm-wiki-zh-compilation]]
-- [[veriwiki-architecture]]
+- [[aletheia-architecture]]
 - [[agentmemory-first-agent-collaboration]]
 - [[personal-knowledge-systems]]
 

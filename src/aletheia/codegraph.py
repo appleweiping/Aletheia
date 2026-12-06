@@ -1,4 +1,4 @@
-"""Static Codebase Causal Graph & Blast-Radius Analyzer for VeriWiki.
+"""Static Codebase Causal Graph & Blast-Radius Analyzer for Aletheia.
 
 Extracts module symbols, import dependencies, and function call graphs from Python
 and TypeScript/JavaScript source trees using pure standard-library AST / regex

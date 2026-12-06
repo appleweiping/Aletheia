@@ -6,7 +6,7 @@ created: 2026-04-21
 updated: 2026-12-03
 tags:
   - topics
-  - veriwiki
+  - aletheia
 ---
 
 # Topics
@@ -15,7 +15,7 @@ Durable domain clusters spanning multiple concepts, entities, analyses, and comp
 
 ## Active Domain Clusters
 
-- [[personal-knowledge-systems]] — Epistemic wikis, Obsidian-compatible Markdown workflows, and [[veriwiki-architecture]].
+- [[personal-knowledge-systems]] — Epistemic wikis, Obsidian-compatible Markdown workflows, and [[aletheia-architecture]].
 - [[research-projects]] — Uncertainty-aware generative recommendation, agentic EDA, specification benchmarks, and closed-loop AI4Science.
 - [[karpathy-public-work]] — Compiled synthesis of Andrej Karpathy's public LLM, neural network, and LLM-Wiki materials.
 - [[shunyu-yao-public-corpora]] — Compiled map of Shunyu Yao's ReAct, Tree-of-Thoughts, SWE-agent, and language-agent corpora.

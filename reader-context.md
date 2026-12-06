@@ -1,6 +1,6 @@
 # Reader Context
 
-Reader-specific interpretation and synthesis profile for **VeriWiki** (`veriwiki`), loaded as part of the `L0` orientation pack.
+Reader-specific interpretation and synthesis profile for **Aletheia** (`aletheia`), loaded as part of the `L0` orientation pack.
 
 ## Profile
 
