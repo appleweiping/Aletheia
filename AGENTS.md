@@ -17,6 +17,7 @@ AGENTS.md                      ← canonical operating rules for ALL agents (win
       ├── CLAUDE.md            ← Claude Code entrypoint
       ├── .opencode/OPENCODE.md← OpenCode entrypoint
       ├── .mcp.json            ← Stdio MCP server registration (`veriwiki mcp`)
+      ├── site/studio/         ← Interactive Compiler Studio workbench (`veriwiki studio`)
       └── skills/veriwiki/     ← Universal Agent Skill (+ .claude/ and .codex/ mirrors)
 ```
 

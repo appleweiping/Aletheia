@@ -14,6 +14,7 @@ from .verifier import (
     verify_wiki,
 )
 from .packager import build_context_pack, submodular_select_excerpts
+from .studio import build_studio_payload, export_studio_site
 
 __all__ = [
     "__version__",
@@ -33,4 +34,6 @@ __all__ = [
     "scrub_text",
     "build_context_pack",
     "submodular_select_excerpts",
+    "build_studio_payload",
+    "export_studio_site",
 ]

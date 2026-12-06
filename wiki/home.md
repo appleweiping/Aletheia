@@ -16,10 +16,10 @@ cssclasses:
 
 **Provenance-Bound Incremental Epistemic Knowledge Compiler & Submodular Context Engine for AI Agents.**
 
-**Language:** English · [中文](./zh/) · [日本語](./ja/)
+**Language:** English · [中文](./zh/) · [日本語](./ja/) · **[Interactive Compiler Studio](https://appleweiping.github.io/VeriWiki/studio/)**
 
 > [!tip] Start here
-> Press `Ctrl+K` or `/` to search the compiled public knowledge graph. Use backlinks and typed semantic edges (`extends`, `supports`, `contradicts`, `compares`, `supersedes`) to traverse related concepts, sources, and benchmarks.
+> Press `Ctrl+K` or `/` to search the compiled public knowledge graph, or open the **[Interactive Compiler Studio](https://appleweiping.github.io/VeriWiki/studio/)** to test submodular context packaging, Tarjan-SCC Merkle dirty wavefronts, and belief retention curves live.
 
 ## Command Center
 
@@ -42,6 +42,7 @@ cssclasses:
 
 | I want to... | Open |
 | --- | --- |
+| launch the interactive Compiler Studio | [VeriWiki Compiler Studio](https://appleweiping.github.io/VeriWiki/studio/) |
 | browse every compiled public page | [[index|Master Catalog]] |
 | inspect VeriWiki's compiler stages | [[veriwiki-architecture]] |
 | compare RAG vs. GraphRAG vs. VeriWiki | [[agentic-knowledge-systems-2026]] |

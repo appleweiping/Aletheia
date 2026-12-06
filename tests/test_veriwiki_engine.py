@@ -362,6 +362,40 @@ None.
         state_crlf, _ = catalog_freshness(self.root)
         self.assertEqual(state_crlf, "fresh")
 
+    def test_studio_export_bundle_and_boundary_safety(self) -> None:
+        out_dir = self.root / "studio_out"
+        res = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "veriwiki",
+                "--root",
+                str(REPO_ROOT),
+                "studio",
+                "--export",
+                str(out_dir),
+                "--json",
+            ],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(res.returncode, 0, res.stderr)
+        meta = json.loads(res.stdout)
+        self.assertTrue(meta["ok"])
+        for fname in ("index.html", "styles.css", "app.js", "studio-bundle.js"):
+            self.assertIn(fname, meta["files"])
+            self.assertTrue((out_dir / fname).is_file())
+        bundle_txt = (out_dir / "studio-bundle.js").read_text(encoding="utf-8")
+        self.assertTrue(bundle_txt.startswith("window.VERIWIKI_STUDIO_DATA = "))
+        self.assertNotIn("wiki-private", bundle_txt)
+        self.assertNotIn("raw/private", bundle_txt)
+        json_str = bundle_txt.removeprefix("window.VERIWIKI_STUDIO_DATA = ").strip().removesuffix(";")
+        parsed = json.loads(json_str)
+        self.assertGreaterEqual(parsed["telemetry"]["pages"], 1000)
+        self.assertGreaterEqual(len(parsed["spans"]), 50)
+        self.assertGreaterEqual(len(parsed["dag"]["nodes"]), 10)
+
 
 if __name__ == "__main__":
     unittest.main()

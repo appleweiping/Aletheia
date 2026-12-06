@@ -8,9 +8,10 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-2563eb.svg)](pyproject.toml)
 [![Dependencies: Zero](https://img.shields.io/badge/Runtime%20Deps-Zero%20(Stdlib)-059669.svg)](pyproject.toml)
 [![MCP Protocol](https://img.shields.io/badge/MCP-2024--11--05%20Stdio-0d9488.svg)](src/veriwiki/mcp_server.py)
+[![Compiler Studio](https://img.shields.io/badge/Live%20Demo-Compiler%20Studio-0f766e.svg)](https://appleweiping.github.io/VeriWiki/studio/)
 [![Live Corpus](https://img.shields.io/badge/Dogfooding%20Corpus-1%2C063%20Pages-d97706.svg)](wiki/index.md)
 
-[**English**](README.md) · [**简体中文**](README.zh-CN.md) · [**Live Knowledge Graph (Quartz)**](https://appleweiping.github.io/VeriWiki/) · [**Architecture Spec**](wiki/concepts/veriwiki-architecture.md) · [**Benchmarks**](wiki/analyses/veriwiki-corpus-benchmark.md)
+[**English**](README.md) · [**简体中文**](README.zh-CN.md) · [**Interactive Compiler Studio**](https://appleweiping.github.io/VeriWiki/studio/) · [**Live Knowledge Graph (Quartz)**](https://appleweiping.github.io/VeriWiki/) · [**Architecture Spec**](wiki/concepts/veriwiki-architecture.md) · [**Benchmarks**](wiki/analyses/veriwiki-corpus-benchmark.md)
 
 </div>
 
@@ -28,6 +29,7 @@ While Karpathy's *LLM Wiki* pattern rightly shifts agent memory from stateless q
 
 ## Table of Contents
 
+- [Interactive Compiler Studio (Live Demo)](#interactive-compiler-studio-live-demo)
 - [Diagnosed Bottlenecks in Naive LLM Wikis & RAG](#diagnosed-bottlenecks-in-naive-llm-wikis--rag)
 - [Core Architecture: Four-Stage Epistemic Compiler](#core-architecture-four-stage-epistemic-compiler)
 - [Comparison with Existing Knowledge Systems](#comparison-with-existing-knowledge-systems)
@@ -38,6 +40,23 @@ While Karpathy's *LLM Wiki* pattern rightly shifts agent memory from stateless q
 - [Python SDK Usage](#python-sdk-usage)
 - [Repository Layout & Live Dogfooding Corpus](#repository-layout--live-dogfooding-corpus)
 - [Configuration & Epistemic Governance](#configuration--epistemic-governance)
+
+---
+
+## Interactive Compiler Studio (Live Demo)
+
+Explore all four compiler stages interactively in your browser against real compiled telemetry from the 1,063-page corpus — **[open the live VeriWiki Compiler Studio](https://appleweiping.github.io/VeriWiki/studio/)** or run `veriwiki studio` locally with zero external dependencies:
+
+<div align="center">
+  <a href="https://appleweiping.github.io/VeriWiki/studio/">
+    <img src="assets/veriwiki-studio-demo.gif" alt="VeriWiki Compiler Studio Interactive Demo" width="100%" />
+  </a>
+</div>
+
+- **Stage 3 — Submodular vs. Top-$K$ Context Lab**: Sweep character budgets (`1,200–6,800` chars) and slot limits in real time to watch lazy-greedy submodular optimization pack orthogonal `[W1..Wk]` evidence spans (live SHA-256 rebound) vs. redundant Top-$K$ prefix truncation.
+- **Stage 1 — Merkle Dirty-Propagation DAG**: Mutate upstream primary `source` or `concept` nodes on the Tarjan-SCC dependency subgraph to inspect topological rebuild wavefronts (`Seed Edit → Wave 1 → Wave 2`) while `1,050+` unaffected pages stay cached.
+- **Stage 2 — Epistemic Tensions & Corroborated Retention**: Inspect deterministic claim-polarity divergences across 1,940 structured claims and plot multi-source corroborated retention curves $R(p, t)$ ($\tau_{\text{eff}}$ vs. uncorroborated $\tau_0$) in Light or Dark Mode.
+- **Stage 4 — Zero-Dep Stdio MCP Wire Inspector**: Inspect authentic JSON-RPC 2.0 requests and deterministic responses for `veriwiki_context_pack`, `veriwiki_verify`, `veriwiki_compile_plan`, and `veriwiki://page/{id}` (`L3`).
 
 ---
 
@@ -152,8 +171,9 @@ veriwiki search "calibrated uncertainty recommendation" --graph
 veriwiki context L2 --query "LLM wiki incremental merkle contradiction" --graph --max-chars 4000
 veriwiki context L2 --query "LLM wiki incremental merkle contradiction" --graph --json
 
-# 6. Run the reproducible benchmark suite
+# 6. Run the reproducible benchmark suite or launch the interactive Compiler Studio
 veriwiki benchmark
+veriwiki studio --port 8765
 ```
 
 ---
@@ -220,6 +240,7 @@ args = ["--root", "/path/to/VeriWiki", "mcp"]
 | **`graph`** | Knowledge graph `stats`, `neighbors`, `path`, or `export` | `veriwiki graph path sources/2026-04-21-llm-wiki-pattern concepts/veriwiki-architecture` |
 | **`codegraph`** | Static Python/JS/TS AST symbol & blast-radius analyzer | `veriwiki codegraph blast-radius src/veriwiki/ir.py` |
 | **`obsidian`** | Refresh `.obsidian/`, Canvas, and Vault Dashboard (`export`, `report`, `backlinks`, `tags`) | `veriwiki obsidian export` |
+| **`studio`** | Serve or export the interactive Compiler Studio workbench (`demo` alias) | `veriwiki studio --port 8765` / `veriwiki studio --export dist/studio` |
 | **`health`** | Quality score distribution and non-destructive self-healing (`--fix`) | `veriwiki health --fix --dry-run` |
 
 ---
@@ -271,6 +292,7 @@ VeriWiki/
 │   ├── crystallizer.py           # Routed page crystallization & self-healing
 │   ├── codegraph.py              # Static Python/TS/JS AST causal graph & blast radius
 │   ├── obsidian.py               # Obsidian vault, Canvas & dashboard exporter
+│   ├── studio.py                 # Interactive Compiler Studio bundle exporter & HTTP server
 │   ├── benchmark.py              # Multi-baseline retrieval & fault-injection benchmark
 │   └── cli.py                    # Unified `veriwiki` CLI
 ├── wiki/                         # 1,063-page compiled public AI & systems showcase corpus
@@ -285,10 +307,10 @@ VeriWiki/
 │   └── catalog.json              # Tamper-sealed Normalized Compact Catalog v3
 ├── raw/                          # Immutable public-safe primary source manifests
 ├── skills/veriwiki/SKILL.md      # Universal Agent Skill (+ .claude/ & .codex/ adapters)
-├── site/                         # Quartz v4 static graph & GitHub Pages adapter
-├── scripts/                      # Compatibility CLI shims, safety gate & diagram generator
-├── tests/                        # Unit, security, MCP stdio & Merkle DAG test suite
-├── assets/                       # Vector & high-DPI architecture diagrams
+├── site/                         # Quartz v4 static graph + `site/studio/` interactive workbench
+├── scripts/                      # Compatibility CLI shims, site builders & safety gate
+├── tests/                        # Unit, security, MCP stdio, Studio & Merkle DAG test suite
+├── assets/                       # High-DPI framework architecture figure & recorded Studio demo GIF
 ├── AGENTS.md / .wiki-schema.md   # Canonical agent operating contract & epistemic schema
 └── pyproject.toml                # PEP 621 package metadata + offline PEP 517/660 backend
 ```

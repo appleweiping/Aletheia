@@ -34,6 +34,7 @@ from .packager import (
     search_bm25f,
     search_hybrid_graph,
 )
+from .studio import export_studio_site, serve_studio
 from .verifier import (
     belief_retention_audit,
     graph_neighbors,
@@ -502,6 +503,27 @@ def _cmd_maintain(args: argparse.Namespace) -> None:
     print(json.dumps(payload, ensure_ascii=False, indent=2))
 
 
+def _cmd_studio(args: argparse.Namespace) -> None:
+    if args.export:
+        dest = export_studio_site(args.root, out_dir=args.export)
+        bundle_bytes = (dest / "studio-bundle.js").stat().st_size
+        info = {
+            "ok": True,
+            "export_dir": str(dest),
+            "bundle_bytes": bundle_bytes,
+            "files": sorted(p.name for p in dest.iterdir() if p.is_file()),
+        }
+        if args.json:
+            print(json.dumps(info, ensure_ascii=False, indent=2))
+        else:
+            print(
+                f"Exported VeriWiki Compiler Studio -> {dest} "
+                f"(studio-bundle.js: {bundle_bytes / 1024:.1f} KB)"
+            )
+        return
+    serve_studio(args.root, host=args.host, port=args.port)
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = _VeriWikiArgumentParser(
         prog="veriwiki",
@@ -611,6 +633,14 @@ def build_parser() -> argparse.ArgumentParser:
     p_maint.add_argument("--scope", default="repo")
     p_maint.add_argument("--json", action="store_true")
     p_maint.set_defaults(func=_cmd_maintain)
+
+    for alias in ("studio", "demo"):
+        p_stu = sub.add_parser(alias, help="Export or serve the interactive VeriWiki Compiler Studio workbench")
+        p_stu.add_argument("--export", default="", help="Directory path to export static studio bundle")
+        p_stu.add_argument("--host", default="127.0.0.1", help="Bind host for local HTTP server")
+        p_stu.add_argument("--port", type=int, default=8765, help="Bind port for local HTTP server")
+        p_stu.add_argument("--json", action="store_true")
+        p_stu.set_defaults(func=_cmd_studio)
 
     p_mcp = sub.add_parser("mcp", help="Start zero-dependency JSON-RPC 2.0 Stdio MCP Server")
     p_mcp.set_defaults(func=lambda a: serve_stdio(a.root))

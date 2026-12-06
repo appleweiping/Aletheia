@@ -18,8 +18,9 @@ veriwiki verify --strict-catalog
 veriwiki context L2 --query "<question>" --graph --max-chars 8000
 veriwiki search "<query>" --graph
 
-# Crystallize durable knowledge & run safety check
+# Crystallize durable knowledge, launch interactive Studio, & run safety check
 veriwiki crystallize --title "<Title>" --type <query|analysis|comparison|concept> --from-file <draft.md>
+veriwiki studio --port 8765
 python3 scripts/check_safety.py
 ```
 

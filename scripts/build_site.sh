@@ -18,4 +18,5 @@ cp "${REPO_ROOT}/site/quartz.layout.ts" "${BUILD_DIR}/quartz.layout.ts"
 cp "${REPO_ROOT}/site/custom.scss" "${BUILD_DIR}/quartz/styles/custom.scss"
 
 (cd "${BUILD_DIR}" && npx quartz build -d content -o public)
-echo "Built VeriWiki Quartz site at ${BUILD_DIR}/public"
+PYTHONPATH="${REPO_ROOT}/src" python3 -m veriwiki --root "${REPO_ROOT}" studio --export "${BUILD_DIR}/public/studio"
+echo "Built VeriWiki Quartz site + Compiler Studio at ${BUILD_DIR}/public"

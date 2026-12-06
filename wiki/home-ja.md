@@ -16,10 +16,11 @@ cssclasses:
 
 **AIエージェントのための証跡束縛型インクリメンタル認識論ナレッジコンパイラ＆劣モジュラ文脈エンジン。**
 
-**言語：** [English](../) · [中文](../zh/) · 日本語
+**言語：** [English](../) · [中文](../zh/) · 日本語 · **[Interactive Compiler Studio](https://appleweiping.github.io/VeriWiki/studio/)**
 
 ## Command Center
 
+- **インタラクティブ実演** — [VeriWiki Compiler Studio](https://appleweiping.github.io/VeriWiki/studio/)
 - **コアアーキテクチャ** — [[veriwiki]], [[veriwiki-architecture]], [[incremental-merkle-compilation]], [[epistemic-contradiction-and-drift]], [[submodular-context-packaging]]
 - **システム比較とベンチマーク** — [[agentic-knowledge-systems-2026]], [[llm-wiki-vs-rag]], [[veriwiki-corpus-benchmark]]
 - **AI・エージェント公開知識コーパス** — [[index|カタログ]], [[topics-home]], [[queries-home]], [[overview]]

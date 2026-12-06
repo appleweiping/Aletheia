@@ -80,6 +80,14 @@ jobs:
         env:
           QUARTZ_BASE_URL: ${{ steps.pages.outputs.base_url }}
 
+      - name: Export VeriWiki Compiler Studio
+        env:
+          PYTHONPATH: src
+        run: |
+          python -m veriwiki studio --export .quartz-build/public/studio
+          test -f .quartz-build/public/studio/index.html
+          test -f .quartz-build/public/studio/studio-bundle.js
+
       - name: Verify Quartz artifact
         run: |
           test -f .quartz-build/public/index.html
@@ -122,6 +130,7 @@ jobs:
           set -u
 
           url="${{ steps.deployment.outputs.page_url }}"
+          studio_url="${url%/}/studio/"
           last_status="not requested"
           last_url="${url}"
           for i in {1..12}; do
@@ -129,12 +138,19 @@ jobs:
               --connect-timeout 5 --max-time 20 \
               --output /tmp/site.html \
               --write-out '%{http_code}\t%{url_effective}' \
-              "${url}?deploy-check=${GITHUB_RUN_ID}-${i}")"; then
+              "${url}?deploy-check=${GITHUB_RUN_ID}-${i}")" \
+              && studio_status="$(curl --location --silent --show-error \
+                --connect-timeout 5 --max-time 20 \
+                --output /tmp/studio.html \
+                --write-out '%{http_code}' \
+                "${studio_url}?deploy-check=${GITHUB_RUN_ID}-${i}")"; then
               IFS=$'\t' read -r last_status last_url <<< "${response}"
               if [[ "${last_status}" == "200" ]] \
+                && [[ "${studio_status}" == "200" ]] \
                 && grep -Fq 'id="quartz-root"' /tmp/site.html \
-                && grep -Fq 'Command Center' /tmp/site.html; then
-                echo "Verified Quartz wiki home at ${last_url}"
+                && grep -Fq 'Command Center' /tmp/site.html \
+                && grep -Fq 'VeriWiki Compiler Studio' /tmp/studio.html; then
+                echo "Verified Quartz wiki home (${last_url}) and Compiler Studio (${studio_url})"
                 exit 0
               fi
             else

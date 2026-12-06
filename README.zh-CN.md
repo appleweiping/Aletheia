@@ -9,9 +9,10 @@
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-2563eb.svg)](pyproject.toml)
 [![Dependencies: Zero](https://img.shields.io/badge/运行时依赖-零第三方依赖%20(纯标准库)-059669.svg)](pyproject.toml)
 [![MCP Protocol](https://img.shields.io/badge/MCP-2024--11--05%20Stdio-0d9488.svg)](src/veriwiki/mcp_server.py)
+[![Compiler Studio](https://img.shields.io/badge/在线演示-Compiler%20Studio-0f766e.svg)](https://appleweiping.github.io/VeriWiki/studio/)
 [![Live Corpus](https://img.shields.io/badge/自举公开语料-1%2C063%20篇技术文档-d97706.svg)](wiki/index.md)
 
-[**English**](README.md) · [**简体中文**](README.zh-CN.md) · [**在线知识图谱站点 (Quartz)**](https://appleweiping.github.io/VeriWiki/) · [**核心架构文档**](wiki/concepts/veriwiki-architecture.md) · [**实证评测报告**](wiki/analyses/veriwiki-corpus-benchmark.md)
+[**English**](README.md) · [**简体中文**](README.zh-CN.md) · [**交互式编译器工作台 (Compiler Studio)**](https://appleweiping.github.io/VeriWiki/studio/) · [**在线知识图谱站点 (Quartz)**](https://appleweiping.github.io/VeriWiki/) · [**核心架构文档**](wiki/concepts/veriwiki-architecture.md) · [**实证评测报告**](wiki/analyses/veriwiki-corpus-benchmark.md)
 
 </div>
 
@@ -29,6 +30,7 @@ Andrej Karpathy 提出的 *LLM Wiki* 范式指明了用「持续编译维护的 
 
 ## 目录
 
+- [交互式编译器工作台（在线体验与实机演示）](#交互式编译器工作台在线体验与实机演示)
 - [朴素 LLM Wiki 与传统 RAG 的三大结构性痛点](#朴素-llm-wiki-与传统-rag-的三大结构性痛点)
 - [核心四阶段编译器与运行时架构](#核心四阶段编译器与运行时架构)
 - [与主流智能体知识系统对比矩阵](#与主流智能体知识系统对比矩阵)
@@ -39,6 +41,23 @@ Andrej Karpathy 提出的 *LLM Wiki* 范式指明了用「持续编译维护的 
 - [Python SDK 编程接口](#python-sdk-编程接口)
 - [仓库目录结构与内置七大领域自举语料库](#仓库目录结构与内置七大领域自举语料库)
 - [配置项与认识论安全门禁](#配置项与认识论安全门禁)
+
+---
+
+## 交互式编译器工作台（在线体验与实机演示）
+
+无需部署任何后端数据库，直接在浏览器中基于 1,063 篇真实编译产物交互体验四大编译器核心阶段——[**点击打开在线 VeriWiki Compiler Studio**](https://appleweiping.github.io/VeriWiki/studio/)，或在本地一行命令启动 `veriwiki studio`：
+
+<div align="center">
+  <a href="https://appleweiping.github.io/VeriWiki/studio/">
+    <img src="assets/veriwiki-studio-demo.gif" alt="VeriWiki Compiler Studio 交互式实机演示" width="100%" />
+  </a>
+</div>
+
+- **Stage 3 — 子模优化 vs. 朴素 Top-$K$ 上下文实验室**：实时拖动字符总预算滑块（`1,200–6,800` 字符）与引文槽位数，直观对比 VeriWiki 正交子模预算分配（`[W1..Wk]` + 实时 SHA-256 重绑定）与传统 Top-$K$ 前缀截断在多维议题覆盖率及词集重叠率上的差距。
+- **Stage 1 — Tarjan-SCC Merkle 脏传播模拟器**：点击任意上游文献或概念节点模拟变更，实时追踪 `Seed Edit → Wave 1 → Wave 2` 拓扑重编译波前与 Merkle 哈希级联失效过程（其余 `1,050+` 篇页面保持缓存复用）。
+- **Stage 2 — 认识论矛盾张力与确证保持度曲线**：确定性检出 1,940 条结构化声明中的跨页极性冲突，并动态绘制多源确证半衰期延展曲线 $R(p, t)$（支持一键切换深浅双色工程主题）。
+- **Stage 4 — 零依赖 Stdio MCP 协议报文检查器**：逐帧查看 `veriwiki_context_pack`、`veriwiki_verify`、`veriwiki_compile_plan` 及 `veriwiki://page/{id}` 的标准 JSON-RPC 2.0 双向通信载荷。
 
 ---
 
@@ -153,8 +172,9 @@ veriwiki search "calibrated uncertainty recommendation" --graph
 veriwiki context L2 --query "LLM wiki incremental merkle contradiction" --graph --max-chars 4000
 veriwiki context L2 --query "LLM wiki incremental merkle contradiction" --graph --json
 
-# 6. 运行实证基准评测
+# 6. 运行实证基准评测或启动本地交互式编译器工作台
 veriwiki benchmark
+veriwiki studio --port 8765
 ```
 
 ---
@@ -207,6 +227,7 @@ args = ["--root", "/path/to/VeriWiki", "mcp"]
 | **`graph`** | 查询知识图谱统计、$k$ 跳语义邻居、最短路径或导出拓扑 | `veriwiki graph stats` |
 | **`codegraph`** | Python/JS/TS 静态 AST 模块依赖与修改爆炸半径分析 | `veriwiki codegraph blast-radius src/veriwiki/ir.py` |
 | **`obsidian`** | 导出刷新 `.obsidian/`、架构画布与工作台仪表盘 | `veriwiki obsidian export` |
+| **`studio`** | 本地启动或静态导出交互式编译器工作台（别名 `demo`） | `veriwiki studio --port 8765` / `veriwiki studio --export dist/studio` |
 | **`health`** | 页面质量评分分布与非破坏性元数据自愈（`--fix`） | `veriwiki health --fix --dry-run` |
 
 ---

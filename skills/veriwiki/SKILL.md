@@ -33,6 +33,7 @@ veriwiki lifecycle --json                   # Corroboration-weighted belief rete
 veriwiki graph stats                        # Typed knowledge-graph topology
 veriwiki codegraph scan                     # Static AST codebase causal graph
 veriwiki obsidian export                    # Refresh Obsidian vault, Canvas & Dashboard
+veriwiki studio                             # Serve or --export interactive Compiler Studio workbench
 veriwiki mcp                                # Launch zero-dependency JSON-RPC 2.0 Stdio MCP server
 ```
 

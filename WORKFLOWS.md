@@ -17,6 +17,7 @@ Operational command vocabulary for **VeriWiki** (`veriwiki`).
 | `veriwiki graph <stats\|neighbors\|path\|export>` | Stage 2/4 | Traverse the typed knowledge graph. |
 | `veriwiki codegraph <scan\|blast-radius>` | Stage 1/4 | Analyze Python/TS/JS AST module dependencies and change blast radius. |
 | `veriwiki obsidian <export\|report\|...>` | Stage 4 | Refresh `.obsidian/`, Canvas, and Vault Dashboard, or query backlinks/tags. |
+| `veriwiki studio [--export <dir>] [--port 8765]` | Stage 4 | Serve or export the interactive VeriWiki Compiler Studio workbench (`demo` alias). |
 | `veriwiki benchmark [--json]` | Audit | Reproduce compiler footprint, incremental speedup, submodular coverage/redundancy, and fault-injection recall benchmarks. |
 | `veriwiki mcp` | Stage 4 | Run the zero-dependency JSON-RPC 2.0 Stdio MCP server (`NDJSON` + `Content-Length`). |
 
